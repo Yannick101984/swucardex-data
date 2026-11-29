@@ -673,14 +673,6 @@
   },
   {
     "set_code": "SHD",
-    "en_name": "Principled Outlaw",
-    "card_number": 469,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SHD",
     "en_name": "Wanted",
     "card_number": 489,
     "variant_type": "Hyperspace",
@@ -1177,6 +1169,14 @@
   },
   {
     "set_code": "TWI",
+    "en_name": "Disruptive Burst",
+    "card_number": 14,
+    "variant_type": "Weekly Play",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
     "en_name": "General Grievous, General of the Droid Armies",
     "card_number": 15,
     "variant_type": "Prerelease Judge",
@@ -1195,6 +1195,14 @@
     "set_code": "TWI",
     "en_name": "41st Elite Corps",
     "card_number": 318,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
+    "en_name": "Captain Typho, Protecting the Senator",
+    "card_number": 319,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1241,14 +1249,6 @@
   },
   {
     "set_code": "TWI",
-    "en_name": "Manufactured Soldiers",
-    "card_number": 373,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "TWI",
     "en_name": "501st Liberator",
     "card_number": 379,
     "variant_type": "Hyperspace",
@@ -1283,14 +1283,6 @@
     "set_code": "TWI",
     "en_name": "Unlimited Power",
     "card_number": 423,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "TWI",
-    "en_name": "Clone Cohort",
-    "card_number": 436,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
