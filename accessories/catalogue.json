@@ -3191,5 +3191,47 @@
     "directUrl": "https://www.gamegenic.com/product/star-wars-unlimited-hmw-soft-crate/?attribute_pa_swu-homeworlds=jar-jar-binks",
     "acquired": false,
     "setOrder": 202609
+  },
+  {
+    "id": "icons_white_game-mat",
+    "setCode": "icons",
+    "setName": "ICONS",
+    "productGroup": "Game Mat",
+    "category": "Playmat",
+    "variantName": "White",
+    "variantSlug": "white",
+    "imageURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/main/accessories/images/icons_icons-game-mat_white.jpg",
+    "productPageUrl": "https://www.gamegenic.com/product/star-wars-unlimited-icons-game-mat/",
+    "directUrl": "https://www.gamegenic.com/product/star-wars-unlimited-icons-game-mat/?attribute_pa_color=white",
+    "acquired": false,
+    "setOrder": 202611
+  },
+  {
+    "id": "icons_white_premium-art-sleeves",
+    "setCode": "icons",
+    "setName": "ICONS",
+    "productGroup": "Premium Art Sleeves",
+    "category": "Sleeves",
+    "variantName": "White",
+    "variantSlug": "white",
+    "imageURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/main/accessories/images/icons_icons-premium-art-sleeves_white.jpg",
+    "productPageUrl": "https://www.gamegenic.com/product/star-wars-unlimited-icons-premium-art-sleeves/",
+    "directUrl": "https://www.gamegenic.com/product/star-wars-unlimited-icons-premium-art-sleeves/?attribute_pa_color=white",
+    "acquired": false,
+    "setOrder": 202611
+  },
+  {
+    "id": "icons_white_double-soft-crate",
+    "setCode": "icons",
+    "setName": "ICONS",
+    "productGroup": "Double Soft Crate",
+    "category": "Storage",
+    "variantName": "White",
+    "variantSlug": "white",
+    "imageURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/main/accessories/images/icons_icons-double-soft-crate_white.jpg",
+    "productPageUrl": "https://www.gamegenic.com/product/star-wars-unlimited-icons-double-soft-crate/",
+    "directUrl": "https://www.gamegenic.com/product/star-wars-unlimited-icons-double-soft-crate/?attribute_pa_color=white",
+    "acquired": false,
+    "setOrder": 202611
   }
 ]
