@@ -404,5 +404,26 @@
     "slug": "star-wars-unlimited-hmw-deck-pod",
     "productGroup": "Deck Pod",
     "category": "Deck Pod"
+  },
+  {
+    "setCode": "icons",
+    "setName": "ICONS",
+    "slug": "star-wars-unlimited-icons-game-mat",
+    "productGroup": "Game Mat",
+    "category": "Playmat"
+  },
+  {
+    "setCode": "icons",
+    "setName": "ICONS",
+    "slug": "star-wars-unlimited-icons-double-soft-crate",
+    "productGroup": "Double Soft Crate",
+    "category": "Storage"
+  },
+  {
+    "setCode": "icons",
+    "setName": "ICONS",
+    "slug": "star-wars-unlimited-icons-premium-art-sleeves",
+    "productGroup": "Premium Art Sleeves",
+    "category": "Sleeves"
   }
 ]
