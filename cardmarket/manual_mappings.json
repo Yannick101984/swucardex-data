@@ -497,16 +497,16 @@
   },
   {
     "set_code": "SHD",
-    "en_name": "Vambrace Grappleshot",
-    "card_number": 347,
+    "en_name": "Mandalorian Armor",
+    "card_number": 346,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
   },
   {
     "set_code": "SHD",
-    "en_name": "Unexpected Escape",
-    "card_number": 349,
+    "en_name": "Vambrace Grappleshot",
+    "card_number": 347,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -545,16 +545,16 @@
   },
   {
     "set_code": "SHD",
-    "en_name": "Inspiring Mentor",
-    "card_number": 373,
+    "en_name": "Enterprising Lackeys",
+    "card_number": 376,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
   },
   {
     "set_code": "SHD",
-    "en_name": "Enterprising Lackeys",
-    "card_number": 376,
+    "en_name": "Legal Authority",
+    "card_number": 393,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -579,14 +579,6 @@
     "set_code": "SHD",
     "en_name": "Pre Vizsla, Power Hungry",
     "card_number": 411,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SHD",
-    "en_name": "Heroic Renegade",
-    "card_number": 415,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -625,14 +617,6 @@
   },
   {
     "set_code": "SHD",
-    "en_name": "Kintan Intimidator",
-    "card_number": 452,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SHD",
     "en_name": "Bazine Netal, Spy for the First Order",
     "card_number": 453,
     "variant_type": "Hyperspace",
@@ -651,6 +635,14 @@
     "set_code": "SHD",
     "en_name": "Zuckuss, Bounty Hunter for Hire",
     "card_number": 459,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Triple Dark Raid",
+    "card_number": 463,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -924,6 +916,14 @@
     "en_name": "Ruthless Raider",
     "card_number": 398,
     "variant_type": "Hyperspace Foil",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Shoot First",
+    "card_number": 479,
+    "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
   },
@@ -1225,24 +1225,8 @@
   },
   {
     "set_code": "TWI",
-    "en_name": "The Invasion of Christophsis",
-    "card_number": 351,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "TWI",
     "en_name": "Echo, Valiant ARC Trooper",
     "card_number": 362,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "TWI",
-    "en_name": "Synchronized Strike",
-    "card_number": 370,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1267,14 +1251,6 @@
     "set_code": "TWI",
     "en_name": "Encouraging Leadership",
     "card_number": 394,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "TWI",
-    "en_name": "Mister Bones, I Performed Violence",
-    "card_number": 421,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1323,14 +1299,6 @@
     "set_code": "TWI",
     "en_name": "Droid Deployment",
     "card_number": 499,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "TWI",
-    "en_name": "Drop In",
-    "card_number": 511,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
