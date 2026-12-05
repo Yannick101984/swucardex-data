@@ -481,6 +481,14 @@
   },
   {
     "set_code": "SHD",
+    "en_name": "Mystic Reflection",
+    "card_number": 326,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
     "en_name": "Survivors' Gauntlet",
     "card_number": 338,
     "variant_type": "Hyperspace",
@@ -545,8 +553,8 @@
   },
   {
     "set_code": "SHD",
-    "en_name": "Enterprising Lackeys",
-    "card_number": 376,
+    "en_name": "Rule with Respect",
+    "card_number": 375,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -577,8 +585,8 @@
   },
   {
     "set_code": "SHD",
-    "en_name": "Pre Vizsla, Power Hungry",
-    "card_number": 411,
+    "en_name": "Koska Reeves, Loyal Nite Owl",
+    "card_number": 419,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -665,6 +673,14 @@
   },
   {
     "set_code": "SHD",
+    "en_name": "Zorii Bliss, Valiant Smuggler",
+    "card_number": 471,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
     "en_name": "Wanted",
     "card_number": 489,
     "variant_type": "Hyperspace",
@@ -683,6 +699,22 @@
     "set_code": "SHD",
     "en_name": "Altering the Deal",
     "card_number": 506,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Tech, Source of Insight",
+    "card_number": 510,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Wookiee Warrior",
+    "card_number": 511,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1193,6 +1225,14 @@
   },
   {
     "set_code": "TWI",
+    "en_name": "Calculating MagnaGuard",
+    "card_number": 306,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
     "en_name": "41st Elite Corps",
     "card_number": 318,
     "variant_type": "Hyperspace",
@@ -1265,16 +1305,16 @@
   },
   {
     "set_code": "TWI",
-    "en_name": "Blood Sport",
-    "card_number": 440,
+    "en_name": "Disaffected Senator",
+    "card_number": 424,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
   },
   {
     "set_code": "TWI",
-    "en_name": "Sabine Wren, You Can Count On Me",
-    "card_number": 460,
+    "en_name": "Blood Sport",
+    "card_number": 440,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1299,6 +1339,14 @@
     "set_code": "TWI",
     "en_name": "Droid Deployment",
     "card_number": 499,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
+    "en_name": "Aggrieved Parliamentarian",
+    "card_number": 512,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
