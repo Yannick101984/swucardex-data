@@ -1,5 +1,15 @@
 [
   {
+    "id": "ann-v1.8.0-update",
+    "title": "v1.8.0 disponible !",
+    "detail": "Nouveautés 1.8.0 :\n• Decks : scanne tes cartes physiques pour remplir un deck ou son sideboard\n• Vue Playset : exemplaires manquants par carte, filtre « Manquantes » et export\n• Paramètres de l'accueil : choisis tes barres de progression (Set complet, Master set, Playset)\n• Barres de progression aussi sur les sets spéciaux et promo\n• Wishlist : une carte est retirée dès que tu en possèdes le nombre voulu\n• Statistiques : cartes, variantes et exemplaires mieux distingués\n• Données des cartes 25 fois plus légères : moins de place et chargement plus rapide\n• Feuilles harmonisées et confirmation avant de perdre une saisie\n\n👉 Touchez « En savoir plus » ci-dessous pour mettre à jour l'application sur l'App Store.",
+    "color": "#1C7C54",
+    "url": "https://apps.apple.com/fr/app/swu-cardex/id6762050359",
+    "imageURL": null,
+    "date": "2026-12-05",
+    "changes": null
+  },
+  {
     "id": "ann-v1.7.0-update",
     "title": "v1.7.0 disponible !",
     "detail": "Nouveautés 1.7.0 :\n• Decks : cartes manquantes de ta collection signalées, format d'un deck modifiable (Premier, Éternel, Twin Suns)\n• Wishlist : nombre d'exemplaires voulus par carte, export au format Cardmarket\n• Import CSV de n'importe quel site, en mode Ajouter ou Remplacer\n• Fiche carte : lien « Voir sur Cardmarket » et mention des réimpressions\n• Scanner : vignettes en paysage pour les leaders et les bases\n• Nombreuses corrections (scanner, decks, mode sombre)\n\n👉 Touchez « En savoir plus » ci-dessous pour mettre à jour l'application sur l'App Store.",
