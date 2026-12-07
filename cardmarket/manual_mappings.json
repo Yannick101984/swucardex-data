@@ -953,6 +953,14 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "Devastator, Inescapable",
+    "card_number": 354,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "Wedge Antilles, Star of the Rebellion",
     "card_number": 364,
     "variant_type": "Hyperspace Foil",
@@ -971,6 +979,14 @@
     "set_code": "SOR",
     "en_name": "Benthic \"Two Tubes\", Partisan Lieutenant",
     "card_number": 419,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Infiltrator's Skill",
+    "card_number": 429,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1273,14 +1289,6 @@
   },
   {
     "set_code": "TWI",
-    "en_name": "Ki-Adi-Mundi, Composed and Confident",
-    "card_number": 337,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "TWI",
     "en_name": "Perilous Position",
     "card_number": 343,
     "variant_type": "Hyperspace",
@@ -1323,14 +1331,6 @@
     "set_code": "TWI",
     "en_name": "Disaffected Senator",
     "card_number": 424,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "TWI",
-    "en_name": "Blood Sport",
-    "card_number": 440,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
