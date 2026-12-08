@@ -969,6 +969,14 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "Traitorous",
+    "card_number": 386,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "Ruthless Raider",
     "card_number": 398,
     "variant_type": "Hyperspace Foil",
@@ -995,6 +1003,14 @@
     "set_code": "SOR",
     "en_name": "Shoot First",
     "card_number": 479,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Volunteer Soldier",
+    "card_number": 506,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1283,6 +1299,14 @@
     "set_code": "TWI",
     "en_name": "Captain Typho, Protecting the Senator",
     "card_number": 319,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
+    "en_name": "Infantry of the 212th",
+    "card_number": 334,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
