@@ -617,14 +617,6 @@
   },
   {
     "set_code": "SHD",
-    "en_name": "Covetous Rivals",
-    "card_number": 440,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SHD",
     "en_name": "Vambrace Flamethrower",
     "card_number": 446,
     "variant_type": "Hyperspace",
@@ -929,6 +921,22 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "Jedi Lightsaber",
+    "card_number": 319,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Rugged Survivors",
+    "card_number": 332,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "Cargo Juggernaut",
     "card_number": 333,
     "variant_type": "Hyperspace",
@@ -980,6 +988,14 @@
     "en_name": "Ruthless Raider",
     "card_number": 398,
     "variant_type": "Hyperspace Foil",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Sabine Wren, Explosives Artist",
+    "card_number": 405,
+    "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
   },
