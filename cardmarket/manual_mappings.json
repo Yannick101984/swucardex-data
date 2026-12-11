@@ -577,8 +577,32 @@
   },
   {
     "set_code": "SHD",
+    "en_name": "Commission",
+    "card_number": 396,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Choose Sides",
+    "card_number": 401,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
     "en_name": "Death Watch Loyalist",
     "card_number": 405,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Jango Fett, Renowned Bounty Hunter",
+    "card_number": 407,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -595,14 +619,6 @@
     "set_code": "SHD",
     "en_name": "Koska Reeves, Loyal Nite Owl",
     "card_number": 419,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SHD",
-    "en_name": "The Chaos of War",
-    "card_number": 428,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -659,14 +675,6 @@
     "set_code": "SHD",
     "en_name": "Coruscant Dissident",
     "card_number": 467,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SHD",
-    "en_name": "Liberated Slaves",
-    "card_number": 468,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -921,6 +929,14 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "The Ghost, Spectre Home Base",
+    "card_number": 316,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "Jedi Lightsaber",
     "card_number": 319,
     "variant_type": "Hyperspace",
@@ -972,6 +988,22 @@
     "en_name": "Wedge Antilles, Star of the Rebellion",
     "card_number": 364,
     "variant_type": "Hyperspace Foil",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Mercenary Company",
+    "card_number": 381,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Reinforcement Walker",
+    "card_number": 383,
+    "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
   },
@@ -1355,14 +1387,6 @@
     "set_code": "TWI",
     "en_name": "General's Blade",
     "card_number": 391,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "TWI",
-    "en_name": "Encouraging Leadership",
-    "card_number": 394,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
