@@ -473,6 +473,14 @@
   },
   {
     "set_code": "SHD",
+    "en_name": "Fennec Shand, Honoring the Deal",
+    "card_number": 295,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
     "en_name": "Doctor Pershing, Experimenting With Life",
     "card_number": 306,
     "variant_type": "Hyperspace",
@@ -483,6 +491,22 @@
     "set_code": "SHD",
     "en_name": "Mystic Reflection",
     "card_number": 326,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Sugi, Hired Guardian",
+    "card_number": 327,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Val, Loyal to the End",
+    "card_number": 333,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -513,14 +537,6 @@
   },
   {
     "set_code": "SHD",
-    "en_name": "Vambrace Grappleshot",
-    "card_number": 347,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SHD",
     "en_name": "Evidence of the Crime",
     "card_number": 350,
     "variant_type": "Hyperspace",
@@ -545,6 +561,14 @@
   },
   {
     "set_code": "SHD",
+    "en_name": "Crosshair, Following Orders",
+    "card_number": 356,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
     "en_name": "The Marauder, Shuttling the Bad Batch",
     "card_number": 371,
     "variant_type": "Hyperspace",
@@ -561,16 +585,16 @@
   },
   {
     "set_code": "SHD",
-    "en_name": "Legal Authority",
-    "card_number": 393,
+    "en_name": "Enforced Loyalty",
+    "card_number": 377,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
   },
   {
     "set_code": "SHD",
-    "en_name": "The Darksaber",
-    "card_number": 395,
+    "en_name": "Legal Authority",
+    "card_number": 393,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -593,8 +617,8 @@
   },
   {
     "set_code": "SHD",
-    "en_name": "Death Watch Loyalist",
-    "card_number": 405,
+    "en_name": "Punishing One, Dengar's Jumpmaster",
+    "card_number": 406,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -625,6 +649,22 @@
   },
   {
     "set_code": "SHD",
+    "en_name": "Wrecker, Boom!",
+    "card_number": 423,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Bo-Katan Kryze, Fighting For Mandalore",
+    "card_number": 426,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
     "en_name": "Stolen Landspeeder",
     "card_number": 430,
     "variant_type": "Hyperspace",
@@ -633,8 +673,24 @@
   },
   {
     "set_code": "SHD",
+    "en_name": "Hunting Nexu",
+    "card_number": 437,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
     "en_name": "Vambrace Flamethrower",
     "card_number": 446,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Daring Raid",
+    "card_number": 447,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -673,8 +729,16 @@
   },
   {
     "set_code": "SHD",
-    "en_name": "Coruscant Dissident",
-    "card_number": 467,
+    "en_name": "L3-37, Droid Revolutionary",
+    "card_number": 465,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Omega, Part of the Squad",
+    "card_number": 466,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -683,6 +747,22 @@
     "set_code": "SHD",
     "en_name": "Zorii Bliss, Valiant Smuggler",
     "card_number": 471,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Let the Wookiee Win",
+    "card_number": 473,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Tobias Beckett, I Trust No One",
+    "card_number": 485,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -699,6 +779,14 @@
     "set_code": "SHD",
     "en_name": "Bounty Posting",
     "card_number": 495,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Swoop Down",
+    "card_number": 497,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -723,6 +811,14 @@
     "set_code": "SHD",
     "en_name": "Wookiee Warrior",
     "card_number": 511,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "This Is The Way",
+    "card_number": 514,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -897,6 +993,14 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "Han Solo, Audacious Smuggler",
+    "card_number": 283,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "Security Complex",
     "card_number": 285,
     "variant_type": "Hyperspace Foil",
@@ -945,6 +1049,14 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "Baze Malbus, Temple Guardian",
+    "card_number": 330,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "Rugged Survivors",
     "card_number": 332,
     "variant_type": "Hyperspace",
@@ -955,6 +1067,14 @@
     "set_code": "SOR",
     "en_name": "Cargo Juggernaut",
     "card_number": 333,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Electrostaff",
+    "card_number": 336,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -977,6 +1097,22 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "Emperor's Royal Guard",
+    "card_number": 347,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Rukh, Thrawn's Assassin",
+    "card_number": 349,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "Devastator, Inescapable",
     "card_number": 354,
     "variant_type": "Hyperspace",
@@ -988,6 +1124,22 @@
     "en_name": "Wedge Antilles, Star of the Rebellion",
     "card_number": 364,
     "variant_type": "Hyperspace Foil",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "U-Wing Reinforcement",
+    "card_number": 368,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Consortium StarViper",
+    "card_number": 376,
+    "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
   },
@@ -1011,6 +1163,14 @@
     "set_code": "SOR",
     "en_name": "Traitorous",
     "card_number": 386,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Seventh Sister, Implacable Inquisitor",
+    "card_number": 397,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1049,8 +1209,40 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "Smoke and Cinders",
+    "card_number": 437,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "I Had No Choice",
+    "card_number": 450,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Spark of Rebellion",
+    "card_number": 462,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "Shoot First",
     "card_number": 479,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Medal Ceremony",
+    "card_number": 503,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1353,6 +1545,14 @@
   },
   {
     "set_code": "TWI",
+    "en_name": "Hello There",
+    "card_number": 325,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
     "en_name": "Infantry of the 212th",
     "card_number": 334,
     "variant_type": "Hyperspace",
@@ -1369,8 +1569,32 @@
   },
   {
     "set_code": "TWI",
+    "en_name": "I Have the High Ground",
+    "card_number": 345,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
+    "en_name": "Guarding the Way",
+    "card_number": 347,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
     "en_name": "Echo, Valiant ARC Trooper",
     "card_number": 362,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
+    "en_name": "Advanced Recon Commando",
+    "card_number": 365,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1395,6 +1619,14 @@
     "set_code": "TWI",
     "en_name": "General's Blade",
     "card_number": 391,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
+    "en_name": "Darth Maul, Revenge At Last",
+    "card_number": 403,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
