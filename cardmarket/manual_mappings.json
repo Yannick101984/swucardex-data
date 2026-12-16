@@ -481,8 +481,8 @@
   },
   {
     "set_code": "SHD",
-    "en_name": "Doctor Pershing, Experimenting With Life",
-    "card_number": 306,
+    "en_name": "The Client, Dictated by Discretion",
+    "card_number": 308,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -545,14 +545,6 @@
   },
   {
     "set_code": "SHD",
-    "en_name": "Fell the Dragon",
-    "card_number": 351,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SHD",
     "en_name": "Outland TIE Vanguard",
     "card_number": 354,
     "variant_type": "Hyperspace",
@@ -577,6 +569,14 @@
   },
   {
     "set_code": "SHD",
+    "en_name": "General Rieekan, Defensive Strategist",
+    "card_number": 372,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
     "en_name": "Rule with Respect",
     "card_number": 375,
     "variant_type": "Hyperspace",
@@ -587,6 +587,14 @@
     "set_code": "SHD",
     "en_name": "Enforced Loyalty",
     "card_number": 377,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Weequay Pirate Gang",
+    "card_number": 388,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -649,6 +657,14 @@
   },
   {
     "set_code": "SHD",
+    "en_name": "Poe Dameron, Quick to Improvise",
+    "card_number": 422,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
     "en_name": "Wrecker, Boom!",
     "card_number": 423,
     "variant_type": "Hyperspace",
@@ -697,16 +713,16 @@
   },
   {
     "set_code": "SHD",
-    "en_name": "Bazine Netal, Spy for the First Order",
-    "card_number": 453,
+    "en_name": "Lurking TIE Phantom",
+    "card_number": 456,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
   },
   {
     "set_code": "SHD",
-    "en_name": "Lurking TIE Phantom",
-    "card_number": 456,
+    "en_name": "4-LOM, Bounty Hunter for Hire",
+    "card_number": 457,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -771,6 +787,14 @@
     "set_code": "SHD",
     "en_name": "Wanted",
     "card_number": 489,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Enticing Reward",
+    "card_number": 490,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1121,6 +1145,14 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "Bail Organa, Rebel Councilor",
+    "card_number": 358,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "Wedge Antilles, Star of the Rebellion",
     "card_number": 364,
     "variant_type": "Hyperspace Foil",
@@ -1233,8 +1265,24 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "Crafty Smuggler",
+    "card_number": 469,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "Shoot First",
     "card_number": 479,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Viper Probe Droid",
+    "card_number": 489,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1529,6 +1577,14 @@
   },
   {
     "set_code": "TWI",
+    "en_name": "Providence Destroyer",
+    "card_number": 311,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
     "en_name": "41st Elite Corps",
     "card_number": 318,
     "variant_type": "Hyperspace",
@@ -1537,8 +1593,8 @@
   },
   {
     "set_code": "TWI",
-    "en_name": "Captain Typho, Protecting the Senator",
-    "card_number": 319,
+    "en_name": "Knight of the Republic",
+    "card_number": 322,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1601,6 +1657,14 @@
   },
   {
     "set_code": "TWI",
+    "en_name": "Manufactured Soldiers",
+    "card_number": 373,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
     "en_name": "501st Liberator",
     "card_number": 379,
     "variant_type": "Hyperspace",
@@ -1635,6 +1699,22 @@
     "set_code": "TWI",
     "en_name": "Disaffected Senator",
     "card_number": 424,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
+    "en_name": "Heavy Persuader Tank",
+    "card_number": 434,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
+    "en_name": "Clone Cohort",
+    "card_number": 436,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
