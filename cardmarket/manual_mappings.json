@@ -481,6 +481,14 @@
   },
   {
     "set_code": "SHD",
+    "en_name": "Pyke Sentinel",
+    "card_number": 307,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
     "en_name": "The Client, Dictated by Discretion",
     "card_number": 308,
     "variant_type": "Hyperspace",
@@ -507,6 +515,14 @@
     "set_code": "SHD",
     "en_name": "Val, Loyal to the End",
     "card_number": 333,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Embo, Stoic and Resolute",
+    "card_number": 334,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -593,6 +609,30 @@
   },
   {
     "set_code": "SHD",
+    "en_name": "Gamorrean Retainer",
+    "card_number": 381,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Privateer Crew",
+    "card_number": 382,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Reputable Hunter",
+    "card_number": 386,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
     "en_name": "Weequay Pirate Gang",
     "card_number": 388,
     "variant_type": "Hyperspace",
@@ -609,8 +649,24 @@
   },
   {
     "set_code": "SHD",
+    "en_name": "Price on Your Head",
+    "card_number": 394,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
     "en_name": "Commission",
     "card_number": 396,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Moment of Glory",
+    "card_number": 399,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -635,6 +691,14 @@
     "set_code": "SHD",
     "en_name": "Jango Fett, Renowned Bounty Hunter",
     "card_number": 407,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Krrsantan, Muscle for Hire",
+    "card_number": 408,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -777,6 +841,22 @@
   },
   {
     "set_code": "SHD",
+    "en_name": "Spare the Target",
+    "card_number": 474,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Chain Code Collector",
+    "card_number": 484,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
     "en_name": "Tobias Beckett, I Trust No One",
     "card_number": 485,
     "variant_type": "Hyperspace",
@@ -801,6 +881,14 @@
   },
   {
     "set_code": "SHD",
+    "en_name": "Unrefusable Offer",
+    "card_number": 493,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
     "en_name": "Bounty Posting",
     "card_number": 495,
     "variant_type": "Hyperspace",
@@ -811,6 +899,14 @@
     "set_code": "SHD",
     "en_name": "Swoop Down",
     "card_number": 497,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Surprise Strike",
+    "card_number": 498,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1057,6 +1153,14 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "Restored ARC-170",
+    "card_number": 310,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "The Ghost, Spectre Home Base",
     "card_number": 316,
     "variant_type": "Hyperspace",
@@ -1116,6 +1220,14 @@
     "en_name": "Admiral Piett, Captain of the Executor",
     "card_number": 344,
     "variant_type": "Hyperspace Foil",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Seasoned Shoretrooper",
+    "card_number": 346,
+    "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
   },
@@ -1283,6 +1395,14 @@
     "set_code": "SOR",
     "en_name": "Viper Probe Droid",
     "card_number": 489,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Maximum Firepower",
+    "card_number": 494,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1635,6 +1755,14 @@
     "set_code": "TWI",
     "en_name": "Guarding the Way",
     "card_number": 347,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
+    "en_name": "Admiral Trench, Holding the Line",
+    "card_number": 358,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
