@@ -593,14 +593,6 @@
   },
   {
     "set_code": "SHD",
-    "en_name": "Rule with Respect",
-    "card_number": 375,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SHD",
     "en_name": "Enforced Loyalty",
     "card_number": 377,
     "variant_type": "Hyperspace",
@@ -681,6 +673,14 @@
   },
   {
     "set_code": "SHD",
+    "en_name": "Guavian Antagonizer",
+    "card_number": 403,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
     "en_name": "Punishing One, Dengar's Jumpmaster",
     "card_number": 406,
     "variant_type": "Hyperspace",
@@ -705,16 +705,16 @@
   },
   {
     "set_code": "SHD",
-    "en_name": "Cassian Andor, Rebellions Are Built On Hope",
-    "card_number": 417,
+    "en_name": "Headhunting",
+    "card_number": 414,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
   },
   {
     "set_code": "SHD",
-    "en_name": "Koska Reeves, Loyal Nite Owl",
-    "card_number": 419,
+    "en_name": "Cassian Andor, Rebellions Are Built On Hope",
+    "card_number": 417,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -739,6 +739,14 @@
     "set_code": "SHD",
     "en_name": "Bo-Katan Kryze, Fighting For Mandalore",
     "card_number": 426,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Reckless Gunslinger",
+    "card_number": 429,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -793,14 +801,6 @@
   },
   {
     "set_code": "SHD",
-    "en_name": "Zuckuss, Bounty Hunter for Hire",
-    "card_number": 459,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SHD",
     "en_name": "Triple Dark Raid",
     "card_number": 463,
     "variant_type": "Hyperspace",
@@ -819,14 +819,6 @@
     "set_code": "SHD",
     "en_name": "Omega, Part of the Squad",
     "card_number": 466,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SHD",
-    "en_name": "Zorii Bliss, Valiant Smuggler",
-    "card_number": 471,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1177,6 +1169,14 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "Distant Patroller",
+    "card_number": 325,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "Baze Malbus, Temple Guardian",
     "card_number": 330,
     "variant_type": "Hyperspace",
@@ -1387,6 +1387,14 @@
     "set_code": "SOR",
     "en_name": "Shoot First",
     "card_number": 479,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Surprise Strike",
+    "card_number": 482,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1681,14 +1689,6 @@
   },
   {
     "set_code": "TWI",
-    "en_name": "On Top of Things",
-    "card_number": 19,
-    "variant_type": "Weekly Play",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "TWI",
     "en_name": "Calculating MagnaGuard",
     "card_number": 306,
     "variant_type": "Hyperspace",
@@ -1761,8 +1761,24 @@
   },
   {
     "set_code": "TWI",
+    "en_name": "MagnaGuard Wing Leader",
+    "card_number": 355,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
     "en_name": "Admiral Trench, Holding the Line",
     "card_number": 358,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
+    "en_name": "Consolidation of Power",
+    "card_number": 361,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
