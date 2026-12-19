@@ -1177,6 +1177,14 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "Guardian of the Whills",
+    "card_number": 326,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "Baze Malbus, Temple Guardian",
     "card_number": 330,
     "variant_type": "Hyperspace",
@@ -1265,6 +1273,14 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "Battlefield Marine",
+    "card_number": 359,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "Wedge Antilles, Star of the Rebellion",
     "card_number": 364,
     "variant_type": "Hyperspace Foil",
@@ -1275,6 +1291,14 @@
     "set_code": "SOR",
     "en_name": "U-Wing Reinforcement",
     "card_number": 368,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Patrolling V-Wing",
+    "card_number": 375,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1331,14 +1355,6 @@
     "set_code": "SOR",
     "en_name": "Sabine Wren, Explosives Artist",
     "card_number": 405,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SOR",
-    "en_name": "Benthic \"Two Tubes\", Partisan Lieutenant",
-    "card_number": 419,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
