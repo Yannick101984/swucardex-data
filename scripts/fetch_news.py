@@ -74,7 +74,7 @@ def to_news_entry(article: dict) -> dict | None:
     return {
         "id": slug,
         "title": strip_markdown(title),
-        "imageURL": (article.get("thumbnail") or {}).get("url", ""),
+        "imageURL": (article.get("thumbnail") or {}).get("url") or None,
         "link": link,
         "date": published_at[:10],
         "summary": strip_markdown(article.get("excerpt") or ""),
