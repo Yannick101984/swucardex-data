@@ -30,7 +30,7 @@ jobs:
           python-version: "3.11"
 
       - name: Installer les dépendances
-        run: pip install requests Pillow
+        run: pip install requests
 
       - name: Comparer les sets avec l'API SWU
         env:
