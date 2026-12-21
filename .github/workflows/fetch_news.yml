@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "47 4 * * *"   # tous les jours à 04h47 UTC (créneau peu chargé)
   workflow_dispatch:        # déclenchement manuel depuis GitHub
+    inputs:
+      rebuild:
+        description: "Reconstruire news.json entièrement depuis l'API (à faire une fois sur main après la promotion du #45)"
+        type: boolean
+        default: false
 
 jobs:
   fetch:
@@ -28,7 +33,7 @@ jobs:
           python-version: "3.11"
 
       - name: Récupérer les articles et mettre à jour news.json
-        run: python3 scripts/fetch_news.py --repo-root . --page-size 20
+        run: python3 scripts/fetch_news.py --repo-root . --page-size 20 ${{ inputs.rebuild && '--rebuild' || '' }}
 
       - name: Commit et push si modifié
         run: |
