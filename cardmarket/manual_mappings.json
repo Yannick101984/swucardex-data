@@ -561,6 +561,14 @@
   },
   {
     "set_code": "SHD",
+    "en_name": "Salacious Crumb, Obnoxious Pet",
+    "card_number": 353,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
     "en_name": "Outland TIE Vanguard",
     "card_number": 354,
     "variant_type": "Hyperspace",
@@ -571,6 +579,14 @@
     "set_code": "SHD",
     "en_name": "Crosshair, Following Orders",
     "card_number": 356,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Modded Cohort",
+    "card_number": 369,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -809,6 +825,14 @@
   },
   {
     "set_code": "SHD",
+    "en_name": "Cartel Turncoat",
+    "card_number": 464,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
     "en_name": "L3-37, Droid Revolutionary",
     "card_number": 465,
     "variant_type": "Hyperspace",
@@ -857,6 +881,14 @@
   },
   {
     "set_code": "SHD",
+    "en_name": "Fennec Shand, Loyal Sharpshooter",
+    "card_number": 488,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
     "en_name": "Wanted",
     "card_number": 489,
     "variant_type": "Hyperspace",
@@ -883,6 +915,14 @@
     "set_code": "SHD",
     "en_name": "Bounty Posting",
     "card_number": 495,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Ma Klounkee",
+    "card_number": 496,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1225,6 +1265,22 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "It Binds All Things",
+    "card_number": 340,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Vanquish",
+    "card_number": 343,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "Admiral Piett, Captain of the Executor",
     "card_number": 344,
     "variant_type": "Hyperspace Foil",
@@ -1243,6 +1299,14 @@
     "set_code": "SOR",
     "en_name": "Emperor's Royal Guard",
     "card_number": 347,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Superlaser Technician",
+    "card_number": 348,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1345,9 +1409,9 @@
   },
   {
     "set_code": "SOR",
-    "en_name": "Ruthless Raider",
-    "card_number": 398,
-    "variant_type": "Hyperspace Foil",
+    "en_name": "Fallen Lightsaber",
+    "card_number": 400,
+    "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
   },
@@ -1355,6 +1419,22 @@
     "set_code": "SOR",
     "en_name": "Sabine Wren, Explosives Artist",
     "card_number": 405,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Fighters for Freedom",
+    "card_number": 406,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Wolffe, Suspicious Veteran",
+    "card_number": 423,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1393,8 +1473,32 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "Greedo, Slow on the Draw",
+    "card_number": 466,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "Crafty Smuggler",
     "card_number": 469,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Strafing Gunship",
+    "card_number": 474,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Syndicate Lackeys",
+    "card_number": 475,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1745,8 +1849,24 @@
   },
   {
     "set_code": "TWI",
+    "en_name": "Compassionate Senator",
+    "card_number": 329,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
     "en_name": "Infantry of the 212th",
     "card_number": 334,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
+    "en_name": "Foresight",
+    "card_number": 341,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1881,8 +2001,16 @@
   },
   {
     "set_code": "TWI",
-    "en_name": "Clear the Field",
-    "card_number": 464,
+    "en_name": "Plo Koon, Koh-to-yah!",
+    "card_number": 461,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
+    "en_name": "Aid from the Innocent",
+    "card_number": 466,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
