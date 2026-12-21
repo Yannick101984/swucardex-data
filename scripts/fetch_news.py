@@ -4,65 +4,80 @@
 from __future__ import annotations
 
 import argparse
+import itertools
 import json
+import re
 import sys
 import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
 
-API_URL = "https://admin.starwarsunlimited.com/api/articles"
-ARTICLE_LINK_TEMPLATE = "https://starwarsunlimited.com/fr/articles/{slug}"
+API_URL = "https://back.starwarsunlimited.com/api/news"
 USER_AGENT = "Mozilla/5.0 (compatible; swucardex-news-bot/1.0)"
+FIELDS = ("slug", "title", "publishedAt", "thumbnail", "excerpt", "locale", "fullUrl")
 
 
-def fetch_articles(page_size: int) -> list[dict]:
-    params = [
-        ("pagination[page]", "1"),
-        ("pagination[pageSize]", str(page_size)),
-        ("sort[0]", "publishedAt:desc"),
-        ("locale", "fr"),
-        ("populate", "mainImage"),
-    ]
+def fetch_page(page: int, page_size: int) -> dict:
+    params = {
+        "locale": "fr",
+        "sort": "-publishedAt",
+        "limit": str(page_size),
+        "page": str(page),
+        "depth": "1",
+        **{f"select[{field}]": "true" for field in FIELDS},
+    }
     url = f"{API_URL}?{urllib.parse.urlencode(params)}"
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
 
     try:
         with urllib.request.urlopen(request, timeout=30) as response:
             payload = json.load(response)
-    except (urllib.error.URLError, urllib.error.HTTPError) as exc:
+    except urllib.error.URLError as exc:
         sys.exit(f"Erreur réseau lors de l'appel à l'API SWU : {exc}")
     except json.JSONDecodeError as exc:
         sys.exit(f"Réponse API SWU illisible (JSON invalide) : {exc}")
 
-    if "data" not in payload or not isinstance(payload["data"], list):
-        sys.exit("Réponse API SWU inattendue : clé 'data' absente ou invalide. "
-                  "Le format de l'API a peut-être changé.")
+    if not isinstance(payload.get("docs"), list):
+        sys.exit("Réponse API SWU inattendue : clé 'docs' absente ou invalide. "
+                 "Le format de l'API a peut-être changé.")
+    return payload
 
-    return payload["data"]
+
+def fetch_articles(page_size: int, all_pages: bool) -> list[dict]:
+    articles: list[dict] = []
+    for page in itertools.count(1):
+        payload = fetch_page(page, page_size)
+        articles.extend(payload["docs"])
+        if not all_pages or not payload.get("hasNextPage"):
+            break
+
+    if not articles:
+        sys.exit("Aucun article renvoyé par l'API SWU : arrêt sans modifier news.json.")
+    return articles
+
+
+def strip_markdown(text: str) -> str:
+    return re.sub(r"\*+", "", text).strip()
 
 
 def to_news_entry(article: dict) -> dict | None:
-    attributes = article.get("attributes", {})
-    slug = attributes.get("slug")
-    title = attributes.get("title")
-    published_at = attributes.get("publishedAt")
+    slug = article.get("slug")
+    title = article.get("title")
+    published_at = article.get("publishedAt")
+    link = article.get("fullUrl")
 
-    if not slug or not title or not published_at:
-        print(f"Article ignoré (champs requis manquants) : id={article.get('id')}",
-              file=sys.stderr)
+    if not slug or not title or not published_at or not link:
+        print(f"Article ignoré (champs requis manquants) : id={article.get('id')}", file=sys.stderr)
         return None
-
-    image_data = (attributes.get("mainImage") or {}).get("data") or {}
-    image_url = image_data.get("attributes", {}).get("url", "")
 
     return {
         "id": slug,
-        "title": title,
-        "imageURL": image_url,
-        "link": ARTICLE_LINK_TEMPLATE.format(slug=slug),
+        "title": strip_markdown(title),
+        "imageURL": (article.get("thumbnail") or {}).get("url", ""),
+        "link": link,
         "date": published_at[:10],
-        "summary": attributes.get("description") or "",
+        "summary": strip_markdown(article.get("excerpt") or ""),
     }
 
 
@@ -73,34 +88,39 @@ def load_existing(news_path: Path) -> list[dict]:
         return json.load(f)
 
 
+def merge(existing: list[dict], fetched: list[dict]) -> tuple[list[dict], int, int]:
+    by_id = {e["id"]: e for e in existing}
+    added = sum(e["id"] not in by_id for e in fetched)
+    updated = sum(e["id"] in by_id and by_id[e["id"]] != e for e in fetched)
+    by_id.update((e["id"], e) for e in fetched)
+    merged = sorted(by_id.values(), key=lambda e: (e["date"], e["id"]), reverse=True)
+    return merged, added, updated
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repo-root", default=".", help="Racine du repo swucardex-data")
     parser.add_argument("--news-path", default="news.json",
-                         help="Chemin du fichier news.json relatif à --repo-root")
+                        help="Chemin du fichier news.json relatif à --repo-root")
     parser.add_argument("--page-size", type=int, default=20,
-                         help="Nombre d'articles les plus récents à récupérer depuis l'API")
+                        help="Nombre d'articles par page demandée à l'API")
+    parser.add_argument("--all", action="store_true",
+                        help="Lire toutes les pages (rattrapage complet) au lieu de la première seulement")
     args = parser.parse_args()
 
     news_path = Path(args.repo_root) / args.news_path
 
-    articles = fetch_articles(args.page_size)
-    fetched_entries = [entry for a in articles if (entry := to_news_entry(a)) is not None]
-    fetched_entries.sort(key=lambda e: e["date"], reverse=True)
+    articles = fetch_articles(args.page_size, args.all)
+    fetched = [entry for a in articles if (entry := to_news_entry(a)) is not None]
 
-    existing_entries = load_existing(news_path)
-    existing_ids = {e["id"] for e in existing_entries}
-
-    new_entries = [e for e in fetched_entries if e["id"] not in existing_ids]
-    merged = new_entries + existing_entries
-    merged.sort(key=lambda e: e["date"], reverse=True)
+    merged, added, updated = merge(load_existing(news_path), fetched)
 
     news_path.parent.mkdir(parents=True, exist_ok=True)
     with news_path.open("w", encoding="utf-8") as f:
         json.dump(merged, f, ensure_ascii=False, indent=2)
         f.write("\n")
 
-    print(f"{len(new_entries)} nouvel(s) article(s) ajouté(s) à {news_path}")
+    print(f"{added} nouvel(s) article(s), {updated} mis à jour, {len(merged)} au total dans {news_path}")
 
 
 if __name__ == "__main__":
