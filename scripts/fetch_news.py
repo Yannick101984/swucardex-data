@@ -106,14 +106,17 @@ def main() -> None:
                         help="Nombre d'articles par page demandée à l'API")
     parser.add_argument("--all", action="store_true",
                         help="Lire toutes les pages (rattrapage complet) au lieu de la première seulement")
+    parser.add_argument("--rebuild", action="store_true",
+                        help="Reconstruire news.json depuis l'API sans tenir compte du fichier existant (implique --all)")
     args = parser.parse_args()
 
     news_path = Path(args.repo_root) / args.news_path
 
-    articles = fetch_articles(args.page_size, args.all)
+    articles = fetch_articles(args.page_size, args.all or args.rebuild)
     fetched = [entry for a in articles if (entry := to_news_entry(a)) is not None]
 
-    merged, added, updated = merge(load_existing(news_path), fetched)
+    existing = [] if args.rebuild else load_existing(news_path)
+    merged, added, updated = merge(existing, fetched)
 
     news_path.parent.mkdir(parents=True, exist_ok=True)
     with news_path.open("w", encoding="utf-8") as f:
