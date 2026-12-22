@@ -585,6 +585,14 @@
   },
   {
     "set_code": "SHD",
+    "en_name": "Remnant Reserves",
+    "card_number": 362,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
     "en_name": "Modded Cohort",
     "card_number": 369,
     "variant_type": "Hyperspace",
@@ -755,6 +763,14 @@
     "set_code": "SHD",
     "en_name": "Bo-Katan Kryze, Fighting For Mandalore",
     "card_number": 426,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
+    "en_name": "Wild Rancor",
+    "card_number": 427,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -947,14 +963,6 @@
     "set_code": "SHD",
     "en_name": "Altering the Deal",
     "card_number": 506,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SHD",
-    "en_name": "Tech, Source of Insight",
-    "card_number": 510,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1355,6 +1363,14 @@
     "set_code": "SOR",
     "en_name": "U-Wing Reinforcement",
     "card_number": 368,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Frontline Shuttle",
+    "card_number": 374,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1825,6 +1841,14 @@
   },
   {
     "set_code": "TWI",
+    "en_name": "Outspoken Representative",
+    "card_number": 316,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
     "en_name": "41st Elite Corps",
     "card_number": 318,
     "variant_type": "Hyperspace",
@@ -1851,14 +1875,6 @@
     "set_code": "TWI",
     "en_name": "Compassionate Senator",
     "card_number": 329,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "TWI",
-    "en_name": "Infantry of the 212th",
-    "card_number": 334,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
