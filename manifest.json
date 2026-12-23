@@ -53,7 +53,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "twi",
@@ -76,7 +76,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "jtl",
@@ -122,7 +122,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 2
+      "langPackVersion": 3
     },
     {
       "id": "sec",
@@ -398,7 +398,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 2
+      "langPackVersion": 3
     },
     {
       "id": "p26",
@@ -421,7 +421,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 2
+      "langPackVersion": 3
     },
     {
       "id": "secp",
@@ -674,7 +674,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 2
+      "langPackVersion": 3
     },
     {
       "id": "g26",
@@ -689,7 +689,12 @@
       "artworkURL": null,
       "dataURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/main/sets/g26.json",
       "dataURLv3": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/main/sets/v3/g26.json",
-      "langPacksURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/main/sets/lang/{locale}/g26.json"
+      "langPacksURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/main/sets/lang/{locale}/g26.json",
+      "langPackLocales": [
+        "fr",
+        "en"
+      ],
+      "langPackVersion": 1
     },
     {
       "id": "sky",
@@ -704,7 +709,15 @@
       "artworkURL": null,
       "dataURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/main/sets/sky.json",
       "dataURLv3": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/main/sets/v3/sky.json",
-      "langPacksURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/main/sets/lang/{locale}/sky.json"
+      "langPacksURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/main/sets/lang/{locale}/sky.json",
+      "langPackLocales": [
+        "fr",
+        "en",
+        "de",
+        "es",
+        "it"
+      ],
+      "langPackVersion": 1
     }
   ]
 }
