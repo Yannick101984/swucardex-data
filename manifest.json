@@ -122,7 +122,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "sec",
@@ -398,7 +398,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "p26",
@@ -421,7 +421,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "secp",
@@ -674,7 +674,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "g26",
@@ -689,7 +689,11 @@
       "artworkURL": null,
       "dataURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/g26.json",
       "dataURLv3": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/v3/g26.json",
-      "langPacksURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/lang/{locale}/g26.json"
+      "langPacksURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/lang/{locale}/g26.json",
+      "langPackLocales": [
+        "fr"
+      ],
+      "langPackVersion": 1
     },
     {
       "id": "sky",
@@ -704,7 +708,11 @@
       "artworkURL": null,
       "dataURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/sky.json",
       "dataURLv3": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/v3/sky.json",
-      "langPacksURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/lang/{locale}/sky.json"
+      "langPacksURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/lang/{locale}/sky.json",
+      "langPackLocales": [
+        "fr"
+      ],
+      "langPackVersion": 1
     }
   ]
 }
