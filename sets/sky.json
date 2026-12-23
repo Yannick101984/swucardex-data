@@ -25,13 +25,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003a_SWH10_SBVLX_Kylo Ren_FR-1.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sky/0003a_SWH10_SBVLX_Kylo_Ren_FR-1.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003a_SWH10_SBVLX_Kylo Ren_FR-1-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sky/0003a_SWH10_SBVLX_Kylo_Ren_FR-1-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003a_SWH10_SBVLX_Kylo Ren_FR-1-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sky/0003a_SWH10_SBVLX_Kylo_Ren_FR-1-xxsmall.webp"
                 }
               }
             }
@@ -197,13 +197,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0014a_SWH10_SRHLX_Rey_FR-1.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sky/0014a_SWH10_SRHLX_Rey_FR-1.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0014a_SWH10_SRHLX_Rey_FR-1-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sky/0014a_SWH10_SRHLX_Rey_FR-1-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0014a_SWH10_SRHLX_Rey_FR-1-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sky/0014a_SWH10_SRHLX_Rey_FR-1-xxsmall.webp"
                 }
               }
             }
