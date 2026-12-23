@@ -64,6 +64,30 @@
     "note": ""
   },
   {
+    "set_code": "G26",
+    "en_name": "Moff Gideon, Cold Calling",
+    "card_number": 1,
+    "variant_type": "Gift Box",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "G26",
+    "en_name": "General Veers, Prepared",
+    "card_number": 2,
+    "variant_type": "Gift Box",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "G26",
+    "en_name": "Chewbacca, Cool Backpack",
+    "card_number": 3,
+    "variant_type": "Gift Box",
+    "idProduct": null,
+    "note": ""
+  },
+  {
     "set_code": "JTL",
     "en_name": "TIE Fighter",
     "card_number": 1,
@@ -228,6 +252,38 @@
     "en_name": "Razor Crest, Outfitted Armament",
     "card_number": 2,
     "variant_type": "Movie Promo",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "P25",
+    "en_name": "Anakin Skywalker, Champion of Mortis",
+    "card_number": 150,
+    "variant_type": "SQ Judge",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "P26",
+    "en_name": "Open Fire",
+    "card_number": 276,
+    "variant_type": "Weekly Play",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "P26",
+    "en_name": "Hera Syndulla, Against the Odds",
+    "card_number": 277,
+    "variant_type": "Weekly Play",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "P26",
+    "en_name": "Qui-Gon Jinn, Unwavering Belief",
+    "card_number": 278,
+    "variant_type": "Weekly Play",
     "idProduct": null,
     "note": ""
   },
@@ -729,6 +785,14 @@
   },
   {
     "set_code": "SHD",
+    "en_name": "Trandoshan Hunters",
+    "card_number": 409,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
     "en_name": "Headhunting",
     "card_number": 414,
     "variant_type": "Hyperspace",
@@ -992,6 +1056,22 @@
     "note": ""
   },
   {
+    "set_code": "SKY",
+    "en_name": "Kylo Ren, Force Majeure",
+    "card_number": 3,
+    "variant_type": "Standard",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SKY",
+    "en_name": "Rey, Tous les Jedi",
+    "card_number": 14,
+    "variant_type": "Standard",
+    "idProduct": null,
+    "note": ""
+  },
+  {
     "set_code": "SOR",
     "en_name": "Darth Vader, Dark Lord of the Sith",
     "card_number": 1,
@@ -1201,22 +1281,6 @@
   },
   {
     "set_code": "SOR",
-    "en_name": "The Ghost, Spectre Home Base",
-    "card_number": 316,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SOR",
-    "en_name": "Jedi Lightsaber",
-    "card_number": 319,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SOR",
     "en_name": "Distant Patroller",
     "card_number": 325,
     "variant_type": "Hyperspace",
@@ -1227,6 +1291,14 @@
     "set_code": "SOR",
     "en_name": "Guardian of the Whills",
     "card_number": 326,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Wilderness Fighter",
+    "card_number": 329,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1433,6 +1505,14 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "SpecForce Soldier",
+    "card_number": 403,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "Sabine Wren, Explosives Artist",
     "card_number": 405,
     "variant_type": "Hyperspace",
@@ -1467,6 +1547,14 @@
     "set_code": "SOR",
     "en_name": "Smoke and Cinders",
     "card_number": 437,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Bossk, Deadly Stalker",
+    "card_number": 445,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1905,6 +1993,14 @@
   },
   {
     "set_code": "TWI",
+    "en_name": "Grievous Reassembly",
+    "card_number": 346,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
     "en_name": "Guarding the Way",
     "card_number": 347,
     "variant_type": "Hyperspace",
@@ -2017,6 +2113,14 @@
   },
   {
     "set_code": "TWI",
+    "en_name": "Ahsoka Tano, Always Ready For Trouble",
+    "card_number": 459,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
     "en_name": "Plo Koon, Koh-to-yah!",
     "card_number": 461,
     "variant_type": "Hyperspace",
@@ -2051,6 +2155,14 @@
     "set_code": "TWI",
     "en_name": "Aggrieved Parliamentarian",
     "card_number": 512,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
+    "en_name": "Brain Invaders",
+    "card_number": 515,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
