@@ -1,0 +1,527 @@
+{
+  "data": [
+    {
+      "id": 905278508,
+      "attributes": {
+        "cardNumber": 1,
+        "title": "Moff Gideon",
+        "subtitle": "Cold Calling",
+        "cardCount": null,
+        "artist": "Johnny Morrow",
+        "hasFoil": true,
+        "cost": 5,
+        "hp": 6,
+        "power": 3,
+        "text": "If a friendly unit was defeated this phase, this unit costs[cost_2]less to play.",
+        "deployBox": null,
+        "epicAction": null,
+        "locale": "fr",
+        "unique": true,
+        "cardUid": "905278508",
+        "validationId": "905278508",
+        "rules": null,
+        "upgradeHp": null,
+        "upgradePower": null,
+        "artFront": {
+          "data": {
+            "attributes": {
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001_SWHA029_UBVUZ_Moff Gideon_EN-1.png",
+              "formats": {
+                "card": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001_SWHA029_UBVUZ_Moff Gideon_EN-1-400x559.webp"
+                },
+                "xxsmall": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001_SWHA029_UBVUZ_Moff Gideon_EN-1-200x279.webp"
+                }
+              }
+            }
+          }
+        },
+        "artBack": {
+          "data": null
+        },
+        "aspects": {
+          "data": [
+            {
+              "id": 2,
+              "attributes": {
+                "name": "Vigilance",
+                "description": "<p>Un jeu défensif, avec des capacités pour soigner les dégâts, retirer du jeu les unités dangereuses, protéger sa base des attaques ennemies. Cette affinité est idéale pour les joueurs qui savent temporiser, en encaissant les assauts les plus meurtriers.</p>",
+                "color": "#4073d4",
+                "createdAt": "2023-08-10T21:02:26.776Z",
+                "updatedAt": "2024-07-15T21:32:24.096Z",
+                "publishedAt": "2024-01-02T18:25:33.755Z",
+                "locale": "fr",
+                "englishName": "Vigilance",
+                "sortValue": 1
+              }
+            },
+            {
+              "id": 27,
+              "attributes": {
+                "name": "Infâmie",
+                "description": "<p>Se battre pour le pouvoir suprême avec les «&nbsp;méchants&nbsp;» de la galaxie Star Wars. Cette affinité permet de commander à d’immenses armées ou de provoquer de terribles destructions. Tout comme l’Héroïsme, cette affinité est souvent associée à une autre affinité sur la carte.</p>",
+                "color": "#000000",
+                "createdAt": "2023-08-10T21:20:52.826Z",
+                "updatedAt": "2024-07-15T21:40:49.895Z",
+                "publishedAt": "2024-01-02T18:25:50.235Z",
+                "locale": "fr",
+                "englishName": "Villainy",
+                "sortValue": 20
+              }
+            }
+          ]
+        },
+        "type": {
+          "data": {
+            "id": null,
+            "attributes": {
+              "name": "Unité",
+              "description": "",
+              "value": "Unit",
+              "createdAt": "2023-08-15T18:04:32.553Z",
+              "updatedAt": "2024-04-25T13:52:29.937Z",
+              "publishedAt": "2024-01-04T21:29:14.943Z",
+              "locale": "fr",
+              "sortValue": 3
+            }
+          }
+        },
+        "type2": {
+          "data": null
+        },
+        "traits": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Impérial"
+              }
+            },
+            {
+              "attributes": {
+                "name": "Officiel"
+              }
+            }
+          ]
+        },
+        "arenas": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Terrestre"
+              }
+            }
+          ]
+        },
+        "keywords": {
+          "data": []
+        },
+        "rarity": {
+          "data": {
+            "id": 7,
+            "attributes": {
+              "name": "Peu Commune",
+              "character": "U",
+              "color": "#d1d1d1",
+              "createdAt": "2023-08-14T21:26:54.105Z",
+              "updatedAt": "2024-04-25T14:06:27.031Z",
+              "publishedAt": "2024-01-04T16:42:27.978Z",
+              "locale": "fr",
+              "englishName": "Uncommon",
+              "sortValue": 3
+            }
+          }
+        },
+        "expansion": {
+          "data": {
+            "attributes": {
+              "code": "G26",
+              "name": "2026 Gift Box"
+            }
+          }
+        },
+        "variantTypes": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Gift Box"
+              }
+            }
+          ]
+        },
+        "variantOf": {
+          "data": null
+        },
+        "reprintOf": {
+          "data": null
+        },
+        "localizations": {
+          "data": [
+            {
+              "id": null,
+              "attributes": {
+                "locale": "en",
+                "title": "Moff Gideon",
+                "subtitle": "Cold Calling"
+              }
+            }
+          ]
+        },
+        "payloadPrintingId": "6b08308f6685a37424508b2c"
+      }
+    },
+    {
+      "id": 905278516,
+      "attributes": {
+        "cardNumber": 2,
+        "title": "General Veers",
+        "subtitle": "Prepared",
+        "cardCount": null,
+        "artist": "Johnny Morrow",
+        "hasFoil": true,
+        "cost": 2,
+        "hp": 3,
+        "power": 3,
+        "text": "Overwhelm (When attacking an enemy unit, deal excess damage to the opponent's base.)",
+        "deployBox": null,
+        "epicAction": null,
+        "locale": "fr",
+        "unique": true,
+        "cardUid": "905278516",
+        "validationId": "905278516",
+        "rules": null,
+        "upgradeHp": null,
+        "upgradePower": null,
+        "artFront": {
+          "data": {
+            "attributes": {
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002_SWHA029_UGVUZ_General Veers_EN-1.png",
+              "formats": {
+                "card": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002_SWHA029_UGVUZ_General Veers_EN-1-400x559.webp"
+                },
+                "xxsmall": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002_SWHA029_UGVUZ_General Veers_EN-1-200x279.webp"
+                }
+              }
+            }
+          }
+        },
+        "artBack": {
+          "data": null
+        },
+        "aspects": {
+          "data": [
+            {
+              "id": 7,
+              "attributes": {
+                "name": "Commandement",
+                "description": "<p>Accélérer sa production de ressources, utiliser de nombreuses unités, renforcer celles qui sont déjà en jeu. C’est l’affinité de prédilection des joueurs qui veulent écraser leurs adversaires par une utilisation massive de leurs troupes.</p>",
+                "color": "#0b992d",
+                "createdAt": "2023-08-10T21:07:29.191Z",
+                "updatedAt": "2024-07-15T21:32:41.107Z",
+                "publishedAt": "2024-01-02T18:24:28.907Z",
+                "locale": "fr",
+                "englishName": "Command",
+                "sortValue": 5
+              }
+            },
+            {
+              "id": 27,
+              "attributes": {
+                "name": "Infâmie",
+                "description": "<p>Se battre pour le pouvoir suprême avec les «&nbsp;méchants&nbsp;» de la galaxie Star Wars. Cette affinité permet de commander à d’immenses armées ou de provoquer de terribles destructions. Tout comme l’Héroïsme, cette affinité est souvent associée à une autre affinité sur la carte.</p>",
+                "color": "#000000",
+                "createdAt": "2023-08-10T21:20:52.826Z",
+                "updatedAt": "2024-07-15T21:40:49.895Z",
+                "publishedAt": "2024-01-02T18:25:50.235Z",
+                "locale": "fr",
+                "englishName": "Villainy",
+                "sortValue": 20
+              }
+            }
+          ]
+        },
+        "type": {
+          "data": {
+            "id": null,
+            "attributes": {
+              "name": "Unité",
+              "description": "",
+              "value": "Unit",
+              "createdAt": "2023-08-15T18:04:32.553Z",
+              "updatedAt": "2024-04-25T13:52:29.937Z",
+              "publishedAt": "2024-01-04T21:29:14.943Z",
+              "locale": "fr",
+              "sortValue": 3
+            }
+          }
+        },
+        "type2": {
+          "data": null
+        },
+        "traits": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Impérial"
+              }
+            },
+            {
+              "attributes": {
+                "name": "Officiel"
+              }
+            }
+          ]
+        },
+        "arenas": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Terrestre"
+              }
+            }
+          ]
+        },
+        "keywords": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Débordement"
+              }
+            }
+          ]
+        },
+        "rarity": {
+          "data": {
+            "id": 7,
+            "attributes": {
+              "name": "Peu Commune",
+              "character": "U",
+              "color": "#d1d1d1",
+              "createdAt": "2023-08-14T21:26:54.105Z",
+              "updatedAt": "2024-04-25T14:06:27.031Z",
+              "publishedAt": "2024-01-04T16:42:27.978Z",
+              "locale": "fr",
+              "englishName": "Uncommon",
+              "sortValue": 3
+            }
+          }
+        },
+        "expansion": {
+          "data": {
+            "attributes": {
+              "code": "G26",
+              "name": "2026 Gift Box"
+            }
+          }
+        },
+        "variantTypes": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Gift Box"
+              }
+            }
+          ]
+        },
+        "variantOf": {
+          "data": null
+        },
+        "reprintOf": {
+          "data": null
+        },
+        "localizations": {
+          "data": [
+            {
+              "id": null,
+              "attributes": {
+                "locale": "en",
+                "title": "General Veers",
+                "subtitle": "Prepared"
+              }
+            }
+          ]
+        },
+        "payloadPrintingId": "6b08308f6685a37424508b34"
+      }
+    },
+    {
+      "id": 905278524,
+      "attributes": {
+        "cardNumber": 3,
+        "title": "Chewbacca",
+        "subtitle": "Cool Backpack",
+        "cardCount": null,
+        "artist": "Johnny Morrow",
+        "hasFoil": true,
+        "cost": 6,
+        "hp": 6,
+        "power": 4,
+        "text": "Sentinel (Enemy units in this arena must attack a Sentinel when they attack you.)\nWhile this unit is damaged, he gets +4/+0.",
+        "deployBox": null,
+        "epicAction": null,
+        "locale": "fr",
+        "unique": true,
+        "cardUid": "905278524",
+        "validationId": "905278524",
+        "rules": null,
+        "upgradeHp": null,
+        "upgradePower": null,
+        "artFront": {
+          "data": {
+            "attributes": {
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003_SWHA029_UYHUZ_Chewbacca_EN-1.png",
+              "formats": {
+                "card": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003_SWHA029_UYHUZ_Chewbacca_EN-1-400x559.webp"
+                },
+                "xxsmall": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003_SWHA029_UYHUZ_Chewbacca_EN-1-200x279.webp"
+                }
+              }
+            }
+          }
+        },
+        "artBack": {
+          "data": null
+        },
+        "aspects": {
+          "data": [
+            {
+              "id": 17,
+              "attributes": {
+                "name": "Ruse",
+                "description": "<p>S’adapter à la situation du moment, grâce à de puissants effets instantanés et à une variété de moyens pour perturber les plans de l’adversaire. Cette affinité convient parfaitement à ceux qui préfèrent réagir rapidement aux menaces et avoir une réponse à toutes les actions adverses.</p>",
+                "color": "#eb9f1c",
+                "createdAt": "2023-08-10T21:13:50.160Z",
+                "updatedAt": "2024-07-15T21:39:45.132Z",
+                "publishedAt": "2024-01-02T18:24:48.755Z",
+                "locale": "fr",
+                "englishName": "Cunning",
+                "sortValue": 15
+              }
+            },
+            {
+              "id": 22,
+              "attributes": {
+                "name": "Héroïsme",
+                "description": "<p>Lutter pour la paix et la justice avec des cartes représentant les «&nbsp;gentils&nbsp;» de la galaxie Star Wars. Cette affinité est idéale pour ceux qui souhaitent que leurs cartes se soutiennent et se protègent mutuellement tout en attaquant. Cette affinité est souvent associée à une autre affinité sur la carte.</p>",
+                "color": "#ffffff",
+                "createdAt": "2023-08-10T21:17:26.974Z",
+                "updatedAt": "2024-07-15T21:41:00.637Z",
+                "publishedAt": "2024-01-02T18:25:10.259Z",
+                "locale": "fr",
+                "englishName": "Heroism",
+                "sortValue": 25
+              }
+            }
+          ]
+        },
+        "type": {
+          "data": {
+            "id": null,
+            "attributes": {
+              "name": "Unité",
+              "description": "",
+              "value": "Unit",
+              "createdAt": "2023-08-15T18:04:32.553Z",
+              "updatedAt": "2024-04-25T13:52:29.937Z",
+              "publishedAt": "2024-01-04T21:29:14.943Z",
+              "locale": "fr",
+              "sortValue": 3
+            }
+          }
+        },
+        "type2": {
+          "data": null
+        },
+        "traits": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Wookie"
+              }
+            },
+            {
+              "attributes": {
+                "name": "Rebelle"
+              }
+            }
+          ]
+        },
+        "arenas": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Terrestre"
+              }
+            }
+          ]
+        },
+        "keywords": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Sentinelle"
+              }
+            }
+          ]
+        },
+        "rarity": {
+          "data": {
+            "id": 7,
+            "attributes": {
+              "name": "Peu Commune",
+              "character": "U",
+              "color": "#d1d1d1",
+              "createdAt": "2023-08-14T21:26:54.105Z",
+              "updatedAt": "2024-04-25T14:06:27.031Z",
+              "publishedAt": "2024-01-04T16:42:27.978Z",
+              "locale": "fr",
+              "englishName": "Uncommon",
+              "sortValue": 3
+            }
+          }
+        },
+        "expansion": {
+          "data": {
+            "attributes": {
+              "code": "G26",
+              "name": "2026 Gift Box"
+            }
+          }
+        },
+        "variantTypes": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Gift Box"
+              }
+            }
+          ]
+        },
+        "variantOf": {
+          "data": null
+        },
+        "reprintOf": {
+          "data": null
+        },
+        "localizations": {
+          "data": [
+            {
+              "id": null,
+              "attributes": {
+                "locale": "en",
+                "title": "Chewbacca",
+                "subtitle": "Cool Backpack"
+              }
+            }
+          ]
+        },
+        "payloadPrintingId": "6b08308f6685a37424508b3c"
+      }
+    }
+  ],
+  "variants": []
+}

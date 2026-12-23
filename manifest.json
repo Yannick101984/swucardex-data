@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "lastUpdated": "2026-11-07",
-  "latestMainSet": "ic27",
+  "lastUpdated": "2026-12-23",
+  "latestMainSet": "sky",
   "announcement": {
     "id": "ann-1781021226",
     "text": "Nouvelles cartes ajoutées - LAW",
@@ -103,7 +103,7 @@
     },
     {
       "id": "lof",
-      "dataVersion": 4,
+      "dataVersion": 5,
       "code": "LOF",
       "name": "Légendes de la Force",
       "type": "main",
@@ -379,7 +379,7 @@
     },
     {
       "id": "p25",
-      "dataVersion": 3,
+      "dataVersion": 4,
       "code": "P25",
       "name": "2025 Promo",
       "type": "promo",
@@ -402,7 +402,7 @@
     },
     {
       "id": "p26",
-      "dataVersion": 9,
+      "dataVersion": 10,
       "code": "P26",
       "name": "2026 Promo",
       "type": "promo",
@@ -655,7 +655,7 @@
     },
     {
       "id": "ic27",
-      "dataVersion": 4,
+      "dataVersion": 5,
       "code": "IC27",
       "name": "Icons 2027 Edition",
       "type": "main",
@@ -675,6 +675,44 @@
         "it"
       ],
       "langPackVersion": 2
+    },
+    {
+      "id": "g26",
+      "dataVersion": 1,
+      "code": "G26",
+      "name": "2026 Gift Box",
+      "type": "special",
+      "order": 20,
+      "color": "#888888",
+      "foilShared": false,
+      "logoURL": null,
+      "artworkURL": null,
+      "dataURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/g26.json",
+      "dataURLv3": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/v3/g26.json",
+      "langPacksURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/lang/{locale}/g26.json",
+      "langPackLocales": [
+        "fr"
+      ],
+      "langPackVersion": 1
+    },
+    {
+      "id": "sky",
+      "dataVersion": 2,
+      "code": "SKY",
+      "name": "L'Héritage des Skywalker",
+      "type": "main",
+      "order": 11,
+      "color": "#888888",
+      "foilShared": false,
+      "logoURL": "https://cdn.svc.asmodee.net/production-payload-swu/media/SWH_Set-Page-SKY_Set-Logo_FR.webp",
+      "artworkURL": null,
+      "dataURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/sky.json",
+      "dataURLv3": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/v3/sky.json",
+      "langPacksURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/lang/{locale}/sky.json",
+      "langPackLocales": [
+        "fr"
+      ],
+      "langPackVersion": 1
     }
   ]
 }
