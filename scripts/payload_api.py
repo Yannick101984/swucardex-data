@@ -60,7 +60,10 @@ def get_json(path, params=None, retries=3, timeout=180):
     raise PayloadError(f"Échec après {retries} tentatives : {url}")
 
 
-def fetch_printings(locale='fr'):
+BASE_LOCALE = 'fr'  # langue des JSON bruts de sets/
+
+
+def fetch_printings(locale=BASE_LOCALE):
     """Toutes les impressions de l'API dans une langue ; lève si la liste est vide ou incomplète."""
     printings, expected, page = {}, None, 1
     while True:
@@ -96,13 +99,18 @@ def fetch_printing_detail(printing_id):
     if _detail_failures >= DETAIL_MAX_FAILURES:
         return {}
     try:
-        detail = get_json(f"card-database/card-printing/{printing_id}", {'locale': 'fr'})
+        detail = get_json(f"card-database/card-printing/{printing_id}", {'locale': BASE_LOCALE})
         _detail_failures = 0
         return detail
     except PayloadError as e:
         _detail_failures += 1
         print(f"  ⚠️  Détail {printing_id} indisponible : {e}")
         return {}
+
+
+def is_translated(printing, locale):
+    """Faux si l'API a renvoyé une autre langue (souvent en) faute de traduction."""
+    return printing.get('locale') in (None, locale)
 
 
 def manifest_code(api_code):
@@ -283,7 +291,7 @@ def to_raw_card(printing, json_id, set_code, set_name, vocab, parent_id=None, re
             'text':         html_to_text(card.get('abilityText_html')),
             'deployBox':    html_to_text(reverse.get('abilityText_html')) if is_leader else None,
             'epicAction':   html_to_text(card.get('auxiliaryText_html')),
-            'locale':       'fr',
+            'locale':       printing.get('locale') or BASE_LOCALE,
             'unique':       card.get('unique'),
             'cardUid':      uid,
             'validationId': uid,
@@ -318,6 +326,8 @@ UPDATABLE = ('subtitle', 'artist', 'hasFoil', 'cost', 'hp', 'power', 'text', 'de
              'epicAction', 'unique', 'rules', 'aspects', 'type', 'type2', 'traits', 'arenas',
              'keywords', 'rarity', 'localizations')
 FILL_ONLY = ('artFront', 'artBack')
+# Champs dans la langue de l'impression : pas écrasés par un repli anglais
+LOCALIZED = ('subtitle', 'text', 'deployBox', 'epicAction', 'rules', 'traits', 'arenas', 'keywords')
 
 
 def _empty(value):
@@ -398,8 +408,13 @@ class Catalog:
         if not attrs.get('payloadPrintingId') or attrs.get('payloadUpdatedAt') == stamp:
             return None
         fresh = self.build(printing)['attributes']
-        changed = [k for k in UPDATABLE if not _empty(fresh[k]) and fresh[k] != attrs.get(k)]
-        changed += [k for k in FILL_ONLY if _empty(attrs.get(k)) and not _empty(fresh[k])]
+        stored_ok = attrs.get('locale', BASE_LOCALE) == BASE_LOCALE
+        fresh_ok = is_translated(printing, BASE_LOCALE)
+        fields = [k for k in UPDATABLE if fresh_ok or not stored_ok or k not in LOCALIZED]
+        if fresh_ok and not stored_ok:
+            fields += [*FILL_ONLY, 'locale']
+        changed = [k for k in fields if not _empty(fresh[k]) and fresh[k] != attrs.get(k)]
+        changed += [k for k in FILL_ONLY if k not in fields and _empty(attrs.get(k)) and not _empty(fresh[k])]
         for key in changed:
             attrs[key] = fresh[key]
         attrs['payloadUpdatedAt'] = stamp
