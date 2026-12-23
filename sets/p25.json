@@ -73934,6 +73934,348 @@
         },
         "validationId": "7109944284"
       }
+    },
+    {
+      "id": 45475,
+      "attributes": {
+        "cardNumber": 150,
+        "title": "Anakin Skywalker",
+        "subtitle": "Champion of Mortis",
+        "cardCount": null,
+        "artist": "David Buisan",
+        "hasFoil": true,
+        "cost": 6,
+        "hp": 7,
+        "power": 5,
+        "text": "When Played: If there is a[heroism]card in your discard pile, you may give a unit –3/–3 for this phase.\nWhen Played: If there is a[villainy]card in your discard pile, you may give a unit –3/–3 for this phase.",
+        "deployBox": null,
+        "epicAction": null,
+        "locale": "fr",
+        "unique": true,
+        "cardUid": "5310817782",
+        "validationId": "5310817782",
+        "rules": "Les deux capacités « Une fois jouée » d’Anakin se déclenchent en même temps et peuvent être résolues dans n’importe quel ordre. Elles peuvent cibler la même unité ou des unités différentes.",
+        "upgradeHp": null,
+        "upgradePower": null,
+        "artFront": {
+          "data": {
+            "attributes": {
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0150_P25_LBXUT_Anakin Skywalker_EN.png",
+              "formats": {
+                "card": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0150_P25_LBXUT_Anakin Skywalker_EN-400x559.webp"
+                },
+                "xxsmall": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0150_P25_LBXUT_Anakin Skywalker_EN-200x279.webp"
+                }
+              }
+            }
+          }
+        },
+        "artBack": {
+          "data": null
+        },
+        "aspects": {
+          "data": [
+            {
+              "id": 2,
+              "attributes": {
+                "name": "Vigilance",
+                "description": "<p>Un jeu défensif, avec des capacités pour soigner les dégâts, retirer du jeu les unités dangereuses, protéger sa base des attaques ennemies. Cette affinité est idéale pour les joueurs qui savent temporiser, en encaissant les assauts les plus meurtriers.</p>",
+                "color": "#4073d4",
+                "createdAt": "2023-08-10T21:02:26.776Z",
+                "updatedAt": "2024-07-15T21:32:24.096Z",
+                "publishedAt": "2024-01-02T18:25:33.755Z",
+                "locale": "fr",
+                "englishName": "Vigilance",
+                "sortValue": 1
+              }
+            }
+          ]
+        },
+        "type": {
+          "data": {
+            "id": null,
+            "attributes": {
+              "name": "Unité",
+              "description": "",
+              "value": "Unit",
+              "createdAt": "2023-08-15T18:04:32.553Z",
+              "updatedAt": "2024-04-25T13:52:29.937Z",
+              "publishedAt": "2024-01-04T21:29:14.943Z",
+              "locale": "fr",
+              "sortValue": 3
+            }
+          }
+        },
+        "type2": {
+          "data": null
+        },
+        "traits": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Force"
+              }
+            },
+            {
+              "attributes": {
+                "name": "Jedi"
+              }
+            },
+            {
+              "attributes": {
+                "name": "République"
+              }
+            }
+          ]
+        },
+        "arenas": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Terrestre"
+              }
+            }
+          ]
+        },
+        "keywords": {
+          "data": []
+        },
+        "rarity": {
+          "data": {
+            "id": 17,
+            "attributes": {
+              "name": "Légendaire",
+              "character": "L",
+              "color": "#00c8f3",
+              "createdAt": "2023-08-14T21:31:56.477Z",
+              "updatedAt": "2024-04-25T14:07:09.463Z",
+              "publishedAt": "2024-01-04T16:41:14.814Z",
+              "locale": "fr",
+              "englishName": "Legendary",
+              "sortValue": 5
+            }
+          }
+        },
+        "expansion": {
+          "data": {
+            "attributes": {
+              "code": "P25",
+              "name": "2025 Promo"
+            }
+          }
+        },
+        "variantTypes": {
+          "data": [
+            {
+              "attributes": {
+                "name": "SQ Judge"
+              }
+            }
+          ]
+        },
+        "variantOf": {
+          "data": null
+        },
+        "reprintOf": {
+          "data": null
+        },
+        "localizations": {
+          "data": [
+            {
+              "id": 45475,
+              "attributes": {
+                "locale": "en",
+                "title": "Anakin Skywalker",
+                "subtitle": "Champion of Mortis"
+              }
+            }
+          ]
+        },
+        "payloadPrintingId": "6abbc6e02ee3d32e19479030"
+      }
+    },
+    {
+      "id": 45635,
+      "attributes": {
+        "cardNumber": 178,
+        "title": "Luke Skywalker",
+        "subtitle": "Jedi Knight",
+        "cardCount": null,
+        "artist": "David Buisan",
+        "hasFoil": true,
+        "cost": 7,
+        "hp": 7,
+        "power": 6,
+        "text": "Restore 3\nWhen Played: Give an enemy unit –3/–3 for this phase. If a friendly unit was defeated this phase, give that enemy unit –6/–6 for this phase instead.",
+        "deployBox": null,
+        "epicAction": null,
+        "locale": "fr",
+        "unique": true,
+        "cardUid": "9161201678",
+        "validationId": "9161201678",
+        "rules": null,
+        "upgradeHp": null,
+        "upgradePower": null,
+        "artFront": {
+          "data": {
+            "attributes": {
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0178_P25_LBHUT_Luke Skywalker_EN.png",
+              "formats": {
+                "card": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0178_P25_LBHUT_Luke Skywalker_EN-400x559.webp"
+                },
+                "xxsmall": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0178_P25_LBHUT_Luke Skywalker_EN-200x279.webp"
+                }
+              }
+            }
+          }
+        },
+        "artBack": {
+          "data": null
+        },
+        "aspects": {
+          "data": [
+            {
+              "id": 2,
+              "attributes": {
+                "name": "Vigilance",
+                "description": "<p>Un jeu défensif, avec des capacités pour soigner les dégâts, retirer du jeu les unités dangereuses, protéger sa base des attaques ennemies. Cette affinité est idéale pour les joueurs qui savent temporiser, en encaissant les assauts les plus meurtriers.</p>",
+                "color": "#4073d4",
+                "createdAt": "2023-08-10T21:02:26.776Z",
+                "updatedAt": "2024-07-15T21:32:24.096Z",
+                "publishedAt": "2024-01-02T18:25:33.755Z",
+                "locale": "fr",
+                "englishName": "Vigilance",
+                "sortValue": 1
+              }
+            },
+            {
+              "id": 22,
+              "attributes": {
+                "name": "Héroïsme",
+                "description": "<p>Lutter pour la paix et la justice avec des cartes représentant les «&nbsp;gentils&nbsp;» de la galaxie Star Wars. Cette affinité est idéale pour ceux qui souhaitent que leurs cartes se soutiennent et se protègent mutuellement tout en attaquant. Cette affinité est souvent associée à une autre affinité sur la carte.</p>",
+                "color": "#ffffff",
+                "createdAt": "2023-08-10T21:17:26.974Z",
+                "updatedAt": "2024-07-15T21:41:00.637Z",
+                "publishedAt": "2024-01-02T18:25:10.259Z",
+                "locale": "fr",
+                "englishName": "Heroism",
+                "sortValue": 25
+              }
+            }
+          ]
+        },
+        "type": {
+          "data": {
+            "id": null,
+            "attributes": {
+              "name": "Unité",
+              "description": "",
+              "value": "Unit",
+              "createdAt": "2023-08-15T18:04:32.553Z",
+              "updatedAt": "2024-04-25T13:52:29.937Z",
+              "publishedAt": "2024-01-04T21:29:14.943Z",
+              "locale": "fr",
+              "sortValue": 3
+            }
+          }
+        },
+        "type2": {
+          "data": null
+        },
+        "traits": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Force"
+              }
+            },
+            {
+              "attributes": {
+                "name": "Rebelle"
+              }
+            },
+            {
+              "attributes": {
+                "name": "Jedi"
+              }
+            }
+          ]
+        },
+        "arenas": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Terrestre"
+              }
+            }
+          ]
+        },
+        "keywords": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Récupération"
+              }
+            }
+          ]
+        },
+        "rarity": {
+          "data": {
+            "id": 17,
+            "attributes": {
+              "name": "Légendaire",
+              "character": "L",
+              "color": "#00c8f3",
+              "createdAt": "2023-08-14T21:31:56.477Z",
+              "updatedAt": "2024-04-25T14:07:09.463Z",
+              "publishedAt": "2024-01-04T16:41:14.814Z",
+              "locale": "fr",
+              "englishName": "Legendary",
+              "sortValue": 5
+            }
+          }
+        },
+        "expansion": {
+          "data": {
+            "attributes": {
+              "code": "P25",
+              "name": "2025 Promo"
+            }
+          }
+        },
+        "variantTypes": {
+          "data": [
+            {
+              "attributes": {
+                "name": "RQ Judge"
+              }
+            }
+          ]
+        },
+        "variantOf": {
+          "data": null
+        },
+        "reprintOf": {
+          "data": null
+        },
+        "localizations": {
+          "data": [
+            {
+              "id": 45635,
+              "attributes": {
+                "locale": "en",
+                "title": "Luke Skywalker",
+                "subtitle": "Jedi Knight"
+              }
+            }
+          ]
+        },
+        "payloadPrintingId": "6abbc70ba385fc58fd52f5ff"
+      }
     }
   ],
   "variants": [
