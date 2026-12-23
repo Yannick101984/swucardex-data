@@ -694,7 +694,7 @@
         "fr",
         "en"
       ],
-      "langPackVersion": 2
+      "langPackVersion": 1
     },
     {
       "id": "sky",
@@ -717,7 +717,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 2
+      "langPackVersion": 1
     }
   ]
 }
