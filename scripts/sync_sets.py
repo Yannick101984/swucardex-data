@@ -315,7 +315,8 @@ def sync_mode():
         api_set = api_sets[code]
         name    = api_set.get('name') or code
         print(f"\n📦 {code} — {name}")
-        cards = [catalog.build(p) for p in catalog.new_printings(code)]
+        # Fichier déjà présent hors manifest (ex. apporté par la promotion staging → main) : on le reprend
+        cards = catalog.local.cards_by_code.get(code, []) + [catalog.build(p) for p in catalog.new_printings(code)]
         if not cards:
             print("  ⚠️  Aucune carte → set ignoré.")
             continue
