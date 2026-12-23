@@ -1,0 +1,349 @@
+{
+  "data": [
+    {
+      "id": 912079462,
+      "attributes": {
+        "cardNumber": 3,
+        "title": "Kylo Ren",
+        "subtitle": "Force Majeure",
+        "cardCount": 2,
+        "artist": "Reno",
+        "hasFoil": false,
+        "cost": null,
+        "hp": null,
+        "power": null,
+        "text": "Action [1,[exhaust]] : attaquez avec une unité. Pour cette attaque, elle inflige des dégâts de combat égaux à ses PV restants au lieu de sa puissance.",
+        "deployBox": null,
+        "epicAction": "Action Épique : si vous contrôlezau moins 6ressources, déployez ce leader.",
+        "locale": "fr",
+        "unique": null,
+        "cardUid": "912079462",
+        "validationId": "912079462",
+        "rules": null,
+        "upgradeHp": null,
+        "upgradePower": null,
+        "artFront": {
+          "data": {
+            "attributes": {
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003a_SWH10_SBVLX_Kylo Ren_FR-1.png",
+              "formats": {
+                "card": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003a_SWH10_SBVLX_Kylo Ren_FR-1-400x559.webp"
+                },
+                "xxsmall": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003a_SWH10_SBVLX_Kylo Ren_FR-1-200x279.webp"
+                }
+              }
+            }
+          }
+        },
+        "artBack": {
+          "data": {
+            "attributes": {
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003b_SWH10_SBVNB_Kylo Ren_FR-1.png",
+              "formats": {
+                "card": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003b_SWH10_SBVNB_Kylo Ren_FR-1-400x559.webp"
+                },
+                "xxsmall": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003b_SWH10_SBVNB_Kylo Ren_FR-1-200x279.webp"
+                }
+              }
+            }
+          }
+        },
+        "aspects": {
+          "data": [
+            {
+              "id": 2,
+              "attributes": {
+                "name": "Vigilance",
+                "description": "<p>Un jeu défensif, avec des capacités pour soigner les dégâts, retirer du jeu les unités dangereuses, protéger sa base des attaques ennemies. Cette affinité est idéale pour les joueurs qui savent temporiser, en encaissant les assauts les plus meurtriers.</p>",
+                "color": "#4073d4",
+                "createdAt": "2023-08-10T21:02:26.776Z",
+                "updatedAt": "2024-07-15T21:32:24.096Z",
+                "publishedAt": "2024-01-02T18:25:33.755Z",
+                "locale": "fr",
+                "englishName": "Vigilance",
+                "sortValue": 1
+              }
+            },
+            {
+              "id": 27,
+              "attributes": {
+                "name": "Infâmie",
+                "description": "<p>Se battre pour le pouvoir suprême avec les «&nbsp;méchants&nbsp;» de la galaxie Star Wars. Cette affinité permet de commander à d’immenses armées ou de provoquer de terribles destructions. Tout comme l’Héroïsme, cette affinité est souvent associée à une autre affinité sur la carte.</p>",
+                "color": "#000000",
+                "createdAt": "2023-08-10T21:20:52.826Z",
+                "updatedAt": "2024-07-15T21:40:49.895Z",
+                "publishedAt": "2024-01-02T18:25:50.235Z",
+                "locale": "fr",
+                "englishName": "Villainy",
+                "sortValue": 20
+              }
+            }
+          ]
+        },
+        "type": {
+          "data": {
+            "id": null,
+            "attributes": {
+              "name": "Leader",
+              "description": "",
+              "value": "Leader",
+              "createdAt": "2023-08-15T18:49:09.085Z",
+              "updatedAt": "2024-03-05T17:11:46.232Z",
+              "publishedAt": "2023-12-13T23:06:00.522Z",
+              "locale": "fr",
+              "sortValue": 1
+            }
+          }
+        },
+        "type2": {
+          "data": null
+        },
+        "traits": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Officiel"
+              }
+            },
+            {
+              "attributes": {
+                "name": "Force"
+              }
+            },
+            {
+              "attributes": {
+                "name": "Premier Ordre"
+              }
+            }
+          ]
+        },
+        "arenas": {
+          "data": []
+        },
+        "keywords": {
+          "data": []
+        },
+        "rarity": {
+          "data": {
+            "id": 22,
+            "attributes": {
+              "name": "Spéciale",
+              "character": "S",
+              "color": "#000000",
+              "createdAt": "2023-08-14T21:34:27.979Z",
+              "updatedAt": "2024-04-25T14:06:09.057Z",
+              "publishedAt": "2024-01-04T16:42:01.831Z",
+              "locale": "fr",
+              "englishName": "Special",
+              "sortValue": 1
+            }
+          }
+        },
+        "expansion": {
+          "data": {
+            "attributes": {
+              "code": "SKY",
+              "name": "L'Héritage des Skywalker"
+            }
+          }
+        },
+        "variantTypes": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Standard"
+              }
+            }
+          ]
+        },
+        "variantOf": {
+          "data": null
+        },
+        "reprintOf": {
+          "data": null
+        },
+        "localizations": {
+          "data": []
+        },
+        "payloadPrintingId": "6b24fd7d5c26222e73b85166"
+      }
+    },
+    {
+      "id": 912079742,
+      "attributes": {
+        "cardNumber": 14,
+        "title": "Rey",
+        "subtitle": "Tous les Jedi",
+        "cardCount": 2,
+        "artist": "Ivan Dedov",
+        "hasFoil": false,
+        "cost": null,
+        "hp": null,
+        "power": null,
+        "text": "Action [[exhaust]] : jouez une unité (en payant son coût). Dans ce cas, cherchez une carteJEDIparmi les 3 cartes du dessus de votre deck et défaussez-la. (Mettez les autres cartes sous votre deck dans un ordre aléatoire.)",
+        "deployBox": null,
+        "epicAction": "Action Épique : si vous contrôlez au moins 7ressources, déployez ce leader.",
+        "locale": "fr",
+        "unique": null,
+        "cardUid": "912079742",
+        "validationId": "912079742",
+        "rules": null,
+        "upgradeHp": null,
+        "upgradePower": null,
+        "artFront": {
+          "data": {
+            "attributes": {
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0014a_SWH10_SRHLX_Rey_FR-1.png",
+              "formats": {
+                "card": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0014a_SWH10_SRHLX_Rey_FR-1-400x559.webp"
+                },
+                "xxsmall": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0014a_SWH10_SRHLX_Rey_FR-1-200x279.webp"
+                }
+              }
+            }
+          }
+        },
+        "artBack": {
+          "data": {
+            "attributes": {
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0014b_SWH10_SRHNB_Rey_FR-1.png",
+              "formats": {
+                "card": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0014b_SWH10_SRHNB_Rey_FR-1-400x559.webp"
+                },
+                "xxsmall": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0014b_SWH10_SRHNB_Rey_FR-1-200x279.webp"
+                }
+              }
+            }
+          }
+        },
+        "aspects": {
+          "data": [
+            {
+              "id": 12,
+              "attributes": {
+                "name": "Agressivité",
+                "description": "<p>Attaquer avec un maximum d’efficacité et infliger énormément de dégâts. Cette affinité convient parfaitement aux joueurs qui aiment un style de jeu rapide et agressif, brisant les défenses adverses et se ruant vers la victoire quel que soit le prix à payer.</p>",
+                "color": "#d30808",
+                "createdAt": "2023-08-10T21:10:46.362Z",
+                "updatedAt": "2024-07-15T21:39:33.927Z",
+                "publishedAt": "2024-01-02T18:23:52.395Z",
+                "locale": "fr",
+                "englishName": "Aggression",
+                "sortValue": 10
+              }
+            },
+            {
+              "id": 22,
+              "attributes": {
+                "name": "Héroïsme",
+                "description": "<p>Lutter pour la paix et la justice avec des cartes représentant les «&nbsp;gentils&nbsp;» de la galaxie Star Wars. Cette affinité est idéale pour ceux qui souhaitent que leurs cartes se soutiennent et se protègent mutuellement tout en attaquant. Cette affinité est souvent associée à une autre affinité sur la carte.</p>",
+                "color": "#ffffff",
+                "createdAt": "2023-08-10T21:17:26.974Z",
+                "updatedAt": "2024-07-15T21:41:00.637Z",
+                "publishedAt": "2024-01-02T18:25:10.259Z",
+                "locale": "fr",
+                "englishName": "Heroism",
+                "sortValue": 25
+              }
+            }
+          ]
+        },
+        "type": {
+          "data": {
+            "id": null,
+            "attributes": {
+              "name": "Leader",
+              "description": "",
+              "value": "Leader",
+              "createdAt": "2023-08-15T18:49:09.085Z",
+              "updatedAt": "2024-03-05T17:11:46.232Z",
+              "publishedAt": "2023-12-13T23:06:00.522Z",
+              "locale": "fr",
+              "sortValue": 1
+            }
+          }
+        },
+        "type2": {
+          "data": null
+        },
+        "traits": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Force"
+              }
+            },
+            {
+              "attributes": {
+                "name": "Jedi"
+              }
+            },
+            {
+              "attributes": {
+                "name": "Résistance"
+              }
+            }
+          ]
+        },
+        "arenas": {
+          "data": []
+        },
+        "keywords": {
+          "data": []
+        },
+        "rarity": {
+          "data": {
+            "id": 22,
+            "attributes": {
+              "name": "Spéciale",
+              "character": "S",
+              "color": "#000000",
+              "createdAt": "2023-08-14T21:34:27.979Z",
+              "updatedAt": "2024-04-25T14:06:09.057Z",
+              "publishedAt": "2024-01-04T16:42:01.831Z",
+              "locale": "fr",
+              "englishName": "Special",
+              "sortValue": 1
+            }
+          }
+        },
+        "expansion": {
+          "data": {
+            "attributes": {
+              "code": "SKY",
+              "name": "L'Héritage des Skywalker"
+            }
+          }
+        },
+        "variantTypes": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Standard"
+              }
+            }
+          ]
+        },
+        "variantOf": {
+          "data": null
+        },
+        "reprintOf": {
+          "data": null
+        },
+        "localizations": {
+          "data": []
+        },
+        "payloadPrintingId": "6b24fd7e5c26222e73b8527e"
+      }
+    }
+  ],
+  "variants": []
+}
