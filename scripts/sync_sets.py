@@ -31,6 +31,7 @@ from datetime import date
 
 from compact_format import write_v3
 from payload_api import Catalog, LocalIndex, PayloadError, fetch_printings, is_main_set
+from landscape_images import fix_set as fix_landscape_images
 
 # ─── Paths ────────────────────────────────────────────────────────────────────
 _HERE              = os.path.dirname(os.path.abspath(__file__))
@@ -315,6 +316,7 @@ def sync_mode():
         if not cards:
             print("  ⚠️  Aucune carte → set ignoré.")
             continue
+        fix_landscape_images(cards, code)
         save_set_json(code, cards)
 
         logo       = api_set.get('logo')
@@ -376,6 +378,7 @@ def compare_mode():
     manifest        = load_manifest()
     catalog         = load_catalog()
     new_cards_items = []  # (set_code, card_number, card_name)
+    changed         = False
 
     for entry in manifest['sets']:
         code = entry['code'].upper()
@@ -387,26 +390,34 @@ def compare_mode():
             print(f"⚠️  {code} — fichier local absent, ignoré")
             continue
         new = catalog.new_printings(code)
-        if not new:
-            print(f"✅ {code} — aucune nouvelle carte")
-            continue
         limit = max(MAX_NEW_FLOOR, int(len(existing) * MAX_NEW_RATIO))
         if len(new) > limit:
             print(f"❌ {code} — {len(new)} nouvelles cartes pour {len(existing)} connues : "
                   f"correspondance suspecte, set non modifié")
             continue
 
-        print(f"\n📊 {code} — {len(new)} nouvelle(s) carte(s) :")
         cards = [catalog.build(p) for p in new]
+        if cards:
+            print(f"\n📊 {code} — {len(cards)} nouvelle(s) carte(s) :")
         for card in cards:
             num, label = describe(card)
             print(f"     + #{num} {label} (id:{card['id']})")
             new_cards_items.append((code, num, label))
+        rotated = fix_landscape_images(existing + cards, code)
+        if rotated:
+            print(f"  🔄 {code} — {rotated} recto(s) leader/base remis en paysage")
+        if not cards and not rotated:
+            print(f"✅ {code} — aucune nouvelle carte")
+            continue
         save_set_json(code, existing + cards)
         entry['dataVersion'] = entry.get('dataVersion', 1) + 1
+        changed = True
 
     if not new_cards_items:
         print("\n✅ Aucune nouvelle carte dans les sets existants.")
+        if changed:
+            manifest['lastUpdated'] = date.today().isoformat()
+            save_manifest(manifest)
         return
 
     sets   = list(dict.fromkeys(c for c, _, _ in new_cards_items))
