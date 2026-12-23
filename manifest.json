@@ -103,7 +103,7 @@
     },
     {
       "id": "lof",
-      "dataVersion": 4,
+      "dataVersion": 5,
       "code": "LOF",
       "name": "Légendes de la Force",
       "type": "main",
@@ -379,7 +379,7 @@
     },
     {
       "id": "p25",
-      "dataVersion": 3,
+      "dataVersion": 4,
       "code": "P25",
       "name": "2025 Promo",
       "type": "promo",
@@ -402,7 +402,7 @@
     },
     {
       "id": "p26",
-      "dataVersion": 9,
+      "dataVersion": 10,
       "code": "P26",
       "name": "2026 Promo",
       "type": "promo",
@@ -655,7 +655,7 @@
     },
     {
       "id": "ic27",
-      "dataVersion": 4,
+      "dataVersion": 5,
       "code": "IC27",
       "name": "Icons 2027 Edition",
       "type": "main",

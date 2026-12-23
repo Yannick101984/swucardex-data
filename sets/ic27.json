@@ -325526,6 +325526,180 @@
         },
         "validationId": "9505461983"
       }
+    },
+    {
+      "id": 905268624,
+      "attributes": {
+        "cardNumber": 576,
+        "title": "Cassian Andor",
+        "subtitle": "Blending In",
+        "cardCount": 194,
+        "artist": "Aitor Prieto",
+        "hasFoil": true,
+        "cost": 2,
+        "hp": 2,
+        "power": 4,
+        "text": "Hidden (This unit can't be attacked if he was played this phase.)",
+        "deployBox": null,
+        "epicAction": null,
+        "locale": "fr",
+        "unique": true,
+        "cardUid": "905268624",
+        "validationId": "905268624",
+        "rules": null,
+        "upgradeHp": null,
+        "upgradePower": null,
+        "artFront": {
+          "data": {
+            "attributes": {
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0567_SWHA_URHUQ_Cassian Andor_EN.png",
+              "formats": {
+                "card": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0567_SWHA_URHUQ_Cassian Andor_EN-400x559.webp"
+                },
+                "xxsmall": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0567_SWHA_URHUQ_Cassian Andor_EN-200x279.webp"
+                }
+              }
+            }
+          }
+        },
+        "artBack": {
+          "data": null
+        },
+        "aspects": {
+          "data": [
+            {
+              "id": 12,
+              "attributes": {
+                "name": "Agressivité",
+                "description": "<p>Attaquer avec un maximum d’efficacité et infliger énormément de dégâts. Cette affinité convient parfaitement aux joueurs qui aiment un style de jeu rapide et agressif, brisant les défenses adverses et se ruant vers la victoire quel que soit le prix à payer.</p>",
+                "color": "#d30808",
+                "createdAt": "2023-08-10T21:10:46.362Z",
+                "updatedAt": "2024-07-15T21:39:33.927Z",
+                "publishedAt": "2024-01-02T18:23:52.395Z",
+                "locale": "fr",
+                "englishName": "Aggression",
+                "sortValue": 10
+              }
+            },
+            {
+              "id": 22,
+              "attributes": {
+                "name": "Héroïsme",
+                "description": "<p>Lutter pour la paix et la justice avec des cartes représentant les «&nbsp;gentils&nbsp;» de la galaxie Star Wars. Cette affinité est idéale pour ceux qui souhaitent que leurs cartes se soutiennent et se protègent mutuellement tout en attaquant. Cette affinité est souvent associée à une autre affinité sur la carte.</p>",
+                "color": "#ffffff",
+                "createdAt": "2023-08-10T21:17:26.974Z",
+                "updatedAt": "2024-07-15T21:41:00.637Z",
+                "publishedAt": "2024-01-02T18:25:10.259Z",
+                "locale": "fr",
+                "englishName": "Heroism",
+                "sortValue": 25
+              }
+            }
+          ]
+        },
+        "type": {
+          "data": {
+            "id": null,
+            "attributes": {
+              "name": "Unité",
+              "description": "",
+              "value": "Unit",
+              "createdAt": "2023-08-15T18:04:32.553Z",
+              "updatedAt": "2024-04-25T13:52:29.937Z",
+              "publishedAt": "2024-01-04T21:29:14.943Z",
+              "locale": "fr",
+              "sortValue": 3
+            }
+          }
+        },
+        "type2": {
+          "data": null
+        },
+        "traits": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Rebelle"
+              }
+            }
+          ]
+        },
+        "arenas": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Terrestre"
+              }
+            }
+          ]
+        },
+        "keywords": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Dissimulée"
+              }
+            }
+          ]
+        },
+        "rarity": {
+          "data": {
+            "id": 7,
+            "attributes": {
+              "name": "Peu Commune",
+              "character": "U",
+              "color": "#d1d1d1",
+              "createdAt": "2023-08-14T21:26:54.105Z",
+              "updatedAt": "2024-04-25T14:06:27.031Z",
+              "publishedAt": "2024-01-04T16:42:27.978Z",
+              "locale": "fr",
+              "englishName": "Uncommon",
+              "sortValue": 3
+            }
+          }
+        },
+        "expansion": {
+          "data": {
+            "attributes": {
+              "code": "IC27",
+              "name": "Icons 2027 Edition"
+            }
+          }
+        },
+        "variantTypes": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Foil Prestige"
+              }
+            }
+          ]
+        },
+        "variantOf": {
+          "data": {
+            "id": 66456
+          }
+        },
+        "reprintOf": {
+          "data": null
+        },
+        "localizations": {
+          "data": [
+            {
+              "id": null,
+              "attributes": {
+                "locale": "en",
+                "title": "Cassian Andor",
+                "subtitle": "Blending In"
+              }
+            }
+          ]
+        },
+        "payloadPrintingId": "6b0830716685a37424506490",
+        "payloadUpdatedAt": "2026-12-18T09:02:50.265Z"
+      }
     }
   ]
 }

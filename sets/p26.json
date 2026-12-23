@@ -111942,6 +111942,510 @@
         },
         "validationId": "1288292674"
       }
+    },
+    {
+      "id": 905268600,
+      "attributes": {
+        "cardNumber": 276,
+        "title": "Open Fire",
+        "subtitle": null,
+        "cardCount": null,
+        "artist": "Brian Matyas",
+        "hasFoil": false,
+        "cost": 3,
+        "hp": null,
+        "power": null,
+        "text": "Deal 4 damage to a unit.",
+        "deployBox": null,
+        "epicAction": null,
+        "locale": "fr",
+        "unique": null,
+        "cardUid": "905268600",
+        "validationId": "905268600",
+        "rules": null,
+        "upgradeHp": null,
+        "upgradePower": null,
+        "artFront": {
+          "data": {
+            "attributes": {
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0276_SWHIOP27_URXEK_Open Fire_EN.png",
+              "formats": {
+                "card": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0276_SWHIOP27_URXEK_Open Fire_EN-400x557.webp"
+                },
+                "xxsmall": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0276_SWHIOP27_URXEK_Open Fire_EN-200x279.webp"
+                }
+              }
+            }
+          }
+        },
+        "artBack": {
+          "data": null
+        },
+        "aspects": {
+          "data": [
+            {
+              "id": 12,
+              "attributes": {
+                "name": "Agressivité",
+                "description": "<p>Attaquer avec un maximum d’efficacité et infliger énormément de dégâts. Cette affinité convient parfaitement aux joueurs qui aiment un style de jeu rapide et agressif, brisant les défenses adverses et se ruant vers la victoire quel que soit le prix à payer.</p>",
+                "color": "#d30808",
+                "createdAt": "2023-08-10T21:10:46.362Z",
+                "updatedAt": "2024-07-15T21:39:33.927Z",
+                "publishedAt": "2024-01-02T18:23:52.395Z",
+                "locale": "fr",
+                "englishName": "Aggression",
+                "sortValue": 10
+              }
+            }
+          ]
+        },
+        "type": {
+          "data": {
+            "id": null,
+            "attributes": {
+              "name": "Évènement",
+              "description": "",
+              "value": "Event",
+              "createdAt": "2023-08-15T18:03:11.083Z",
+              "updatedAt": "2024-04-25T13:52:35.253Z",
+              "publishedAt": "2024-01-04T21:29:07.318Z",
+              "locale": "fr",
+              "sortValue": 3
+            }
+          }
+        },
+        "type2": {
+          "data": null
+        },
+        "traits": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Tactique"
+              }
+            }
+          ]
+        },
+        "arenas": {
+          "data": []
+        },
+        "keywords": {
+          "data": []
+        },
+        "rarity": {
+          "data": {
+            "id": 7,
+            "attributes": {
+              "name": "Peu Commune",
+              "character": "U",
+              "color": "#d1d1d1",
+              "createdAt": "2023-08-14T21:26:54.105Z",
+              "updatedAt": "2024-04-25T14:06:27.031Z",
+              "publishedAt": "2024-01-04T16:42:27.978Z",
+              "locale": "fr",
+              "englishName": "Uncommon",
+              "sortValue": 3
+            }
+          }
+        },
+        "expansion": {
+          "data": {
+            "attributes": {
+              "code": "P26",
+              "name": "2026 Promo"
+            }
+          }
+        },
+        "variantTypes": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Weekly Play"
+              }
+            }
+          ]
+        },
+        "variantOf": {
+          "data": null
+        },
+        "reprintOf": {
+          "data": null
+        },
+        "localizations": {
+          "data": [
+            {
+              "id": null,
+              "attributes": {
+                "locale": "en",
+                "title": "Open Fire",
+                "subtitle": null
+              }
+            }
+          ]
+        },
+        "payloadPrintingId": "6b0830716685a37424506478",
+        "payloadUpdatedAt": "2026-12-18T08:46:49.896Z"
+      }
+    },
+    {
+      "id": 905268608,
+      "attributes": {
+        "cardNumber": 277,
+        "title": "Hera Syndulla",
+        "subtitle": "Against the Odds",
+        "cardCount": null,
+        "artist": "Aitor Prieto",
+        "hasFoil": false,
+        "cost": 3,
+        "hp": 3,
+        "power": 4,
+        "text": "When you play another Rebel card: Deal 1 damage to a base.",
+        "deployBox": null,
+        "epicAction": null,
+        "locale": "fr",
+        "unique": true,
+        "cardUid": "905268608",
+        "validationId": "905268608",
+        "rules": null,
+        "upgradeHp": null,
+        "upgradePower": null,
+        "artFront": {
+          "data": {
+            "attributes": {
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0277_SWHIOP27_URHUK_Hera Syndulla_EN.png",
+              "formats": {
+                "card": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0277_SWHIOP27_URHUK_Hera Syndulla_EN-400x557.webp"
+                },
+                "xxsmall": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0277_SWHIOP27_URHUK_Hera Syndulla_EN-200x279.webp"
+                }
+              }
+            }
+          }
+        },
+        "artBack": {
+          "data": null
+        },
+        "aspects": {
+          "data": [
+            {
+              "id": 12,
+              "attributes": {
+                "name": "Agressivité",
+                "description": "<p>Attaquer avec un maximum d’efficacité et infliger énormément de dégâts. Cette affinité convient parfaitement aux joueurs qui aiment un style de jeu rapide et agressif, brisant les défenses adverses et se ruant vers la victoire quel que soit le prix à payer.</p>",
+                "color": "#d30808",
+                "createdAt": "2023-08-10T21:10:46.362Z",
+                "updatedAt": "2024-07-15T21:39:33.927Z",
+                "publishedAt": "2024-01-02T18:23:52.395Z",
+                "locale": "fr",
+                "englishName": "Aggression",
+                "sortValue": 10
+              }
+            },
+            {
+              "id": 22,
+              "attributes": {
+                "name": "Héroïsme",
+                "description": "<p>Lutter pour la paix et la justice avec des cartes représentant les «&nbsp;gentils&nbsp;» de la galaxie Star Wars. Cette affinité est idéale pour ceux qui souhaitent que leurs cartes se soutiennent et se protègent mutuellement tout en attaquant. Cette affinité est souvent associée à une autre affinité sur la carte.</p>",
+                "color": "#ffffff",
+                "createdAt": "2023-08-10T21:17:26.974Z",
+                "updatedAt": "2024-07-15T21:41:00.637Z",
+                "publishedAt": "2024-01-02T18:25:10.259Z",
+                "locale": "fr",
+                "englishName": "Heroism",
+                "sortValue": 25
+              }
+            }
+          ]
+        },
+        "type": {
+          "data": {
+            "id": null,
+            "attributes": {
+              "name": "Unité",
+              "description": "",
+              "value": "Unit",
+              "createdAt": "2023-08-15T18:04:32.553Z",
+              "updatedAt": "2024-04-25T13:52:29.937Z",
+              "publishedAt": "2024-01-04T21:29:14.943Z",
+              "locale": "fr",
+              "sortValue": 3
+            }
+          }
+        },
+        "type2": {
+          "data": null
+        },
+        "traits": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Rebelle"
+              }
+            },
+            {
+              "attributes": {
+                "name": "Spectre"
+              }
+            },
+            {
+              "attributes": {
+                "name": "Twi'lek"
+              }
+            }
+          ]
+        },
+        "arenas": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Terrestre"
+              }
+            }
+          ]
+        },
+        "keywords": {
+          "data": []
+        },
+        "rarity": {
+          "data": {
+            "id": 7,
+            "attributes": {
+              "name": "Peu Commune",
+              "character": "U",
+              "color": "#d1d1d1",
+              "createdAt": "2023-08-14T21:26:54.105Z",
+              "updatedAt": "2024-04-25T14:06:27.031Z",
+              "publishedAt": "2024-01-04T16:42:27.978Z",
+              "locale": "fr",
+              "englishName": "Uncommon",
+              "sortValue": 3
+            }
+          }
+        },
+        "expansion": {
+          "data": {
+            "attributes": {
+              "code": "P26",
+              "name": "2026 Promo"
+            }
+          }
+        },
+        "variantTypes": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Weekly Play"
+              }
+            }
+          ]
+        },
+        "variantOf": {
+          "data": null
+        },
+        "reprintOf": {
+          "data": null
+        },
+        "localizations": {
+          "data": [
+            {
+              "id": null,
+              "attributes": {
+                "locale": "en",
+                "title": "Hera Syndulla",
+                "subtitle": "Against the Odds"
+              }
+            }
+          ]
+        },
+        "payloadPrintingId": "6b0830716685a37424506480",
+        "payloadUpdatedAt": "2026-12-18T09:02:52.519Z"
+      }
+    },
+    {
+      "id": 905268616,
+      "attributes": {
+        "cardNumber": 278,
+        "title": "Qui-Gon Jinn",
+        "subtitle": "Unwavering Belief",
+        "cardCount": null,
+        "artist": "JB Casacop",
+        "hasFoil": false,
+        "cost": 5,
+        "hp": 5,
+        "power": 5,
+        "text": "Sentinel (Enemy units in this arena must attack a Sentinel when they attack you.)\nWhen Played: Give another friendly unit +2/+2 for this phase.",
+        "deployBox": null,
+        "epicAction": null,
+        "locale": "fr",
+        "unique": true,
+        "cardUid": "905268616",
+        "validationId": "905268616",
+        "rules": null,
+        "upgradeHp": null,
+        "upgradePower": null,
+        "artFront": {
+          "data": {
+            "attributes": {
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0278_SWHIOP27_UGHUK_Qui Gon Jinn_EN.png",
+              "formats": {
+                "card": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0278_SWHIOP27_UGHUK_Qui Gon Jinn_EN-400x557.webp"
+                },
+                "xxsmall": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0278_SWHIOP27_UGHUK_Qui Gon Jinn_EN-200x279.webp"
+                }
+              }
+            }
+          }
+        },
+        "artBack": {
+          "data": null
+        },
+        "aspects": {
+          "data": [
+            {
+              "id": 7,
+              "attributes": {
+                "name": "Commandement",
+                "description": "<p>Accélérer sa production de ressources, utiliser de nombreuses unités, renforcer celles qui sont déjà en jeu. C’est l’affinité de prédilection des joueurs qui veulent écraser leurs adversaires par une utilisation massive de leurs troupes.</p>",
+                "color": "#0b992d",
+                "createdAt": "2023-08-10T21:07:29.191Z",
+                "updatedAt": "2024-07-15T21:32:41.107Z",
+                "publishedAt": "2024-01-02T18:24:28.907Z",
+                "locale": "fr",
+                "englishName": "Command",
+                "sortValue": 5
+              }
+            },
+            {
+              "id": 22,
+              "attributes": {
+                "name": "Héroïsme",
+                "description": "<p>Lutter pour la paix et la justice avec des cartes représentant les «&nbsp;gentils&nbsp;» de la galaxie Star Wars. Cette affinité est idéale pour ceux qui souhaitent que leurs cartes se soutiennent et se protègent mutuellement tout en attaquant. Cette affinité est souvent associée à une autre affinité sur la carte.</p>",
+                "color": "#ffffff",
+                "createdAt": "2023-08-10T21:17:26.974Z",
+                "updatedAt": "2024-07-15T21:41:00.637Z",
+                "publishedAt": "2024-01-02T18:25:10.259Z",
+                "locale": "fr",
+                "englishName": "Heroism",
+                "sortValue": 25
+              }
+            }
+          ]
+        },
+        "type": {
+          "data": {
+            "id": null,
+            "attributes": {
+              "name": "Unité",
+              "description": "",
+              "value": "Unit",
+              "createdAt": "2023-08-15T18:04:32.553Z",
+              "updatedAt": "2024-04-25T13:52:29.937Z",
+              "publishedAt": "2024-01-04T21:29:14.943Z",
+              "locale": "fr",
+              "sortValue": 3
+            }
+          }
+        },
+        "type2": {
+          "data": null
+        },
+        "traits": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Force"
+              }
+            },
+            {
+              "attributes": {
+                "name": "Jedi"
+              }
+            },
+            {
+              "attributes": {
+                "name": "République"
+              }
+            }
+          ]
+        },
+        "arenas": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Terrestre"
+              }
+            }
+          ]
+        },
+        "keywords": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Sentinelle"
+              }
+            }
+          ]
+        },
+        "rarity": {
+          "data": {
+            "id": 7,
+            "attributes": {
+              "name": "Peu Commune",
+              "character": "U",
+              "color": "#d1d1d1",
+              "createdAt": "2023-08-14T21:26:54.105Z",
+              "updatedAt": "2024-04-25T14:06:27.031Z",
+              "publishedAt": "2024-01-04T16:42:27.978Z",
+              "locale": "fr",
+              "englishName": "Uncommon",
+              "sortValue": 3
+            }
+          }
+        },
+        "expansion": {
+          "data": {
+            "attributes": {
+              "code": "P26",
+              "name": "2026 Promo"
+            }
+          }
+        },
+        "variantTypes": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Weekly Play"
+              }
+            }
+          ]
+        },
+        "variantOf": {
+          "data": null
+        },
+        "reprintOf": {
+          "data": null
+        },
+        "localizations": {
+          "data": [
+            {
+              "id": null,
+              "attributes": {
+                "locale": "en",
+                "title": "Qui-Gon Jinn",
+                "subtitle": "Unwavering Belief"
+              }
+            }
+          ]
+        },
+        "payloadPrintingId": "6b0830716685a37424506488",
+        "payloadUpdatedAt": "2026-12-18T09:02:43.539Z"
+      }
     }
   ],
   "variants": [

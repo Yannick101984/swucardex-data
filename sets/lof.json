@@ -620299,6 +620299,154 @@
         },
         "validationId": "2285555274"
       }
+    },
+    {
+      "id": 34469,
+      "attributes": {
+        "cardNumber": 482,
+        "title": "Fuite Impossible",
+        "subtitle": null,
+        "cardCount": 264,
+        "artist": "Kevin Libranda",
+        "hasFoil": false,
+        "cost": 1,
+        "hp": null,
+        "power": null,
+        "text": "Vous pouvez soit incliner une unité amie, soit utiliser la Force (perdez votre jeton Force). Si vous faites l'un des deux, inclinez une unité ennemie et piochez une carte.",
+        "deployBox": null,
+        "epicAction": null,
+        "locale": "fr",
+        "unique": null,
+        "cardUid": "1776476932",
+        "validationId": "1776476932",
+        "rules": null,
+        "upgradeHp": null,
+        "upgradePower": null,
+        "artFront": {
+          "data": {
+            "attributes": {
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0482_SWH05_UYXEH_Impossible Escape_FR.png",
+              "formats": {
+                "card": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0482_SWH05_UYXEH_Impossible Escape_FR-400x559.webp"
+                },
+                "xxsmall": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0482_SWH05_UYXEH_Impossible Escape_FR-200x279.webp"
+                }
+              }
+            }
+          }
+        },
+        "artBack": {
+          "data": null
+        },
+        "aspects": {
+          "data": [
+            {
+              "id": 17,
+              "attributes": {
+                "name": "Ruse",
+                "description": "<p>S’adapter à la situation du moment, grâce à de puissants effets instantanés et à une variété de moyens pour perturber les plans de l’adversaire. Cette affinité convient parfaitement à ceux qui préfèrent réagir rapidement aux menaces et avoir une réponse à toutes les actions adverses.</p>",
+                "color": "#eb9f1c",
+                "createdAt": "2023-08-10T21:13:50.160Z",
+                "updatedAt": "2024-07-15T21:39:45.132Z",
+                "publishedAt": "2024-01-02T18:24:48.755Z",
+                "locale": "fr",
+                "englishName": "Cunning",
+                "sortValue": 15
+              }
+            }
+          ]
+        },
+        "type": {
+          "data": {
+            "id": null,
+            "attributes": {
+              "name": "Évènement",
+              "description": "",
+              "value": "Event",
+              "createdAt": "2023-08-15T18:03:11.083Z",
+              "updatedAt": "2024-04-25T13:52:35.253Z",
+              "publishedAt": "2024-01-04T21:29:07.318Z",
+              "locale": "fr",
+              "sortValue": 3
+            }
+          }
+        },
+        "type2": {
+          "data": null
+        },
+        "traits": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Force"
+              }
+            }
+          ]
+        },
+        "arenas": {
+          "data": []
+        },
+        "keywords": {
+          "data": []
+        },
+        "rarity": {
+          "data": {
+            "id": 7,
+            "attributes": {
+              "name": "Peu Commune",
+              "character": "U",
+              "color": "#d1d1d1",
+              "createdAt": "2023-08-14T21:26:54.105Z",
+              "updatedAt": "2024-04-25T14:06:27.031Z",
+              "publishedAt": "2024-01-04T16:42:27.978Z",
+              "locale": "fr",
+              "englishName": "Uncommon",
+              "sortValue": 3
+            }
+          }
+        },
+        "expansion": {
+          "data": {
+            "attributes": {
+              "code": "LOF",
+              "name": "Légendes de la Force"
+            }
+          }
+        },
+        "variantTypes": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Hyperspace"
+              }
+            }
+          ]
+        },
+        "variantOf": {
+          "data": {
+            "id": 28117
+          }
+        },
+        "reprintOf": {
+          "data": null
+        },
+        "localizations": {
+          "data": [
+            {
+              "id": 34469,
+              "attributes": {
+                "locale": "en",
+                "title": "Impossible Escape",
+                "subtitle": null
+              }
+            }
+          ]
+        },
+        "payloadPrintingId": "6abbbbcd6b6e1c6ceff16829",
+        "payloadUpdatedAt": "2026-12-18T08:53:11.241Z"
+      }
     }
   ]
 }
