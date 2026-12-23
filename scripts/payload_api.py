@@ -60,12 +60,12 @@ def get_json(path, params=None, retries=3, timeout=180):
     raise PayloadError(f"Échec après {retries} tentatives : {url}")
 
 
-def fetch_printings():
-    """Toutes les impressions de l'API ; lève si la liste est vide ou incomplète."""
+def fetch_printings(locale='fr'):
+    """Toutes les impressions de l'API dans une langue ; lève si la liste est vide ou incomplète."""
     printings, expected, page = {}, None, 1
     while True:
         data = get_json("card-database/cards", {
-            'locale': 'fr', 'limit': PAGE_SIZE, 'page': page,
+            'locale': locale, 'limit': PAGE_SIZE, 'page': page,
             'filters[printingType]': 'all',
         })
         groups = [g for g in data.values() if isinstance(g, dict) and 'docs' in g]
@@ -264,7 +264,9 @@ def to_raw_card(printing, json_id, set_code, set_name, vocab, parent_id=None, re
     is_leader = any(t.get('isLeader') for t in types)
     has_stats = bool({t.get('slug') for t in types} & STAT_TYPES)
     cost = card.get('cost') if card.get('cost') is not None else reverse.get('cost')
-    en = ((card.get('defaultCardPrinting') or {}).get('card') or {}).get('en') or {}
+    default = card.get('defaultCardPrinting')
+    # défaut non développé par l'API (simple id) pour certaines cartes
+    en = ((default if isinstance(default, dict) else {}).get('card') or {}).get('en') or {}
     uid = card_uid(printing, json_id)
     return {
         'id': json_id,
