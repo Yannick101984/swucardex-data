@@ -248,6 +248,10 @@ def card_uid(printing, json_id):
     return uid.zfill(10) if uid and uid.isdigit() else uid or str(json_id)
 
 
+def updated_at(printing):
+    return max(printing.get('updatedAt') or '', printing['card'].get('updatedAt') or '')
+
+
 def _stat(value, has_stats):
     return None if value == 0 and not has_stats else value
 
@@ -301,8 +305,23 @@ def to_raw_card(printing, json_id, set_code, set_name, vocab, parent_id=None, re
                 'locale': 'en', 'title': en.get('title'), 'subtitle': en.get('subtitle')}}]
                 if en.get('title') else []},
             'payloadPrintingId': printing['id'],
+            'payloadUpdatedAt':  updated_at(printing),
         },
     }
+
+
+# Champs rafraîchis sur les cartes déjà connues ; jamais cardNumber, title ni
+# variantTypes (Card.id = clé de possession). Les images ne sont que complétées.
+UPDATABLE = ('subtitle', 'artist', 'hasFoil', 'cost', 'hp', 'power', 'text', 'deployBox',
+             'epicAction', 'unique', 'rules', 'aspects', 'type', 'type2', 'traits', 'arenas',
+             'keywords', 'rarity', 'localizations')
+FILL_ONLY = ('artFront', 'artBack')
+
+
+def _empty(value):
+    if isinstance(value, dict) and set(value) == {'data'}:
+        value = value['data']
+    return value is None or value == '' or value == []
 
 
 # ─── Catalogue ────────────────────────────────────────────────────────────────
@@ -365,6 +384,24 @@ class Catalog:
                            reprint_id=self.json_ids[original['id']] if original else None,
                            card_count=self._card_count(code, parent),
                            detail=fetch_printing_detail(printing['id']))
+
+    def refresh(self, printing):
+        """
+        Met à jour une carte connue née de l'API Payload si l'impression a changé
+        depuis la dernière passe. None si rien à faire, sinon la liste des champs
+        modifiés (vide si seule la date de suivi a bougé).
+        """
+        attrs = self.known[printing['id']]['attributes']
+        stamp = updated_at(printing)
+        if not attrs.get('payloadPrintingId') or attrs.get('payloadUpdatedAt') == stamp:
+            return None
+        fresh = self.build(printing)['attributes']
+        changed = [k for k in UPDATABLE if not _empty(fresh[k]) and fresh[k] != attrs.get(k)]
+        changed += [k for k in FILL_ONLY if _empty(attrs.get(k)) and not _empty(fresh[k])]
+        for key in changed:
+            attrs[key] = fresh[key]
+        attrs['payloadUpdatedAt'] = stamp
+        return changed
 
     def _card_count(self, code, parent):
         """

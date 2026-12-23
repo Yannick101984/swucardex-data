@@ -259,6 +259,9 @@ def write_announcement_entry(title, color, changes_obj, detail=None):
         "date":     today,
         "changes":  changes_obj,
     }
+    taken = {a.get('id') for p in (ANNOUNCEMENTS_PATH, ANNOUNCEMENTS_ANDROID_PATH) for a in load_announcements(p)}
+    while entry['id'] in taken:
+        entry['id'] = f"ann-{int(entry['id'][4:]) + 1}"
     for path in (ANNOUNCEMENTS_PATH, ANNOUNCEMENTS_ANDROID_PATH):
         announcements = load_announcements(path)
         announcements.insert(0, entry)
@@ -368,9 +371,10 @@ def sync_mode():
 
 def compare_mode():
     """
-    Ajoute aux sets existants les cartes publiées depuis la dernière passe.
-    Les cartes déjà connues ne sont pas réécrites : leur Card.id est la clé de
-    possession des utilisateurs (swucardex-data#46).
+    Ajoute aux sets existants les cartes publiées depuis la dernière passe et met
+    à jour celles nées de l'API Payload (stats, textes, règles…) quand le site les
+    complète. Les cartes issues de l'ancienne API ne sont pas réécrites, et le
+    Card.id (clé de possession) ne change jamais (swucardex-data#46).
     """
     print("\n🔄 MODE COMPARE — Nouvelles cartes des sets existants")
     print("=" * 60)
@@ -378,6 +382,7 @@ def compare_mode():
     manifest        = load_manifest()
     catalog         = load_catalog()
     new_cards_items = []  # (set_code, card_number, card_name)
+    updated_items   = []  # (set_code, card_number, card_name)
     changed         = False
 
     for entry in manifest['sets']:
@@ -403,30 +408,47 @@ def compare_mode():
             num, label = describe(card)
             print(f"     + #{num} {label} (id:{card['id']})")
             new_cards_items.append((code, num, label))
+        refreshed, updated = 0, 0
+        for p in catalog.by_set[code]:
+            if p['id'] not in catalog.known:
+                continue
+            fields = catalog.refresh(p)
+            if fields is None:
+                continue
+            refreshed += 1
+            if fields:
+                updated += 1
+                num, label = describe(catalog.known[p['id']])
+                print(f"     ~ #{num} {label} : {', '.join(fields)}")
+                updated_items.append((code, num, label))
         rotated = fix_landscape_images(existing + cards, code)
         if rotated:
             print(f"  🔄 {code} — {rotated} recto(s) leader/base remis en paysage")
-        if not cards and not rotated:
+        if not cards and not rotated and not refreshed:
             print(f"✅ {code} — aucune nouvelle carte")
             continue
         save_set_json(code, existing + cards)
-        entry['dataVersion'] = entry.get('dataVersion', 1) + 1
         changed = True
+        if cards or rotated or updated:
+            entry['dataVersion'] = entry.get('dataVersion', 1) + 1
 
-    if not new_cards_items:
-        print("\n✅ Aucune nouvelle carte dans les sets existants.")
-        if changed:
-            manifest['lastUpdated'] = date.today().isoformat()
-            save_manifest(manifest)
-        return
-
-    sets   = list(dict.fromkeys(c for c, _, _ in new_cards_items))
-    detail = "\n".join(["Nouvelles cartes :"] + [f"- {s} {n} - {name}" for s, n, name in new_cards_items])
-    write_announcement_entry(f"Nouvelles cartes ajoutées - {', '.join(sets)}", "#7C3AED",
-                             {"added": sets, "updated": None}, detail)
-    manifest['lastUpdated'] = date.today().isoformat()
-    save_manifest(manifest)
-    print(f"\n🎉 {len(new_cards_items)} nouvelle(s) carte(s) dans {sets}.")
+    if new_cards_items:
+        sets   = list(dict.fromkeys(c for c, _, _ in new_cards_items))
+        detail = "\n".join(["Nouvelles cartes :"] + [f"- {s} {n} - {name}" for s, n, name in new_cards_items])
+        write_announcement_entry(f"Nouvelles cartes ajoutées - {', '.join(sets)}", "#7C3AED",
+                                 {"added": sets, "updated": None}, detail)
+        print(f"\n🎉 {len(new_cards_items)} nouvelle(s) carte(s) dans {sets}.")
+    if updated_items:
+        sets   = list(dict.fromkeys(c for c, _, _ in updated_items))
+        detail = "\n".join(["Cartes mises à jour :"] + [f"- {s} {n} - {name}" for s, n, name in updated_items])
+        write_announcement_entry(f"Cartes mises à jour - {', '.join(sets)}", "#7C3AED",
+                                 {"added": None, "updated": sets}, detail)
+        print(f"\n✏️  {len(updated_items)} carte(s) mise(s) à jour dans {sets}.")
+    if not (new_cards_items or updated_items):
+        print("\n✅ Aucune nouvelle carte ni mise à jour dans les sets existants.")
+    if changed:
+        manifest['lastUpdated'] = date.today().isoformat()
+        save_manifest(manifest)
 
 
 # ─── MODE V3 ──────────────────────────────────────────────────────────────────
