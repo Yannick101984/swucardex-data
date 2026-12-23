@@ -26,7 +26,6 @@ import re
 import subprocess
 import sys
 import time
-import requests
 from datetime import date
 
 from compact_format import write_v3
@@ -78,45 +77,6 @@ COMPARE_EXCLUDED = {'SOR', 'TWI', 'SHD'}
 # avec les cartes connues : le set n'est pas modifié (swucardex-data#46)
 MAX_NEW_RATIO = 0.3
 MAX_NEW_FLOOR = 25
-
-# Ancienne API Strapi, hors service depuis le 13/12/2026 : encore lue par sync_lang_packs.py
-API_BASE   = "https://admin.starwarsunlimited.com/api"
-HEADERS    = {
-    'User-Agent':      'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36',
-    'Accept':          'application/json',
-    'Accept-Language': 'fr-FR,fr;q=0.9',
-    'Referer':         'https://starwarsunlimited.com/',
-    'Origin':          'https://starwarsunlimited.com',
-}
-
-
-# ─── Helpers réseau ───────────────────────────────────────────────────────────
-
-def api_get(path, params=None, retries=3, timeout=30):
-    url = f"{API_BASE}/{path}"
-    for attempt in range(retries):
-        try:
-            r = requests.get(url, params=params, headers=HEADERS, timeout=timeout)
-            if r.status_code == 200:
-                return r.json()
-            if r.status_code == 429:
-                wait = int(r.headers.get('Retry-After', 60))
-                print(f"⏳ Rate limit — attente {wait}s...")
-                time.sleep(wait)
-                continue
-            if r.status_code >= 500 and attempt < retries - 1:
-                # Erreur passagère du serveur (502/503) : nouvelle tentative espacée
-                wait = 20 * (attempt + 1)
-                print(f"⏳ HTTP {r.status_code}, nouvelle tentative dans {wait}s...")
-                time.sleep(wait)
-                continue
-            print(f"⚠️  HTTP {r.status_code} pour {url}")
-            return None
-        except Exception as e:
-            print(f"❌ Erreur réseau (tentative {attempt + 1}/{retries}): {e}")
-            if attempt < retries - 1:
-                time.sleep(5)
-    return None
 
 
 # ─── Helpers manifest ─────────────────────────────────────────────────────────
