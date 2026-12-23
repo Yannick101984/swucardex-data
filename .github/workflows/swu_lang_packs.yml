@@ -63,7 +63,7 @@ jobs:
           python-version: "3.11"
 
       - name: Installer les dépendances
-        run: pip install requests
+        run: pip install requests Pillow
 
       # Scrape sur staging, qui porte toujours la dernière version des scripts
       - name: staging - v3 et packs langue (scrape)
