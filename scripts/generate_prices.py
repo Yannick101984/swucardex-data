@@ -194,13 +194,15 @@ _VAR_EXP_VT  = {
 
 # Ordre de création des produits CM (idProduct croissant) par carte, quand il diffère
 # de l'ordre des numéros SWU (défaut : HS, HSF, Showcase, Prestige… par numéro).
-# HMW : Cardmarket a créé les Hyperspace Foil en dernier. Confirmé sur Cardmarket
-# (adresses d'image) pour Yanna, Sanctuary Elder : HS #915051, SP #915320,
-# FP #915444, Ser #915445, HSF #915500 ; cohérent foil/non-foil sur 48/48 cartes Prestige.
+# HMW : la place de l'Hyperspace Foil varie d'une carte à l'autre (cf. _hyperspace_foil_first).
 _CM_VARIANT_ORDER = {
     "HMW": ["Hyperspace", "Showcase", "Standard Prestige", "Foil Prestige",
             "Serialized Prestige", "Hyperspace Foil"],
 }
+
+# Écart maximal d'idProduct entre une Foil Prestige et sa Serialized (créées à la suite).
+_PRESTIGE_PAIR_MAX_GAP = 3
+_PRESTIGE_FOIL_VT = {"Hyperspace Foil", "Foil Prestige", "Serialized Prestige"}
 
 # Pour les anciens sets (SOR/SHD/TWI)
 _OLD_VT_NONFOIL_ORDER  = ["Hyperspace", "Standard Prestige"]
@@ -288,6 +290,19 @@ def foil_price_entry(price_dict):
         "avg7_foil":   price_dict.get("avg7-foil"),
         "avg30_foil":  price_dict.get("avg30-foil"),
     }
+
+def _hyperspace_foil_first(product_ids):
+    """True si l'Hyperspace Foil a été créée avant la paire Foil Prestige + Serialized,
+    False si après, None si la paire n'est pas identifiable.
+
+    Cardmarket crée la paire à la suite (idProduct quasi consécutifs) et l'Hyperspace
+    Foil à part. Confirmé sur Cardmarket : Logray HSF #915403 (avant), Yanna HSF
+    #915500 (après).
+    """
+    first, second, third = product_ids[-3:]
+    pair_first = second - first <= _PRESTIGE_PAIR_MAX_GAP
+    pair_last  = third - second <= _PRESTIGE_PAIR_MAX_GAP
+    return None if pair_first == pair_last else pair_last
 
 def _has_foil_price(pd):
     """True si au moins un champ foil contient une valeur (avg-foil peut être None mais avg1-foil non).
@@ -569,6 +584,7 @@ print("\nConstruction table de prix...")
 price_table = []
 unmatched   = []
 mapping_log = []
+prestige_alerts = []   # cartes dont l'ordre Hyperspace Foil / Prestige n'a pas pu être déduit
 
 for key, swu_info in swu_cards.items():
     set_code, norm  = key
@@ -716,8 +732,16 @@ for key, swu_info in swu_cards.items():
             (cn, vt) for cn, vt in all_variants if vt in _VAR_EXP_VT
         ]
         if set_code in _CM_VARIANT_ORDER:
-            # Tri stable : l'ordre des numéros est conservé à variante égale
             _order = _CM_VARIANT_ORDER[set_code]
+            if _PRESTIGE_FOIL_VT <= variant_types:
+                hsf_first = (_hyperspace_foil_first([x[0] for x in variants_sorted])
+                             if len(variants_sorted) == len(expected_variants) else None)
+                if hsf_first is None:
+                    prestige_alerts.append(f"{set_code} '{en_name}'")
+                elif hsf_first:
+                    _order = [vt for vt in _order if vt != "Hyperspace Foil"]
+                    _order.insert(_order.index("Foil Prestige"), "Hyperspace Foil")
+            # Tri stable : l'ordre des numéros est conservé à variante égale
             expected_variants.sort(key=lambda x: _order.index(x[1]) if x[1] in _order else len(_order))
 
         # Si plus de produits CM que de variantes SWU (ex : bases multi-tokens)
@@ -843,6 +867,10 @@ if unmatched:
     if tokens: print(f"    Tokens génériques : {len(tokens)} — normal")
     for u in other[:12]:
         print(f"    {u['set_code']:6s} #{str(u['card_number'] or '?'):4} {u['en_name'][:50]}")
+
+if prestige_alerts:
+    print(f"::warning::Variantes Prestige à vérifier sur Cardmarket ({len(prestige_alerts)}) : "
+          + ", ".join(prestige_alerts))
 
 if mapping_log:
     print(f"\n  Décalages CM ↔ SWU ({len(mapping_log)}) :")
