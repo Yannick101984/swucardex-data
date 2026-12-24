@@ -1,0 +1,45 @@
+name: Alerte échec de workflow
+
+# Ouvre une issue quand un workflow de données échoue (swucardex-data#47). Une seule
+# issue ouverte par workflow : la fermer une fois la panne réglée.
+# GitHub ne déclenche workflow_run que depuis main : inactif avant la promotion.
+
+on:
+  workflow_run:
+    # Noms exacts (champ `name`) : à mettre à jour si un workflow est renommé
+    workflows:
+      - "SWU — Détection nouveaux sets"
+      - "SWU — Comparaison et mise à jour des sets"
+      - "SWU - Format v3 et packs langue"
+      - "Mettre à jour news.json (articles SWU)"
+      - "Mettre à jour le catalogue Gamegenic"
+      - "Récupérer catalogue + price_guide Cardmarket"
+      - "Générer cardmarket_prices.json"
+    types: [completed]
+
+concurrency:
+  group: alert-${{ github.event.workflow_run.name }}
+
+jobs:
+  alert:
+    if: ${{ contains(fromJSON('["failure", "timed_out", "startup_failure"]'), github.event.workflow_run.conclusion) }}
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Ouvrir une issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          WORKFLOW: ${{ github.event.workflow_run.name }}
+          RUN_URL: ${{ github.event.workflow_run.html_url }}
+        run: |
+          export TITLE="Échec du workflow : $WORKFLOW"
+          count=$(gh issue list --state open --limit 500 --json title --jq '[.[] | select(.title == env.TITLE)] | length')
+          if [ "$count" != 0 ]; then
+            echo "Issue déjà ouverte."
+            exit 0
+          fi
+          gh issue create --title "$TITLE" --label bug --label "module: data" --body "Le workflow **$WORKFLOW** a échoué : $RUN_URL
+
+          La cause est affichée dans le journal de l'étape en rouge. Fermer cette issue une fois la panne réglée : tant qu'elle est ouverte, les échecs suivants du même workflow n'en créent pas d'autre."

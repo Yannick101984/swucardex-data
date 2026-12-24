@@ -73,10 +73,12 @@ BRANCH = CURRENT_BRANCH if CURRENT_BRANCH in DATA_BRANCHES else "main"
 
 COMPARE_EXCLUDED = {'SOR', 'TWI', 'SHD'}
 
-# Au-delà, les nouvelles cartes d'un set existant trahissent une correspondance ratée
-# avec les cartes connues : le set n'est pas modifié (swucardex-data#46)
-MAX_NEW_RATIO = 0.3
-MAX_NEW_FLOOR = 25
+# Au-delà, les cartes connues absentes de l'API trahissent une panne ou une correspondance
+# ratée (swucardex-data#46, #47). Quelques absences sont normales : jusqu'à 10 par set en
+# décembre 2026. Le nombre de nouvelles cartes n'est pas limité : un set annoncé avec
+# quelques cartes en reçoit des centaines à sa sortie.
+MAX_MISSING_RATIO = 0.1
+MAX_MISSING_FLOOR = 10
 
 
 # ─── Helpers manifest ─────────────────────────────────────────────────────────
@@ -330,12 +332,25 @@ def sync_mode():
 
 # ─── MODE COMPARE ─────────────────────────────────────────────────────────────
 
+def find_anomalies(catalog, codes):
+    """Sets dont trop de cartes connues manquent dans l'API, un message par set."""
+    found = {card['id'] for card in catalog.known.values()}
+    anomalies = []
+    for code in codes:
+        cards = catalog.local.cards_by_code.get(code, [])
+        known, missing = len(cards), sum(card['id'] not in found for card in cards)
+        if known and (missing == known or missing > max(MAX_MISSING_FLOOR, known * MAX_MISSING_RATIO)):
+            anomalies.append(f"{code} : {missing} cartes absentes de l'API sur {known} connues")
+    return anomalies
+
+
 def compare_mode():
     """
     Ajoute aux sets existants les cartes publiées depuis la dernière passe et met
     à jour celles nées de l'API Payload (stats, textes, règles…) quand le site les
     complète. Les cartes issues de l'ancienne API ne sont pas réécrites, et le
     Card.id (clé de possession) ne change jamais (swucardex-data#46).
+    Un écart anormal sur un set arrête tout avant la moindre écriture (#47).
     """
     print("\n🔄 MODE COMPARE — Nouvelles cartes des sets existants")
     print("=" * 60)
@@ -345,6 +360,12 @@ def compare_mode():
     new_cards_items = []  # (set_code, card_number, card_name)
     updated_items   = []  # (set_code, card_number, card_name)
     changed         = False
+
+    codes = {entry['code'].upper() for entry in manifest['sets']} - COMPARE_EXCLUDED
+    anomalies = find_anomalies(catalog, sorted(codes))
+    if anomalies:
+        sys.exit("\n".join(["❌ Écarts anormaux avec l'API, aucun fichier modifié :"]
+                           + [f"  - {a}" for a in anomalies]))
 
     for entry in manifest['sets']:
         code = entry['code'].upper()
@@ -356,12 +377,6 @@ def compare_mode():
             print(f"⚠️  {code} — fichier local absent, ignoré")
             continue
         new = catalog.new_printings(code)
-        limit = max(MAX_NEW_FLOOR, int(len(existing) * MAX_NEW_RATIO))
-        if len(new) > limit:
-            print(f"❌ {code} — {len(new)} nouvelles cartes pour {len(existing)} connues : "
-                  f"correspondance suspecte, set non modifié")
-            continue
-
         cards = [catalog.build(p) for p in new]
         if cards:
             print(f"\n📊 {code} — {len(cards)} nouvelle(s) carte(s) :")
