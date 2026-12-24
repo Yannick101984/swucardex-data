@@ -15,6 +15,7 @@ on:
       - "Mettre à jour le catalogue Gamegenic"
       - "Récupérer catalogue + price_guide Cardmarket"
       - "Générer cardmarket_prices.json"
+      - "SWU — Report main → staging"
     types: [completed]
 
 concurrency:
