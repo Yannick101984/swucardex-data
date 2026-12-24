@@ -1,7 +1,101 @@
 {
   "version": 1,
-  "lastUpdated": "2026-10-29",
+  "lastUpdated": "2026-12-24",
   "products": [
+    {
+      "id": "ic27-starter",
+      "name": "Icons 2027 — Starter",
+      "set": "IC27",
+      "format": "premier",
+      "decks": [
+        {
+          "id": "ic27-vador",
+          "name": "Dark Vador",
+          "leader": { "id": "IC27_001", "count": 1 },
+          "base": { "id": "IC27_011", "count": 1 },
+          "deck": [
+            { "id": "ASH_049", "count": 2 },
+            { "id": "ASH_051", "count": 2 },
+            { "id": "ASH_239", "count": 2 },
+            { "id": "ASH_242", "count": 2 },
+            { "id": "IC27_015", "count": 2 },
+            { "id": "IC27_016", "count": 2 },
+            { "id": "IC27_017", "count": 2 },
+            { "id": "IC27_022", "count": 1 },
+            { "id": "IC27_025", "count": 2 },
+            { "id": "IC27_027", "count": 1 },
+            { "id": "IC27_028", "count": 2 },
+            { "id": "IC27_030", "count": 2 },
+            { "id": "IC27_178", "count": 3 },
+            { "id": "IC27_180", "count": 2 },
+            { "id": "IC27_181", "count": 1 },
+            { "id": "IC27_182", "count": 1 },
+            { "id": "IC27_185", "count": 2 },
+            { "id": "LAW_097", "count": 2 },
+            { "id": "LAW_099", "count": 1 },
+            { "id": "LAW_131", "count": 1 },
+            { "id": "ASH_087", "count": 2 },
+            { "id": "IC27_020", "count": 1 },
+            { "id": "IC27_052", "count": 2 },
+            { "id": "IC27_097", "count": 1 },
+            { "id": "IC27_105", "count": 1 },
+            { "id": "IC27_108", "count": 1 },
+            { "id": "ASH_069", "count": 1 },
+            { "id": "ASH_086", "count": 1 },
+            { "id": "IC27_099", "count": 1 },
+            { "id": "IC27_129", "count": 2 },
+            { "id": "IC27_184", "count": 2 }
+          ],
+          "sideboard": [],
+          "sources": [
+            "my-swu.com",
+            "swudb.com/deck/wjrvLaQscfNy"
+          ]
+        },
+        {
+          "id": "ic27-leia",
+          "name": "Princesse Leia",
+          "leader": { "id": "IC27_008", "count": 1 },
+          "base": { "id": "IC27_010", "count": 1 },
+          "deck": [
+            { "id": "ASH_207", "count": 1 },
+            { "id": "ASH_258", "count": 2 },
+            { "id": "IC27_154", "count": 1 },
+            { "id": "IC27_161", "count": 2 },
+            { "id": "IC27_164", "count": 1 },
+            { "id": "IC27_169", "count": 2 },
+            { "id": "IC27_173", "count": 3 },
+            { "id": "IC27_175", "count": 1 },
+            { "id": "IC27_186", "count": 2 },
+            { "id": "IC27_188", "count": 2 },
+            { "id": "IC27_189", "count": 3 },
+            { "id": "IC27_190", "count": 2 },
+            { "id": "IC27_191", "count": 2 },
+            { "id": "IC27_192", "count": 2 },
+            { "id": "IC27_194", "count": 2 },
+            { "id": "LAW_241", "count": 1 },
+            { "id": "LAW_254", "count": 3 },
+            { "id": "SOR_237", "count": 2 },
+            { "id": "IC27_073", "count": 2 },
+            { "id": "IC27_080", "count": 2 },
+            { "id": "IC27_082", "count": 1 },
+            { "id": "IC27_093", "count": 2 },
+            { "id": "IC27_174", "count": 2 },
+            { "id": "ASH_232", "count": 1 },
+            { "id": "IC27_075", "count": 1 },
+            { "id": "IC27_079", "count": 1 },
+            { "id": "IC27_085", "count": 1 },
+            { "id": "IC27_166", "count": 2 },
+            { "id": "LAW_142", "count": 1 }
+          ],
+          "sideboard": [],
+          "sources": [
+            "my-swu.com",
+            "swudb.com/deck/hBdSrycdTReh"
+          ]
+        }
+      ]
+    },
     {
       "id": "hmw-spotlight",
       "name": "Mondes Natals",
