@@ -102,10 +102,14 @@ SEALED_CATEGORIES: tuple[str, ...] = ("Booster", "Display", "Starter Deck", "Pre
 # ── Branche ───────────────────────────────────────────────────────────────────
 
 def detect_branch() -> str:
-    """Branche courante : GITHUB_REF_NAME (forcé par le workflow), sinon git."""
-    branch = os.environ.get("GITHUB_REF_NAME")
-    if branch:
-        return branch
+    """
+    Branche courante : DATA_BRANCH (passé par le workflow matriciel), sinon
+    GITHUB_REF_NAME, sinon git (swucardex-data#36).
+    """
+    for name in ("DATA_BRANCH", "GITHUB_REF_NAME"):
+        branch = os.environ.get(name)
+        if branch:
+            return branch
     try:
         return subprocess.run(
             ["git", "rev-parse", "--abbrev-ref", "HEAD"],
