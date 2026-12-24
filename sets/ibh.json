@@ -33546,7 +33546,7 @@
             {
               "id": 39162,
               "attributes": {
-                "title": "Demasiado fuerte para el bombardeo<return>",
+                "title": "Demasiado fuerte para el bombardeo",
                 "subtitle": "",
                 "cardNumber": 66,
                 "cardCount": 104,
@@ -33563,7 +33563,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=7014669428\" class=\"card-tooltip\" data-card=\"7014669428\">Demasiado fuerte para el bombardeo<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=7014669428\" class=\"card-tooltip\" data-card=\"7014669428\">Demasiado fuerte para el bombardeo</a>",
                 "cardId": null,
                 "createdAt": "2025-07-02T19:34:40.254Z",
                 "updatedAt": "2025-07-16T15:00:28.112Z",
@@ -38132,7 +38132,7 @@
             {
               "id": 39207,
               "attributes": {
-                "title": "Caza TIE de avanzada<return>",
+                "title": "Caza TIE de avanzada",
                 "subtitle": "",
                 "cardNumber": 75,
                 "cardCount": 104,
@@ -38149,7 +38149,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=6867378216\" class=\"card-tooltip\" data-card=\"6867378216\">Caza TIE de avanzada<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=6867378216\" class=\"card-tooltip\" data-card=\"6867378216\">Caza TIE de avanzada</a>",
                 "cardId": null,
                 "createdAt": "2025-07-02T19:34:56.108Z",
                 "updatedAt": "2025-07-16T15:00:38.689Z",
@@ -51519,7 +51519,7 @@
             {
               "id": 39337,
               "attributes": {
-                "title": "Soldado de la Primera Legión<return>",
+                "title": "Soldado de la Primera Legión",
                 "subtitle": "",
                 "cardNumber": 101,
                 "cardCount": 104,
@@ -51536,7 +51536,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=8753464080\" class=\"card-tooltip\" data-card=\"8753464080\">Soldado de la Primera Legión<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=8753464080\" class=\"card-tooltip\" data-card=\"8753464080\">Soldado de la Primera Legión</a>",
                 "cardId": null,
                 "createdAt": "2025-07-02T19:35:42.779Z",
                 "updatedAt": "2025-07-16T15:01:09.637Z",

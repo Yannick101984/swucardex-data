@@ -4717,7 +4717,7 @@
       "attributes": {
         "cardNumber": 6,
         "title": "Vel Sartha",
-        "subtitle": "Insurgée D'Aldhani<Return>",
+        "subtitle": "Insurgée D'Aldhani",
         "cardCount": 264,
         "artist": "David BuisÁn",
         "artFrontHorizontal": true,
@@ -106121,7 +106121,7 @@
             {
               "id": 47014,
               "attributes": {
-                "title": "Desguazador de naves de Bracca<return>",
+                "title": "Desguazador de naves de Bracca",
                 "subtitle": "",
                 "cardNumber": 192,
                 "cardCount": 264,
@@ -106138,7 +106138,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=3984861140\" class=\"card-tooltip\" data-card=\"3984861140\">Desguazador de naves de Bracca<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=3984861140\" class=\"card-tooltip\" data-card=\"3984861140\">Desguazador de naves de Bracca</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:46:57.851Z",
                 "updatedAt": "2026-05-14T19:04:34.549Z",
@@ -106634,7 +106634,7 @@
             {
               "id": 47019,
               "attributes": {
-                "title": "Francotirador del Borde Intermedio<return>",
+                "title": "Francotirador del Borde Intermedio",
                 "subtitle": "",
                 "cardNumber": 193,
                 "cardCount": 264,
@@ -106651,7 +106651,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=7157450235\" class=\"card-tooltip\" data-card=\"7157450235\">Francotirador del Borde Intermedio<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=7157450235\" class=\"card-tooltip\" data-card=\"7157450235\">Francotirador del Borde Intermedio</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:46:59.592Z",
                 "updatedAt": "2026-05-14T19:04:35.773Z",
@@ -107672,7 +107672,7 @@
             {
               "id": 47029,
               "attributes": {
-                "title": "Transporte sobrecargado<return>",
+                "title": "Transporte sobrecargado",
                 "subtitle": "",
                 "cardNumber": 195,
                 "cardCount": 264,
@@ -107689,7 +107689,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=3245865353\" class=\"card-tooltip\" data-card=\"3245865353\">Transporte sobrecargado<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=3245865353\" class=\"card-tooltip\" data-card=\"3245865353\">Transporte sobrecargado</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:47:03.091Z",
                 "updatedAt": "2026-02-19T00:30:34.135Z",
@@ -108196,7 +108196,7 @@
             {
               "id": 47034,
               "attributes": {
-                "title": "Cazadores implacables<return>",
+                "title": "Cazadores implacables",
                 "subtitle": "",
                 "cardNumber": 196,
                 "cardCount": 264,
@@ -108213,7 +108213,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=4882267184\" class=\"card-tooltip\" data-card=\"4882267184\">Cazadores implacables<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=4882267184\" class=\"card-tooltip\" data-card=\"4882267184\">Cazadores implacables</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:47:04.835Z",
                 "updatedAt": "2026-02-19T00:30:35.200Z",
@@ -108721,7 +108721,7 @@
             {
               "id": 47039,
               "attributes": {
-                "title": "Individuos sospechosos<return>",
+                "title": "Individuos sospechosos",
                 "subtitle": "",
                 "cardNumber": 197,
                 "cardCount": 264,
@@ -108738,7 +108738,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=9994217631\" class=\"card-tooltip\" data-card=\"9994217631\">Individuos sospechosos<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=9994217631\" class=\"card-tooltip\" data-card=\"9994217631\">Individuos sospechosos</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:47:06.630Z",
                 "updatedAt": "2026-02-19T00:30:36.281Z",
@@ -109245,7 +109245,7 @@
             {
               "id": 47044,
               "attributes": {
-                "title": "Perseguidores tenaces<return>",
+                "title": "Perseguidores tenaces",
                 "subtitle": "",
                 "cardNumber": 198,
                 "cardCount": 264,
@@ -109262,7 +109262,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=8976669004\" class=\"card-tooltip\" data-card=\"8976669004\">Perseguidores tenaces<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=8976669004\" class=\"card-tooltip\" data-card=\"8976669004\">Perseguidores tenaces</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:47:08.464Z",
                 "updatedAt": "2026-02-19T00:30:37.375Z",
@@ -109769,7 +109769,7 @@
             {
               "id": 47049,
               "attributes": {
-                "title": "Bandidos de Ohnaka<return>",
+                "title": "Bandidos de Ohnaka",
                 "subtitle": "",
                 "cardNumber": 199,
                 "cardCount": 264,
@@ -109786,7 +109786,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=3687895433\" class=\"card-tooltip\" data-card=\"3687895433\">Bandidos de Ohnaka<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=3687895433\" class=\"card-tooltip\" data-card=\"3687895433\">Bandidos de Ohnaka</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:47:10.249Z",
                 "updatedAt": "2026-02-19T00:30:38.501Z",
@@ -110294,7 +110294,7 @@
             {
               "id": 47054,
               "attributes": {
-                "title": "Bláster encontrado<return>",
+                "title": "Bláster encontrado",
                 "subtitle": "",
                 "cardNumber": 200,
                 "cardCount": 264,
@@ -110311,7 +110311,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=7877015324\" class=\"card-tooltip\" data-card=\"7877015324\">Bláster encontrado<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=7877015324\" class=\"card-tooltip\" data-card=\"7877015324\">Bláster encontrado</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:47:12.072Z",
                 "updatedAt": "2026-05-14T19:04:38.226Z",
@@ -110806,7 +110806,7 @@
             {
               "id": 47059,
               "attributes": {
-                "title": "Detonador térmico<return>",
+                "title": "Detonador térmico",
                 "subtitle": "",
                 "cardNumber": 201,
                 "cardCount": 264,
@@ -110823,7 +110823,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=4576623485\" class=\"card-tooltip\" data-card=\"4576623485\">Detonador térmico<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=4576623485\" class=\"card-tooltip\" data-card=\"4576623485\">Detonador térmico</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:47:13.981Z",
                 "updatedAt": "2026-02-05T23:41:45.363Z",
@@ -111318,7 +111318,7 @@
             {
               "id": 47064,
               "attributes": {
-                "title": "Que comience la celebración<return>",
+                "title": "Que comience la celebración",
                 "subtitle": "",
                 "cardNumber": 202,
                 "cardCount": 264,
@@ -111335,7 +111335,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=6225072830\" class=\"card-tooltip\" data-card=\"6225072830\">Que comience la celebración<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=6225072830\" class=\"card-tooltip\" data-card=\"6225072830\">Que comience la celebración</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:47:15.732Z",
                 "updatedAt": "2026-05-14T19:04:39.480Z",
@@ -111831,7 +111831,7 @@
             {
               "id": 47069,
               "attributes": {
-                "title": "Exploración temeraria<return>",
+                "title": "Exploración temeraria",
                 "subtitle": "",
                 "cardNumber": 203,
                 "cardCount": 264,
@@ -111848,7 +111848,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=9273364323\" class=\"card-tooltip\" data-card=\"9273364323\">Exploración temeraria<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=9273364323\" class=\"card-tooltip\" data-card=\"9273364323\">Exploración temeraria</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:47:17.477Z",
                 "updatedAt": "2026-05-14T19:04:40.779Z",
@@ -112332,7 +112332,7 @@
             {
               "id": 47074,
               "attributes": {
-                "title": "Mentira va, mentira viene<return>",
+                "title": "Mentira va, mentira viene",
                 "subtitle": "",
                 "cardNumber": 204,
                 "cardCount": 264,
@@ -112349,7 +112349,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=4380072341\" class=\"card-tooltip\" data-card=\"4380072341\">Mentira va, mentira viene<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=4380072341\" class=\"card-tooltip\" data-card=\"4380072341\">Mentira va, mentira viene</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:47:19.200Z",
                 "updatedAt": "2026-02-19T00:30:42.959Z",
@@ -112833,7 +112833,7 @@
             {
               "id": 47079,
               "attributes": {
-                "title": "Lanzar un fogonazo<return>",
+                "title": "Lanzar un fogonazo",
                 "subtitle": "",
                 "cardNumber": 205,
                 "cardCount": 264,
@@ -112850,7 +112850,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=3438557190\" class=\"card-tooltip\" data-card=\"3438557190\">Lanzar un fogonazo<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=3438557190\" class=\"card-tooltip\" data-card=\"3438557190\">Lanzar un fogonazo</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:47:20.943Z",
                 "updatedAt": "2026-05-14T19:04:42.437Z",
@@ -113346,7 +113346,7 @@
             {
               "id": 47084,
               "attributes": {
-                "title": "Eso es una piedra<return>",
+                "title": "Eso es una piedra",
                 "subtitle": "",
                 "cardNumber": 206,
                 "cardCount": 264,
@@ -113363,7 +113363,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=8051235147\" class=\"card-tooltip\" data-card=\"8051235147\">Eso es una piedra<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=8051235147\" class=\"card-tooltip\" data-card=\"8051235147\">Eso es una piedra</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:47:22.717Z",
                 "updatedAt": "2026-01-21T20:27:26.084Z",
@@ -114348,7 +114348,7 @@
             {
               "id": 47094,
               "attributes": {
-                "title": "Daños colaterales<return>",
+                "title": "Daños colaterales",
                 "subtitle": "",
                 "cardNumber": 208,
                 "cardCount": 264,
@@ -114365,7 +114365,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=3101172453\" class=\"card-tooltip\" data-card=\"3101172453\">Daños colaterales<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=3101172453\" class=\"card-tooltip\" data-card=\"3101172453\">Daños colaterales</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:47:26.032Z",
                 "updatedAt": "2026-02-19T00:30:45.165Z",
@@ -114849,7 +114849,7 @@
             {
               "id": 47099,
               "attributes": {
-                "title": "Siembratormentas nihil<return>",
+                "title": "Siembratormentas nihil",
                 "subtitle": "",
                 "cardNumber": 209,
                 "cardCount": 264,
@@ -114866,7 +114866,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=8427032332\" class=\"card-tooltip\" data-card=\"8427032332\">Siembratormentas nihil<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=8427032332\" class=\"card-tooltip\" data-card=\"8427032332\">Siembratormentas nihil</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:47:27.733Z",
                 "updatedAt": "2026-05-14T19:04:43.639Z",
@@ -119212,7 +119212,7 @@
             {
               "id": 47139,
               "attributes": {
-                "title": "Someter a un interrogatorio<return>",
+                "title": "Someter a un interrogatorio",
                 "subtitle": "",
                 "cardNumber": 217,
                 "cardCount": 264,
@@ -119229,7 +119229,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=8906788860\" class=\"card-tooltip\" data-card=\"8906788860\">Someter a un interrogatorio<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=8906788860\" class=\"card-tooltip\" data-card=\"8906788860\">Someter a un interrogatorio</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:47:42.015Z",
                 "updatedAt": "2026-02-19T00:30:48.514Z",
@@ -124594,7 +124594,7 @@
             {
               "id": 47189,
               "attributes": {
-                "title": "Recluta retropropulsada<return>",
+                "title": "Recluta retropropulsada",
                 "subtitle": "",
                 "cardNumber": 227,
                 "cardCount": 264,
@@ -124611,7 +124611,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=5626708588\" class=\"card-tooltip\" data-card=\"5626708588\">Recluta retropropulsada<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=5626708588\" class=\"card-tooltip\" data-card=\"5626708588\">Recluta retropropulsada</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:47:59.584Z",
                 "updatedAt": "2026-02-19T00:30:54.077Z",
@@ -125118,7 +125118,7 @@
             {
               "id": 47194,
               "attributes": {
-                "title": "Vaina en cabeza<return>",
+                "title": "Vaina en cabeza",
                 "subtitle": "",
                 "cardNumber": 228,
                 "cardCount": 264,
@@ -125135,7 +125135,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=9069708911\" class=\"card-tooltip\" data-card=\"9069708911\">Vaina en cabeza<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=9069708911\" class=\"card-tooltip\" data-card=\"9069708911\">Vaina en cabeza</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:48:01.282Z",
                 "updatedAt": "2026-02-19T00:30:55.244Z",
@@ -128287,7 +128287,7 @@
             {
               "id": 47224,
               "attributes": {
-                "title": "Kage de élite<return>",
+                "title": "Kage de élite",
                 "subtitle": "",
                 "cardNumber": 234,
                 "cardCount": 264,
@@ -128304,7 +128304,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=6715387845\" class=\"card-tooltip\" data-card=\"6715387845\">Kage de élite<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=6715387845\" class=\"card-tooltip\" data-card=\"6715387845\">Kage de élite</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:48:11.819Z",
                 "updatedAt": "2026-02-19T00:30:57.509Z",
@@ -130396,7 +130396,7 @@
             {
               "id": 47244,
               "attributes": {
-                "title": "Tractor de las arenas en busca de restos<return>",
+                "title": "Tractor de las arenas en busca de restos",
                 "subtitle": "",
                 "cardNumber": 238,
                 "cardCount": 264,
@@ -130413,7 +130413,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=2471168752\" class=\"card-tooltip\" data-card=\"2471168752\">Tractor de las arenas en busca de restos<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=2471168752\" class=\"card-tooltip\" data-card=\"2471168752\">Tractor de las arenas en busca de restos</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:48:19.099Z",
                 "updatedAt": "2026-01-30T17:30:12.027Z",
@@ -130920,7 +130920,7 @@
             {
               "id": 47249,
               "attributes": {
-                "title": "Equipo de emboscada del Gremio<return>",
+                "title": "Equipo de emboscada del Gremio",
                 "subtitle": "",
                 "cardNumber": 239,
                 "cardCount": 264,
@@ -130937,7 +130937,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=0220114200\" class=\"card-tooltip\" data-card=\"0220114200\">Equipo de emboscada del Gremio<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=0220114200\" class=\"card-tooltip\" data-card=\"0220114200\">Equipo de emboscada del Gremio</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:48:20.938Z",
                 "updatedAt": "2026-05-14T19:04:56.854Z",
@@ -133518,7 +133518,7 @@
             {
               "id": 47274,
               "attributes": {
-                "title": "Créditos sin marcar<return>",
+                "title": "Créditos sin marcar",
                 "subtitle": "",
                 "cardNumber": 244,
                 "cardCount": 264,
@@ -133535,7 +133535,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=7477598198\" class=\"card-tooltip\" data-card=\"7477598198\">Créditos sin marcar<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=7477598198\" class=\"card-tooltip\" data-card=\"7477598198\">Créditos sin marcar</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:48:29.858Z",
                 "updatedAt": "2026-01-05T16:22:19.858Z",
@@ -139787,7 +139787,7 @@
             {
               "id": 47334,
               "attributes": {
-                "title": "Fuego a través de la galaxia<return>",
+                "title": "Fuego a través de la galaxia",
                 "subtitle": "",
                 "cardNumber": 256,
                 "cardCount": 264,
@@ -139804,7 +139804,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=3669825370\" class=\"card-tooltip\" data-card=\"3669825370\">Fuego a través de la galaxia<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=3669825370\" class=\"card-tooltip\" data-card=\"3669825370\">Fuego a través de la galaxia</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:48:51.708Z",
                 "updatedAt": "2026-05-14T19:05:06.426Z",
@@ -141816,7 +141816,7 @@
             {
               "id": 47354,
               "attributes": {
-                "title": "Rastreador avezado<return>",
+                "title": "Rastreador avezado",
                 "subtitle": "",
                 "cardNumber": 260,
                 "cardCount": 264,
@@ -141833,7 +141833,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=0246299753\" class=\"card-tooltip\" data-card=\"0246299753\">Rastreador avezado<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=0246299753\" class=\"card-tooltip\" data-card=\"0246299753\">Rastreador avezado</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:48:58.746Z",
                 "updatedAt": "2026-05-14T19:05:08.873Z",
@@ -142326,7 +142326,7 @@
             {
               "id": 47359,
               "attributes": {
-                "title": "Reclutador de banda callejera<return>",
+                "title": "Reclutador de banda callejera",
                 "subtitle": "",
                 "cardNumber": 261,
                 "cardCount": 264,
@@ -142343,7 +142343,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=9184481752\" class=\"card-tooltip\" data-card=\"9184481752\">Reclutador de banda callejera<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=9184481752\" class=\"card-tooltip\" data-card=\"9184481752\">Reclutador de banda callejera</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T01:49:00.539Z",
                 "updatedAt": "2026-05-14T19:05:10.177Z",
@@ -149098,7 +149098,7 @@
       "attributes": {
         "cardNumber": 270,
         "title": "Vel Sartha",
-        "subtitle": "Insurgée D'Aldhani<Return>",
+        "subtitle": "Insurgée D'Aldhani",
         "cardCount": 0,
         "artist": "David BuisÁn",
         "artFrontHorizontal": true,
@@ -149733,7 +149733,7 @@
             "id": 46085,
             "attributes": {
               "title": "Vel Sartha",
-              "subtitle": "Insurgée D'Aldhani<Return>",
+              "subtitle": "Insurgée D'Aldhani",
               "cardNumber": 6,
               "cardCount": 264,
               "artist": "David BuisÁn",
@@ -257126,7 +257126,7 @@
             {
               "id": 48455,
               "attributes": {
-                "title": "Desguazador de naves de Bracca<return>",
+                "title": "Desguazador de naves de Bracca",
                 "subtitle": "",
                 "cardNumber": 456,
                 "cardCount": 0,
@@ -257143,7 +257143,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=7520840726\" class=\"card-tooltip\" data-card=\"7520840726\">Desguazador de naves de Bracca<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=7520840726\" class=\"card-tooltip\" data-card=\"7520840726\">Desguazador de naves de Bracca</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:16:37.992Z",
                 "updatedAt": "2026-05-14T19:04:34.797Z",
@@ -257675,7 +257675,7 @@
             {
               "id": 48460,
               "attributes": {
-                "title": "Francotirador del Borde Intermedio<return>",
+                "title": "Francotirador del Borde Intermedio",
                 "subtitle": "",
                 "cardNumber": 457,
                 "cardCount": 0,
@@ -257692,7 +257692,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=8124509418\" class=\"card-tooltip\" data-card=\"8124509418\">Francotirador del Borde Intermedio<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=8124509418\" class=\"card-tooltip\" data-card=\"8124509418\">Francotirador del Borde Intermedio</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:16:43.932Z",
                 "updatedAt": "2026-05-14T19:04:36.018Z",
@@ -258785,7 +258785,7 @@
             {
               "id": 48470,
               "attributes": {
-                "title": "Transporte sobrecargado<return>",
+                "title": "Transporte sobrecargado",
                 "subtitle": "",
                 "cardNumber": 459,
                 "cardCount": 0,
@@ -258802,7 +258802,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=2093615609\" class=\"card-tooltip\" data-card=\"2093615609\">Transporte sobrecargado<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=2093615609\" class=\"card-tooltip\" data-card=\"2093615609\">Transporte sobrecargado</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:16:50.382Z",
                 "updatedAt": "2026-02-19T00:54:36.032Z",
@@ -259345,7 +259345,7 @@
             {
               "id": 48475,
               "attributes": {
-                "title": "Cazadores implacables<return>",
+                "title": "Cazadores implacables",
                 "subtitle": "",
                 "cardNumber": 460,
                 "cardCount": 0,
@@ -259362,7 +259362,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=3889630765\" class=\"card-tooltip\" data-card=\"3889630765\">Cazadores implacables<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=3889630765\" class=\"card-tooltip\" data-card=\"3889630765\">Cazadores implacables</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:16:53.600Z",
                 "updatedAt": "2026-02-19T00:54:37.167Z",
@@ -259906,7 +259906,7 @@
             {
               "id": 48480,
               "attributes": {
-                "title": "Individuos sospechosos<return>",
+                "title": "Individuos sospechosos",
                 "subtitle": "",
                 "cardNumber": 461,
                 "cardCount": 0,
@@ -259923,7 +259923,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=7342787271\" class=\"card-tooltip\" data-card=\"7342787271\">Individuos sospechosos<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=7342787271\" class=\"card-tooltip\" data-card=\"7342787271\">Individuos sospechosos</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:16:56.836Z",
                 "updatedAt": "2026-02-19T00:54:38.262Z",
@@ -260466,7 +260466,7 @@
             {
               "id": 48485,
               "attributes": {
-                "title": "Perseguidores tenaces<return>",
+                "title": "Perseguidores tenaces",
                 "subtitle": "",
                 "cardNumber": 462,
                 "cardCount": 0,
@@ -260483,7 +260483,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=8396586619\" class=\"card-tooltip\" data-card=\"8396586619\">Perseguidores tenaces<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=8396586619\" class=\"card-tooltip\" data-card=\"8396586619\">Perseguidores tenaces</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:17:00.301Z",
                 "updatedAt": "2026-02-19T00:54:39.351Z",
@@ -261026,7 +261026,7 @@
             {
               "id": 48490,
               "attributes": {
-                "title": "Bandidos de Ohnaka<return>",
+                "title": "Bandidos de Ohnaka",
                 "subtitle": "",
                 "cardNumber": 463,
                 "cardCount": 0,
@@ -261043,7 +261043,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=0835069924\" class=\"card-tooltip\" data-card=\"0835069924\">Bandidos de Ohnaka<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=0835069924\" class=\"card-tooltip\" data-card=\"0835069924\">Bandidos de Ohnaka</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:17:03.791Z",
                 "updatedAt": "2026-02-19T00:54:40.411Z",
@@ -261587,7 +261587,7 @@
             {
               "id": 48495,
               "attributes": {
-                "title": "Bláster encontrado<return>",
+                "title": "Bláster encontrado",
                 "subtitle": "",
                 "cardNumber": 464,
                 "cardCount": 0,
@@ -261604,7 +261604,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=1053875671\" class=\"card-tooltip\" data-card=\"1053875671\">Bláster encontrado<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=1053875671\" class=\"card-tooltip\" data-card=\"1053875671\">Bláster encontrado</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:17:06.975Z",
                 "updatedAt": "2026-05-14T19:04:38.487Z",
@@ -262135,7 +262135,7 @@
             {
               "id": 48500,
               "attributes": {
-                "title": "Detonador térmico<return>",
+                "title": "Detonador térmico",
                 "subtitle": "",
                 "cardNumber": 465,
                 "cardCount": 0,
@@ -262152,7 +262152,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=0506482584\" class=\"card-tooltip\" data-card=\"0506482584\">Detonador térmico<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=0506482584\" class=\"card-tooltip\" data-card=\"0506482584\">Detonador térmico</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:17:10.384Z",
                 "updatedAt": "2026-02-19T00:54:42.618Z",
@@ -262683,7 +262683,7 @@
             {
               "id": 48505,
               "attributes": {
-                "title": "Que comience la celebración<return>",
+                "title": "Que comience la celebración",
                 "subtitle": "",
                 "cardNumber": 466,
                 "cardCount": 0,
@@ -262700,7 +262700,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=7407419467\" class=\"card-tooltip\" data-card=\"7407419467\">Que comience la celebración<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=7407419467\" class=\"card-tooltip\" data-card=\"7407419467\">Que comience la celebración</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:17:13.595Z",
                 "updatedAt": "2026-05-14T19:04:39.721Z",
@@ -263232,7 +263232,7 @@
             {
               "id": 48510,
               "attributes": {
-                "title": "Exploración temeraria<return>",
+                "title": "Exploración temeraria",
                 "subtitle": "",
                 "cardNumber": 467,
                 "cardCount": 0,
@@ -263249,7 +263249,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=4685003674\" class=\"card-tooltip\" data-card=\"4685003674\">Exploración temeraria<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=4685003674\" class=\"card-tooltip\" data-card=\"4685003674\">Exploración temeraria</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:17:16.789Z",
                 "updatedAt": "2026-05-14T19:04:41.011Z",
@@ -263769,7 +263769,7 @@
             {
               "id": 48515,
               "attributes": {
-                "title": "Mentira va, mentira viene<return>",
+                "title": "Mentira va, mentira viene",
                 "subtitle": "",
                 "cardNumber": 468,
                 "cardCount": 0,
@@ -263786,7 +263786,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=3791502348\" class=\"card-tooltip\" data-card=\"3791502348\">Mentira va, mentira viene<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=3791502348\" class=\"card-tooltip\" data-card=\"3791502348\">Mentira va, mentira viene</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:17:19.942Z",
                 "updatedAt": "2026-02-19T00:54:45.931Z",
@@ -264306,7 +264306,7 @@
             {
               "id": 48520,
               "attributes": {
-                "title": "Lanzar un fogonazo<return>",
+                "title": "Lanzar un fogonazo",
                 "subtitle": "",
                 "cardNumber": 469,
                 "cardCount": 0,
@@ -264323,7 +264323,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=1065677705\" class=\"card-tooltip\" data-card=\"1065677705\">Lanzar un fogonazo<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=1065677705\" class=\"card-tooltip\" data-card=\"1065677705\">Lanzar un fogonazo</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:17:23.124Z",
                 "updatedAt": "2026-05-14T19:04:42.678Z",
@@ -264855,7 +264855,7 @@
             {
               "id": 48525,
               "attributes": {
-                "title": "Eso es una piedra<return>",
+                "title": "Eso es una piedra",
                 "subtitle": "",
                 "cardNumber": 470,
                 "cardCount": 0,
@@ -264872,7 +264872,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=4943397981\" class=\"card-tooltip\" data-card=\"4943397981\">Eso es una piedra<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=4943397981\" class=\"card-tooltip\" data-card=\"4943397981\">Eso es una piedra</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:17:26.601Z",
                 "updatedAt": "2026-02-19T00:54:48.128Z",
@@ -265929,7 +265929,7 @@
             {
               "id": 48535,
               "attributes": {
-                "title": "Daños colaterales<return>",
+                "title": "Daños colaterales",
                 "subtitle": "",
                 "cardNumber": 472,
                 "cardCount": 0,
@@ -265946,7 +265946,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=5780187340\" class=\"card-tooltip\" data-card=\"5780187340\">Daños colaterales<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=5780187340\" class=\"card-tooltip\" data-card=\"5780187340\">Daños colaterales</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:17:33.099Z",
                 "updatedAt": "2026-02-19T00:54:50.335Z",
@@ -266466,7 +266466,7 @@
             {
               "id": 48540,
               "attributes": {
-                "title": "Siembratormentas nihil<return>",
+                "title": "Siembratormentas nihil",
                 "subtitle": "",
                 "cardNumber": 473,
                 "cardCount": 0,
@@ -266483,7 +266483,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=6508555468\" class=\"card-tooltip\" data-card=\"6508555468\">Siembratormentas nihil<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=6508555468\" class=\"card-tooltip\" data-card=\"6508555468\">Siembratormentas nihil</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:17:36.437Z",
                 "updatedAt": "2026-05-14T19:04:43.873Z",
@@ -271117,7 +271117,7 @@
             {
               "id": 48580,
               "attributes": {
-                "title": "Someter a un interrogatorio<return>",
+                "title": "Someter a un interrogatorio",
                 "subtitle": "",
                 "cardNumber": 481,
                 "cardCount": 0,
@@ -271134,7 +271134,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=9039267239\" class=\"card-tooltip\" data-card=\"9039267239\">Someter a un interrogatorio<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=9039267239\" class=\"card-tooltip\" data-card=\"9039267239\">Someter a un interrogatorio</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:18:02.961Z",
                 "updatedAt": "2026-02-19T00:55:03.082Z",
@@ -276859,7 +276859,7 @@
             {
               "id": 48630,
               "attributes": {
-                "title": "Recluta retropropulsada<return>",
+                "title": "Recluta retropropulsada",
                 "subtitle": "",
                 "cardNumber": 491,
                 "cardCount": 0,
@@ -276876,7 +276876,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=3625430138\" class=\"card-tooltip\" data-card=\"3625430138\">Recluta retropropulsada<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=3625430138\" class=\"card-tooltip\" data-card=\"3625430138\">Recluta retropropulsada</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:18:35.835Z",
                 "updatedAt": "2026-02-19T00:55:14.475Z",
@@ -277419,7 +277419,7 @@
             {
               "id": 48635,
               "attributes": {
-                "title": "Vaina en cabeza<return>",
+                "title": "Vaina en cabeza",
                 "subtitle": "",
                 "cardNumber": 492,
                 "cardCount": 0,
@@ -277436,7 +277436,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=9156570355\" class=\"card-tooltip\" data-card=\"9156570355\">Vaina en cabeza<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=9156570355\" class=\"card-tooltip\" data-card=\"9156570355\">Vaina en cabeza</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:18:39.111Z",
                 "updatedAt": "2026-02-19T00:55:15.621Z",
@@ -280804,7 +280804,7 @@
             {
               "id": 48665,
               "attributes": {
-                "title": "Kage de élite<return>",
+                "title": "Kage de élite",
                 "subtitle": "",
                 "cardNumber": 498,
                 "cardCount": 0,
@@ -280821,7 +280821,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=6417806637\" class=\"card-tooltip\" data-card=\"6417806637\">Kage de élite<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=6417806637\" class=\"card-tooltip\" data-card=\"6417806637\">Kage de élite</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:18:59.223Z",
                 "updatedAt": "2026-02-19T00:55:22.379Z",
@@ -283057,7 +283057,7 @@
             {
               "id": 48685,
               "attributes": {
-                "title": "Tractor de las arenas en busca de restos<return>",
+                "title": "Tractor de las arenas en busca de restos",
                 "subtitle": "",
                 "cardNumber": 502,
                 "cardCount": 0,
@@ -283074,7 +283074,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=0834580489\" class=\"card-tooltip\" data-card=\"0834580489\">Tractor de las arenas en busca de restos<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=0834580489\" class=\"card-tooltip\" data-card=\"0834580489\">Tractor de las arenas en busca de restos</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:19:12.527Z",
                 "updatedAt": "2026-02-19T00:55:26.999Z",
@@ -283617,7 +283617,7 @@
             {
               "id": 48690,
               "attributes": {
-                "title": "Equipo de emboscada del Gremio<return>",
+                "title": "Equipo de emboscada del Gremio",
                 "subtitle": "",
                 "cardNumber": 503,
                 "cardCount": 0,
@@ -283634,7 +283634,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=7167620357\" class=\"card-tooltip\" data-card=\"7167620357\">Equipo de emboscada del Gremio<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=7167620357\" class=\"card-tooltip\" data-card=\"7167620357\">Equipo de emboscada del Gremio</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:19:15.804Z",
                 "updatedAt": "2026-05-14T19:04:57.093Z",
@@ -286395,7 +286395,7 @@
             {
               "id": 48715,
               "attributes": {
-                "title": "Créditos sin marcar<return>",
+                "title": "Créditos sin marcar",
                 "subtitle": "",
                 "cardNumber": 508,
                 "cardCount": 0,
@@ -286412,7 +286412,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=8858905029\" class=\"card-tooltip\" data-card=\"8858905029\">Créditos sin marcar<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=8858905029\" class=\"card-tooltip\" data-card=\"8858905029\">Créditos sin marcar</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:19:32.479Z",
                 "updatedAt": "2026-02-19T00:55:33.728Z",
@@ -293060,7 +293060,7 @@
             {
               "id": 48775,
               "attributes": {
-                "title": "Fuego a través de la galaxia<return>",
+                "title": "Fuego a través de la galaxia",
                 "subtitle": "",
                 "cardNumber": 520,
                 "cardCount": 0,
@@ -293077,7 +293077,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=3373040545\" class=\"card-tooltip\" data-card=\"3373040545\">Fuego a través de la galaxia<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=3373040545\" class=\"card-tooltip\" data-card=\"3373040545\">Fuego a través de la galaxia</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:20:12.811Z",
                 "updatedAt": "2026-05-14T19:05:06.689Z",
@@ -295233,7 +295233,7 @@
             {
               "id": 48795,
               "attributes": {
-                "title": "Rastreador avezado<return>",
+                "title": "Rastreador avezado",
                 "subtitle": "",
                 "cardNumber": 524,
                 "cardCount": 0,
@@ -295250,7 +295250,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=3502640514\" class=\"card-tooltip\" data-card=\"3502640514\">Rastreador avezado<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=3502640514\" class=\"card-tooltip\" data-card=\"3502640514\">Rastreador avezado</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:20:26.288Z",
                 "updatedAt": "2026-05-14T19:05:09.110Z",
@@ -295779,7 +295779,7 @@
             {
               "id": 48800,
               "attributes": {
-                "title": "Reclutador de banda callejera<return>",
+                "title": "Reclutador de banda callejera",
                 "subtitle": "",
                 "cardNumber": 525,
                 "cardCount": 0,
@@ -295796,7 +295796,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=2300819998\" class=\"card-tooltip\" data-card=\"2300819998\">Reclutador de banda callejera<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=2300819998\" class=\"card-tooltip\" data-card=\"2300819998\">Reclutador de banda callejera</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:20:29.710Z",
                 "updatedAt": "2026-05-14T19:05:10.429Z",
@@ -392462,7 +392462,7 @@
             {
               "id": 49645,
               "attributes": {
-                "title": "Desguazador de naves de Bracca<return>",
+                "title": "Desguazador de naves de Bracca",
                 "subtitle": "",
                 "cardNumber": 694,
                 "cardCount": 0,
@@ -392479,7 +392479,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=4902312075\" class=\"card-tooltip\" data-card=\"4902312075\">Desguazador de naves de Bracca<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=4902312075\" class=\"card-tooltip\" data-card=\"4902312075\">Desguazador de naves de Bracca</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:30:09.809Z",
                 "updatedAt": "2026-05-14T19:04:35.037Z",
@@ -393011,7 +393011,7 @@
             {
               "id": 49650,
               "attributes": {
-                "title": "Francotirador del Borde Intermedio<return>",
+                "title": "Francotirador del Borde Intermedio",
                 "subtitle": "",
                 "cardNumber": 695,
                 "cardCount": 0,
@@ -393028,7 +393028,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=3870268711\" class=\"card-tooltip\" data-card=\"3870268711\">Francotirador del Borde Intermedio<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=3870268711\" class=\"card-tooltip\" data-card=\"3870268711\">Francotirador del Borde Intermedio</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:30:13.248Z",
                 "updatedAt": "2026-05-14T19:04:36.274Z",
@@ -394121,7 +394121,7 @@
             {
               "id": 49660,
               "attributes": {
-                "title": "Transporte sobrecargado<return>",
+                "title": "Transporte sobrecargado",
                 "subtitle": "",
                 "cardNumber": 697,
                 "cardCount": 0,
@@ -394138,7 +394138,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=3446939577\" class=\"card-tooltip\" data-card=\"3446939577\">Transporte sobrecargado<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=3446939577\" class=\"card-tooltip\" data-card=\"3446939577\">Transporte sobrecargado</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:30:19.933Z",
                 "updatedAt": "2026-02-26T00:42:28.162Z",
@@ -394681,7 +394681,7 @@
             {
               "id": 49665,
               "attributes": {
-                "title": "Cazadores implacables<return>",
+                "title": "Cazadores implacables",
                 "subtitle": "",
                 "cardNumber": 698,
                 "cardCount": 0,
@@ -394698,7 +394698,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=7179376627\" class=\"card-tooltip\" data-card=\"7179376627\">Cazadores implacables<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=7179376627\" class=\"card-tooltip\" data-card=\"7179376627\">Cazadores implacables</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:30:23.243Z",
                 "updatedAt": "2026-02-26T00:42:29.297Z",
@@ -395242,7 +395242,7 @@
             {
               "id": 49670,
               "attributes": {
-                "title": "Individuos sospechosos<return>",
+                "title": "Individuos sospechosos",
                 "subtitle": "",
                 "cardNumber": 699,
                 "cardCount": 0,
@@ -395259,7 +395259,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=9989779118\" class=\"card-tooltip\" data-card=\"9989779118\">Individuos sospechosos<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=9989779118\" class=\"card-tooltip\" data-card=\"9989779118\">Individuos sospechosos</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:30:26.638Z",
                 "updatedAt": "2026-02-26T00:42:30.465Z",
@@ -395802,7 +395802,7 @@
             {
               "id": 49675,
               "attributes": {
-                "title": "Perseguidores tenaces<return>",
+                "title": "Perseguidores tenaces",
                 "subtitle": "",
                 "cardNumber": 700,
                 "cardCount": 0,
@@ -395819,7 +395819,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=0424838753\" class=\"card-tooltip\" data-card=\"0424838753\">Perseguidores tenaces<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=0424838753\" class=\"card-tooltip\" data-card=\"0424838753\">Perseguidores tenaces</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:30:29.963Z",
                 "updatedAt": "2026-02-26T00:42:31.600Z",
@@ -396362,7 +396362,7 @@
             {
               "id": 49680,
               "attributes": {
-                "title": "Bandidos de Ohnaka<return>",
+                "title": "Bandidos de Ohnaka",
                 "subtitle": "",
                 "cardNumber": 701,
                 "cardCount": 0,
@@ -396379,7 +396379,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=4732749206\" class=\"card-tooltip\" data-card=\"4732749206\">Bandidos de Ohnaka<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=4732749206\" class=\"card-tooltip\" data-card=\"4732749206\">Bandidos de Ohnaka</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:30:33.349Z",
                 "updatedAt": "2026-02-26T00:42:32.746Z",
@@ -396923,7 +396923,7 @@
             {
               "id": 49685,
               "attributes": {
-                "title": "Bláster encontrado<return>",
+                "title": "Bláster encontrado",
                 "subtitle": "",
                 "cardNumber": 702,
                 "cardCount": 0,
@@ -396940,7 +396940,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=7191417878\" class=\"card-tooltip\" data-card=\"7191417878\">Bláster encontrado<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=7191417878\" class=\"card-tooltip\" data-card=\"7191417878\">Bláster encontrado</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:30:36.710Z",
                 "updatedAt": "2026-05-14T19:04:38.742Z",
@@ -397471,7 +397471,7 @@
             {
               "id": 49690,
               "attributes": {
-                "title": "Detonador térmico<return>",
+                "title": "Detonador térmico",
                 "subtitle": "",
                 "cardNumber": 703,
                 "cardCount": 0,
@@ -397488,7 +397488,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=3966579806\" class=\"card-tooltip\" data-card=\"3966579806\">Detonador térmico<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=3966579806\" class=\"card-tooltip\" data-card=\"3966579806\">Detonador térmico</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:30:39.925Z",
                 "updatedAt": "2026-02-26T00:42:34.990Z",
@@ -398019,7 +398019,7 @@
             {
               "id": 49695,
               "attributes": {
-                "title": "Que comience la celebración<return>",
+                "title": "Que comience la celebración",
                 "subtitle": "",
                 "cardNumber": 704,
                 "cardCount": 0,
@@ -398036,7 +398036,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=7122710441\" class=\"card-tooltip\" data-card=\"7122710441\">Que comience la celebración<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=7122710441\" class=\"card-tooltip\" data-card=\"7122710441\">Que comience la celebración</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:30:43.299Z",
                 "updatedAt": "2026-05-14T19:04:39.958Z",
@@ -398568,7 +398568,7 @@
             {
               "id": 49700,
               "attributes": {
-                "title": "Exploración temeraria<return>",
+                "title": "Exploración temeraria",
                 "subtitle": "",
                 "cardNumber": 705,
                 "cardCount": 0,
@@ -398585,7 +398585,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=5735875781\" class=\"card-tooltip\" data-card=\"5735875781\">Exploración temeraria<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=5735875781\" class=\"card-tooltip\" data-card=\"5735875781\">Exploración temeraria</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:30:46.647Z",
                 "updatedAt": "2026-05-14T19:04:41.250Z",
@@ -399105,7 +399105,7 @@
             {
               "id": 49705,
               "attributes": {
-                "title": "Mentira va, mentira viene<return>",
+                "title": "Mentira va, mentira viene",
                 "subtitle": "",
                 "cardNumber": 706,
                 "cardCount": 0,
@@ -399122,7 +399122,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=5921937075\" class=\"card-tooltip\" data-card=\"5921937075\">Mentira va, mentira viene<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=5921937075\" class=\"card-tooltip\" data-card=\"5921937075\">Mentira va, mentira viene</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:30:49.954Z",
                 "updatedAt": "2026-02-26T00:42:38.511Z",
@@ -399642,7 +399642,7 @@
             {
               "id": 49710,
               "attributes": {
-                "title": "Lanzar un fogonazo<return>",
+                "title": "Lanzar un fogonazo",
                 "subtitle": "",
                 "cardNumber": 707,
                 "cardCount": 0,
@@ -399659,7 +399659,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=8666272565\" class=\"card-tooltip\" data-card=\"8666272565\">Lanzar un fogonazo<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=8666272565\" class=\"card-tooltip\" data-card=\"8666272565\">Lanzar un fogonazo</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:30:53.369Z",
                 "updatedAt": "2026-05-14T19:04:42.919Z",
@@ -400191,7 +400191,7 @@
             {
               "id": 49715,
               "attributes": {
-                "title": "Eso es una piedra<return>",
+                "title": "Eso es una piedra",
                 "subtitle": "",
                 "cardNumber": 708,
                 "cardCount": 0,
@@ -400208,7 +400208,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=2611472567\" class=\"card-tooltip\" data-card=\"2611472567\">Eso es una piedra<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=2611472567\" class=\"card-tooltip\" data-card=\"2611472567\">Eso es una piedra</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:30:56.637Z",
                 "updatedAt": "2026-02-26T00:42:40.830Z",
@@ -401265,7 +401265,7 @@
             {
               "id": 49725,
               "attributes": {
-                "title": "Daños colaterales<return>",
+                "title": "Daños colaterales",
                 "subtitle": "",
                 "cardNumber": 710,
                 "cardCount": 0,
@@ -401282,7 +401282,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=2921217039\" class=\"card-tooltip\" data-card=\"2921217039\">Daños colaterales<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=2921217039\" class=\"card-tooltip\" data-card=\"2921217039\">Daños colaterales</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:31:03.253Z",
                 "updatedAt": "2026-02-26T00:42:43.187Z",
@@ -401802,7 +401802,7 @@
             {
               "id": 49730,
               "attributes": {
-                "title": "Siembratormentas nihil<return>",
+                "title": "Siembratormentas nihil",
                 "subtitle": "",
                 "cardNumber": 711,
                 "cardCount": 0,
@@ -401819,7 +401819,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=3257047816\" class=\"card-tooltip\" data-card=\"3257047816\">Siembratormentas nihil<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=3257047816\" class=\"card-tooltip\" data-card=\"3257047816\">Siembratormentas nihil</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:31:06.549Z",
                 "updatedAt": "2026-05-14T19:04:44.107Z",
@@ -406453,7 +406453,7 @@
             {
               "id": 49770,
               "attributes": {
-                "title": "Someter a un interrogatorio<return>",
+                "title": "Someter a un interrogatorio",
                 "subtitle": "",
                 "cardNumber": 719,
                 "cardCount": 0,
@@ -406470,7 +406470,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=8593235834\" class=\"card-tooltip\" data-card=\"8593235834\">Someter a un interrogatorio<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=8593235834\" class=\"card-tooltip\" data-card=\"8593235834\">Someter a un interrogatorio</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:31:34.532Z",
                 "updatedAt": "2026-02-26T00:42:53.531Z",
@@ -412195,7 +412195,7 @@
             {
               "id": 49820,
               "attributes": {
-                "title": "Recluta retropropulsada<return>",
+                "title": "Recluta retropropulsada",
                 "subtitle": "",
                 "cardNumber": 729,
                 "cardCount": 0,
@@ -412212,7 +412212,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=0642247491\" class=\"card-tooltip\" data-card=\"0642247491\">Recluta retropropulsada<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=0642247491\" class=\"card-tooltip\" data-card=\"0642247491\">Recluta retropropulsada</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:32:09.481Z",
                 "updatedAt": "2026-02-26T00:43:05.234Z",
@@ -412755,7 +412755,7 @@
             {
               "id": 49825,
               "attributes": {
-                "title": "Vaina en cabeza<return>",
+                "title": "Vaina en cabeza",
                 "subtitle": "",
                 "cardNumber": 730,
                 "cardCount": 0,
@@ -412772,7 +412772,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=6882511366\" class=\"card-tooltip\" data-card=\"6882511366\">Vaina en cabeza<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=6882511366\" class=\"card-tooltip\" data-card=\"6882511366\">Vaina en cabeza</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:32:12.807Z",
                 "updatedAt": "2026-02-26T00:43:06.356Z",
@@ -416140,7 +416140,7 @@
             {
               "id": 49855,
               "attributes": {
-                "title": "Kage de élite<return>",
+                "title": "Kage de élite",
                 "subtitle": "",
                 "cardNumber": 736,
                 "cardCount": 0,
@@ -416157,7 +416157,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=8056779705\" class=\"card-tooltip\" data-card=\"8056779705\">Kage de élite<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=8056779705\" class=\"card-tooltip\" data-card=\"8056779705\">Kage de élite</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:32:33.767Z",
                 "updatedAt": "2026-02-26T00:43:14.042Z",
@@ -418393,7 +418393,7 @@
             {
               "id": 49875,
               "attributes": {
-                "title": "Tractor de las arenas en busca de restos<return>",
+                "title": "Tractor de las arenas en busca de restos",
                 "subtitle": "",
                 "cardNumber": 740,
                 "cardCount": 0,
@@ -418410,7 +418410,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=8256239682\" class=\"card-tooltip\" data-card=\"8256239682\">Tractor de las arenas en busca de restos<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=8256239682\" class=\"card-tooltip\" data-card=\"8256239682\">Tractor de las arenas en busca de restos</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:32:47.890Z",
                 "updatedAt": "2026-02-26T00:43:18.718Z",
@@ -418953,7 +418953,7 @@
             {
               "id": 49880,
               "attributes": {
-                "title": "Equipo de emboscada del Gremio<return>",
+                "title": "Equipo de emboscada del Gremio",
                 "subtitle": "",
                 "cardNumber": 741,
                 "cardCount": 0,
@@ -418970,7 +418970,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=2517640647\" class=\"card-tooltip\" data-card=\"2517640647\">Equipo de emboscada del Gremio<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=2517640647\" class=\"card-tooltip\" data-card=\"2517640647\">Equipo de emboscada del Gremio</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:32:51.530Z",
                 "updatedAt": "2026-05-14T19:04:57.340Z",
@@ -421731,7 +421731,7 @@
             {
               "id": 49905,
               "attributes": {
-                "title": "Créditos sin marcar<return>",
+                "title": "Créditos sin marcar",
                 "subtitle": "",
                 "cardNumber": 746,
                 "cardCount": 0,
@@ -421748,7 +421748,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=7775711384\" class=\"card-tooltip\" data-card=\"7775711384\">Créditos sin marcar<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=7775711384\" class=\"card-tooltip\" data-card=\"7775711384\">Créditos sin marcar</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:33:08.859Z",
                 "updatedAt": "2026-02-26T00:43:25.642Z",
@@ -428396,7 +428396,7 @@
             {
               "id": 49965,
               "attributes": {
-                "title": "Fuego a través de la galaxia<return>",
+                "title": "Fuego a través de la galaxia",
                 "subtitle": "",
                 "cardNumber": 758,
                 "cardCount": 0,
@@ -428413,7 +428413,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=9006817655\" class=\"card-tooltip\" data-card=\"9006817655\">Fuego a través de la galaxia<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=9006817655\" class=\"card-tooltip\" data-card=\"9006817655\">Fuego a través de la galaxia</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:33:49.294Z",
                 "updatedAt": "2026-05-14T19:05:06.932Z",
@@ -430569,7 +430569,7 @@
             {
               "id": 49985,
               "attributes": {
-                "title": "Rastreador avezado<return>",
+                "title": "Rastreador avezado",
                 "subtitle": "",
                 "cardNumber": 762,
                 "cardCount": 0,
@@ -430586,7 +430586,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=9354942349\" class=\"card-tooltip\" data-card=\"9354942349\">Rastreador avezado<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=9354942349\" class=\"card-tooltip\" data-card=\"9354942349\">Rastreador avezado</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:34:02.648Z",
                 "updatedAt": "2026-05-14T19:05:09.362Z",
@@ -431115,7 +431115,7 @@
             {
               "id": 49990,
               "attributes": {
-                "title": "Reclutador de banda callejera<return>",
+                "title": "Reclutador de banda callejera",
                 "subtitle": "",
                 "cardNumber": 763,
                 "cardCount": 0,
@@ -431132,7 +431132,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=7252331846\" class=\"card-tooltip\" data-card=\"7252331846\">Reclutador de banda callejera<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=7252331846\" class=\"card-tooltip\" data-card=\"7252331846\">Reclutador de banda callejera</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:34:05.928Z",
                 "updatedAt": "2026-05-14T19:05:10.669Z",
@@ -436427,7 +436427,7 @@
       "attributes": {
         "cardNumber": 772,
         "title": "Vel Sartha",
-        "subtitle": "Insurgée D'Aldhani<Return>",
+        "subtitle": "Insurgée D'Aldhani",
         "cardCount": 0,
         "artist": "Atey Ghailan",
         "artFrontHorizontal": true,
@@ -437062,7 +437062,7 @@
             "id": 46085,
             "attributes": {
               "title": "Vel Sartha",
-              "subtitle": "Insurgée D'Aldhani<Return>",
+              "subtitle": "Insurgée D'Aldhani",
               "cardNumber": 6,
               "cardCount": 264,
               "artist": "David BuisÁn",
