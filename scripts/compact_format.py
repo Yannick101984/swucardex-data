@@ -15,6 +15,7 @@ Voir README, section « Formats compacts ».
 
 import json
 import os
+import re
 
 CDN_PREFIX = "https://cdn.starwarsunlimited.com/"
 V3_FORMAT_VERSION = 3
@@ -31,6 +32,14 @@ def v3_path(set_id):
 
 def lang_pack_path(locale, set_id):
     return os.path.join(SETS_DIR, 'lang', locale, f"{set_id.lower()}.json")
+
+
+# Balise de saisie de l'éditeur, parfois laissée dans les noms et sous-titres (swucardex-data#31)
+RETURN_TAG = re.compile(r'\s*<return>', re.IGNORECASE)
+
+
+def clean_name(text):
+    return RETURN_TAG.sub('', text).strip() if text else text
 
 
 # ─── Lecture des enveloppes Strapi ────────────────────────────────────────────

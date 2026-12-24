@@ -10,7 +10,8 @@ Pour chaque set du manifest :
 - chaque cardUid est présent et unique ;
 - dataURLv3 et langPacksURL sont renseignés ;
 - les packs langue présents se lisent, ont la bonne langue et ne contiennent
-  que des cardUid connus du set (sauf cartes absentes de l'API française, #857).
+  que des cardUid connus du set (sauf cartes absentes de l'API française, #857) ;
+- aucun nom ni sous-titre ne contient la balise <Return> (swucardex-data#31).
 """
 
 import json
@@ -18,7 +19,7 @@ import os
 import sys
 from collections import Counter
 
-from compact_format import LANG_PACK_LOCALES, V3_FORMAT_VERSION, lang_pack_path, v3_path
+from compact_format import LANG_PACK_LOCALES, RETURN_TAG, V3_FORMAT_VERSION, lang_pack_path, v3_path
 
 _HERE         = os.path.dirname(os.path.abspath(__file__))
 MANIFEST_PATH = os.path.join(_HERE, '..', 'manifest.json')
@@ -45,6 +46,13 @@ def raw_ids(set_code, raw):
     return Counter(ids)
 
 
+def check_names(label, cards, errors):
+    tagged = [c.get('Name') for c in cards
+              if any(RETURN_TAG.search(c.get(k) or '') for k in ('Name', 'Subtitle'))]
+    if tagged:
+        errors.append(f"{label} : balise <Return> dans {len(tagged)} carte(s) {tagged[:3]}")
+
+
 def check_set(entry, errors):
     code = entry['code'].upper()
     raw_path = os.path.join(SETS_DIR, f"{code.lower()}.json")
@@ -62,6 +70,7 @@ def check_set(entry, errors):
     if v3.get('formatVersion') != V3_FORMAT_VERSION or v3.get('set') != code:
         errors.append(f"{code} : en-tête v3 inattendu")
     cards = v3.get('cards', [])
+    check_names(code, cards, errors)
 
     with open(raw_path, encoding='utf-8') as f:
         expected = raw_ids(code, json.load(f))
@@ -91,6 +100,7 @@ def check_set(entry, errors):
             continue
         if pack.get('locale') != locale or pack.get('set') != code:
             errors.append(f"{code} : en-tête du pack {locale} inattendu")
+        check_names(f"{code} (pack {locale})", pack.get('cards', {}).values(), errors)
         unknown = [u for u in pack.get('cards', {}) if u not in known]
         if unknown:
             print(f"  ℹ️  {code} {locale} : {len(unknown)} carte(s) absente(s) du catalogue FR (#857)")
