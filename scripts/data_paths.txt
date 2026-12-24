@@ -1,0 +1,11 @@
+sets/
+manifest.json
+corrections.json
+news.json
+announcements.json
+announcements-android.json
+cardmarket/price_guide.json
+cardmarket/products_singles.json
+cardmarket/manual_mappings.json
+prices/cardmarket_prices.json
+prices/cardmarket_prices_history.json
