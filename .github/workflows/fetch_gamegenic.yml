@@ -32,9 +32,10 @@ jobs:
 
       - name: Synchroniser le catalogue et télécharger les nouvelles images
         env:
-          # GITHUB_REF_NAME vaut toujours la branche par défaut sur un trigger
-          # schedule : on force la branche pour que les imageURL la référencent.
-          GITHUB_REF_NAME: ${{ matrix.branch }}
+          # GitHub interdit de redéfinir GITHUB_REF_NAME (elle vaut main sur un
+          # déclenchement schedule, même dans le job staging) : le script lit
+          # DATA_BRANCH en priorité (swucardex-data#36).
+          DATA_BRANCH: ${{ matrix.branch }}
         run: python3 scripts/fetch_gamegenic.py --repo-root .
 
       - name: Commit et push si modifié
