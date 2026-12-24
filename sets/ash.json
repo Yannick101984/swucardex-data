@@ -929,7 +929,7 @@
             {
               "id": 53006,
               "attributes": {
-                "title": "Mandaloriano<return>",
+                "title": "Mandaloriano",
                 "subtitle": "",
                 "cardNumber": 1,
                 "cardCount": 264,
@@ -946,7 +946,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=8192010342\" class=\"card-tooltip\" data-card=\"8192010342\">Mandaloriano<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=8192010342\" class=\"card-tooltip\" data-card=\"8192010342\">Mandaloriano</a>",
                 "cardId": null,
                 "createdAt": "2026-05-19T15:36:12.133Z",
                 "updatedAt": "2026-06-03T19:06:13.021Z",
@@ -3844,7 +3844,7 @@
               "id": 51704,
               "attributes": {
                 "title": "Gran almirante Thrawn",
-                "subtitle": "La victoria es mía<return>",
+                "subtitle": "La victoria es mía",
                 "cardNumber": 4,
                 "cardCount": 264,
                 "artist": "Johnny Morrow",
@@ -5177,7 +5177,7 @@
               "id": 51714,
               "attributes": {
                 "title": "Sabine Wren",
-                "subtitle": "Se la juega por un pálpito<return>",
+                "subtitle": "Se la juega por un pálpito",
                 "cardNumber": 6,
                 "cardCount": 264,
                 "artist": "Johnny Morrow",
@@ -51178,7 +51178,7 @@
             {
               "id": 52129,
               "attributes": {
-                "title": "Perseverancia<return>",
+                "title": "Perseverancia",
                 "subtitle": "",
                 "cardNumber": 89,
                 "cardCount": 264,
@@ -51195,7 +51195,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=9609892500\" class=\"card-tooltip\" data-card=\"9609892500\">Perseverancia<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=9609892500\" class=\"card-tooltip\" data-card=\"9609892500\">Perseverancia</a>",
                 "cardId": null,
                 "createdAt": "2026-05-19T15:30:08.066Z",
                 "updatedAt": "2026-06-03T19:02:48.320Z",
@@ -94484,7 +94484,7 @@
             {
               "id": 52533,
               "attributes": {
-                "title": "Francotiradora del desierto<return>",
+                "title": "Francotiradora del desierto",
                 "subtitle": "",
                 "cardNumber": 170,
                 "cardCount": 264,
@@ -94501,7 +94501,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=3381567608\" class=\"card-tooltip\" data-card=\"3381567608\">Francotiradora del desierto<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=3381567608\" class=\"card-tooltip\" data-card=\"3381567608\">Francotiradora del desierto</a>",
                 "cardId": null,
                 "createdAt": "2026-05-19T15:32:55.471Z",
                 "updatedAt": "2026-06-03T19:04:17.545Z",
@@ -102345,7 +102345,7 @@
             {
               "id": 52608,
               "attributes": {
-                "title": "Intimidación<return>",
+                "title": "Intimidación",
                 "subtitle": "",
                 "cardNumber": 185,
                 "cardCount": 264,
@@ -102362,7 +102362,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=8761713385\" class=\"card-tooltip\" data-card=\"8761713385\">Intimidación<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=8761713385\" class=\"card-tooltip\" data-card=\"8761713385\">Intimidación</a>",
                 "cardId": null,
                 "createdAt": "2026-05-19T15:33:25.581Z",
                 "updatedAt": "2026-06-03T19:04:36.413Z",
@@ -144314,7 +144314,7 @@
             {
               "id": 56590,
               "attributes": {
-                "title": "Mandaloriano<return>",
+                "title": "Mandaloriano",
                 "subtitle": "",
                 "cardNumber": 4,
                 "cardCount": 0,
@@ -144331,7 +144331,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=1544407389\" class=\"card-tooltip\" data-card=\"1544407389\">Mandaloriano<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=1544407389\" class=\"card-tooltip\" data-card=\"1544407389\">Mandaloriano</a>",
                 "cardId": null,
                 "createdAt": "2026-05-19T18:36:10.601Z",
                 "updatedAt": "2026-06-26T18:45:35.869Z",
@@ -148089,7 +148089,7 @@
               "id": 53310,
               "attributes": {
                 "title": "Gran almirante Thrawn",
-                "subtitle": "La victoria es mía<return>",
+                "subtitle": "La victoria es mía",
                 "cardNumber": 268,
                 "cardCount": 0,
                 "artist": "Johnny Morrow",
@@ -149494,7 +149494,7 @@
               "id": 53315,
               "attributes": {
                 "title": "Sabine Wren",
-                "subtitle": "Se la juega por un pálpito<return>",
+                "subtitle": "Se la juega por un pálpito",
                 "cardNumber": 270,
                 "cardCount": 0,
                 "artist": "Johnny Morrow",
@@ -198483,7 +198483,7 @@
             {
               "id": 53815,
               "attributes": {
-                "title": "Perseverancia<return>",
+                "title": "Perseverancia",
                 "subtitle": "",
                 "cardNumber": 353,
                 "cardCount": 0,
@@ -198500,7 +198500,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=6264784784\" class=\"card-tooltip\" data-card=\"6264784784\">Perseverancia<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=6264784784\" class=\"card-tooltip\" data-card=\"6264784784\">Perseverancia</a>",
                 "cardId": null,
                 "createdAt": "2026-05-19T18:00:08.082Z",
                 "updatedAt": "2026-06-26T18:34:37.418Z",
@@ -244705,7 +244705,7 @@
             {
               "id": 54220,
               "attributes": {
-                "title": "Francotiradora del desierto<return>",
+                "title": "Francotiradora del desierto",
                 "subtitle": "",
                 "cardNumber": 434,
                 "cardCount": 0,
@@ -244722,7 +244722,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=6515736725\" class=\"card-tooltip\" data-card=\"6515736725\">Francotiradora del desierto<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=6515736725\" class=\"card-tooltip\" data-card=\"6515736725\">Francotiradora del desierto</a>",
                 "cardId": null,
                 "createdAt": "2026-05-19T18:05:03.987Z",
                 "updatedAt": "2026-06-26T18:36:14.029Z",
@@ -253106,7 +253106,7 @@
             {
               "id": 54295,
               "attributes": {
-                "title": "Intimidación<return>",
+                "title": "Intimidación",
                 "subtitle": "",
                 "cardNumber": 449,
                 "cardCount": 0,
@@ -253123,7 +253123,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=0522468529\" class=\"card-tooltip\" data-card=\"0522468529\">Intimidación<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=0522468529\" class=\"card-tooltip\" data-card=\"0522468529\">Intimidación</a>",
                 "cardId": null,
                 "createdAt": "2026-05-19T18:05:58.430Z",
                 "updatedAt": "2026-06-26T18:36:31.438Z",
@@ -333704,7 +333704,7 @@
             {
               "id": 55710,
               "attributes": {
-                "title": "Perseverancia<return>",
+                "title": "Perseverancia",
                 "subtitle": "",
                 "cardNumber": 591,
                 "cardCount": 0,
@@ -333721,7 +333721,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=5210920990\" class=\"card-tooltip\" data-card=\"5210920990\">Perseverancia<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=5210920990\" class=\"card-tooltip\" data-card=\"5210920990\">Perseverancia</a>",
                 "cardId": null,
                 "createdAt": "2026-05-19T18:24:31.014Z",
                 "updatedAt": "2026-06-26T18:42:09.341Z",
@@ -379926,7 +379926,7 @@
             {
               "id": 56115,
               "attributes": {
-                "title": "Francotiradora del desierto<return>",
+                "title": "Francotiradora del desierto",
                 "subtitle": "",
                 "cardNumber": 672,
                 "cardCount": 0,
@@ -379943,7 +379943,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=0950451858\" class=\"card-tooltip\" data-card=\"0950451858\">Francotiradora del desierto<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=0950451858\" class=\"card-tooltip\" data-card=\"0950451858\">Francotiradora del desierto</a>",
                 "cardId": null,
                 "createdAt": "2026-05-19T18:29:56.739Z",
                 "updatedAt": "2026-06-26T18:43:44.350Z",
@@ -388327,7 +388327,7 @@
             {
               "id": 56190,
               "attributes": {
-                "title": "Intimidación<return>",
+                "title": "Intimidación",
                 "subtitle": "",
                 "cardNumber": 687,
                 "cardCount": 0,
@@ -388344,7 +388344,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=0215988090\" class=\"card-tooltip\" data-card=\"0215988090\">Intimidación<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=0215988090\" class=\"card-tooltip\" data-card=\"0215988090\">Intimidación</a>",
                 "cardId": null,
                 "createdAt": "2026-05-19T18:30:56.725Z",
                 "updatedAt": "2026-06-26T18:44:03.362Z",
@@ -435344,7 +435344,7 @@
               "id": 53430,
               "attributes": {
                 "title": "Gran almirante Thrawn",
-                "subtitle": "La victoria es mía<return>",
+                "subtitle": "La victoria es mía",
                 "cardNumber": 770,
                 "cardCount": 0,
                 "artist": "Vincent Dutrait",
@@ -436749,7 +436749,7 @@
               "id": 53440,
               "attributes": {
                 "title": "Sabine Wren",
-                "subtitle": "Se la juega por un pálpito<return>",
+                "subtitle": "Se la juega por un pálpito",
                 "cardNumber": 772,
                 "cardCount": 0,
                 "artist": "Louise Huneau",
