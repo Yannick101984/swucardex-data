@@ -13,6 +13,9 @@ jobs:
     permissions:
       contents: write
 
+    concurrency:
+      group: ${{ github.workflow }}-${{ matrix.branch }}
+
     strategy:
       fail-fast: false
       matrix:
@@ -20,12 +23,12 @@ jobs:
 
     steps:
       - name: Checkout ${{ matrix.branch }}
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ matrix.branch }}
 
       - name: Setup Python 3.11
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.11"
 
@@ -53,7 +56,7 @@ jobs:
             echo "Aucun changement détecté — rien à commiter."
           else
             git commit -m "Auto [compare]: mise à jour sets SWU [$(date '+%Y-%m-%d')] [skip ci]"
-            git push origin HEAD:${{ matrix.branch }}
+            bash scripts/push_data.sh ${{ matrix.branch }}
           fi
 
   # Packs langue (SWUCardex#834), après les deux branches : le scrape se fait sur
