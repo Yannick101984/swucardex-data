@@ -122,7 +122,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 3
+      "langPackVersion": 4
     },
     {
       "id": "sec",
@@ -145,11 +145,11 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "law",
-      "dataVersion": 4,
+      "dataVersion": 5,
       "code": "LAW",
       "name": "Sans Foi Ni Loi",
       "type": "main",
@@ -168,7 +168,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "gg",
@@ -214,7 +214,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "c24",
@@ -329,7 +329,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "jtlp",
@@ -467,7 +467,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "ts26",
@@ -513,7 +513,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "mv26",
@@ -609,7 +609,7 @@
     },
     {
       "id": "hmw",
-      "dataVersion": 4,
+      "dataVersion": 5,
       "code": "HMW",
       "name": "Mondes Natals",
       "type": "main",
@@ -628,7 +628,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "hmwp",
@@ -655,7 +655,7 @@
     },
     {
       "id": "ic27",
-      "dataVersion": 5,
+      "dataVersion": 6,
       "code": "IC27",
       "name": "Icons 2027 Edition",
       "type": "main",
@@ -674,7 +674,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 3
+      "langPackVersion": 4
     },
     {
       "id": "g26",

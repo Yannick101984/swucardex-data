@@ -8408,7 +8408,7 @@
       "attributes": {
         "cardNumber": 13,
         "title": "Nute Gunray",
-        "subtitle": "Appel Venu De L'Espace<Return>",
+        "subtitle": "Appel Venu De L'Espace",
         "cardCount": 194,
         "artist": "Gabriel Gómez Almenzar",
         "artFrontHorizontal": false,
@@ -48314,7 +48314,7 @@
             {
               "id": 66305,
               "attributes": {
-                "title": "Negociador<return>",
+                "title": "Negociador",
                 "subtitle": "Preparad la evacuación",
                 "cardNumber": 84,
                 "cardCount": 194,
@@ -48331,7 +48331,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=5865630947\" class=\"card-tooltip\" data-card=\"5865630947\">Negociador<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=5865630947\" class=\"card-tooltip\" data-card=\"5865630947\">Negociador</a>",
                 "cardId": null,
                 "createdAt": "2026-10-09T20:05:14.381Z",
                 "updatedAt": "2026-11-06T20:31:53.212Z",
@@ -115237,7 +115237,7 @@
       "attributes": {
         "cardNumber": 203,
         "title": "Nute Gunray",
-        "subtitle": "Appel Venu De L'Espace<Return>",
+        "subtitle": "Appel Venu De L'Espace",
         "cardCount": 194,
         "artist": "Gabriel Gómez Almenzar",
         "artFrontHorizontal": false,
@@ -115778,7 +115778,7 @@
             "id": 65951,
             "attributes": {
               "title": "Nute Gunray",
-              "subtitle": "Appel Venu De L'Espace<Return>",
+              "subtitle": "Appel Venu De L'Espace",
               "cardNumber": 13,
               "cardCount": 194,
               "artist": "Gabriel Gómez Almenzar",
@@ -156081,7 +156081,7 @@
             {
               "id": 67301,
               "attributes": {
-                "title": "Negociador<return>",
+                "title": "Negociador",
                 "subtitle": "Preparad la evacuación",
                 "cardNumber": 273,
                 "cardCount": 194,
@@ -156098,7 +156098,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=2176642125\" class=\"card-tooltip\" data-card=\"2176642125\">Negociador<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=2176642125\" class=\"card-tooltip\" data-card=\"2176642125\">Negociador</a>",
                 "cardId": null,
                 "createdAt": "2026-10-09T20:16:10.664Z",
                 "updatedAt": "2026-11-06T20:35:13.071Z",
@@ -217575,7 +217575,7 @@
       "attributes": {
         "cardNumber": 381,
         "title": "Nute Gunray",
-        "subtitle": "Appel Venu De L'Espace<Return>",
+        "subtitle": "Appel Venu De L'Espace",
         "cardCount": 194,
         "artist": "Gabriel Gómez Almenzar",
         "artFrontHorizontal": false,
@@ -218116,7 +218116,7 @@
             "id": 65951,
             "attributes": {
               "title": "Nute Gunray",
-              "subtitle": "Appel Venu De L'Espace<Return>",
+              "subtitle": "Appel Venu De L'Espace",
               "cardNumber": 13,
               "cardCount": 194,
               "artist": "Gabriel Gómez Almenzar",
@@ -258419,7 +258419,7 @@
             {
               "id": 68191,
               "attributes": {
-                "title": "Negociador<return>",
+                "title": "Negociador",
                 "subtitle": "Preparad la evacuación",
                 "cardNumber": 451,
                 "cardCount": 194,
@@ -258436,7 +258436,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=8073925517\" class=\"card-tooltip\" data-card=\"8073925517\">Negociador<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=8073925517\" class=\"card-tooltip\" data-card=\"8073925517\">Negociador</a>",
                 "cardId": null,
                 "createdAt": "2026-10-09T20:27:50.848Z",
                 "updatedAt": "2026-11-06T20:38:40.161Z",
