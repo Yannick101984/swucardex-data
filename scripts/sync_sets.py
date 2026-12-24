@@ -6,7 +6,7 @@ Modes :
   sync    — Détecte les nouveaux sets de l'API, ajoute leurs JSONs,
              met à jour manifest.json (entrée de set, latestMainSet).
              Écrit une annonce dans announcements.json et announcements-android.json.
-  compare — Ajoute aux sets existants (hors SOR/TWI/SHD) les cartes absentes,
+  compare — Ajoute aux sets existants les cartes absentes,
              bumpe dataVersion dans le manifest et écrit une annonce détaillée
              (liste des cartes ajoutées) dans announcements.json et
              announcements-android.json. Les cartes connues ne sont pas réécrites.
@@ -28,6 +28,7 @@ import sys
 import time
 from datetime import date
 
+from check_compact import card_id
 from compact_format import write_v3
 from payload_api import Catalog, LocalIndex, PayloadError, fetch_printings, is_main_set
 from landscape_images import fix_set as fix_landscape_images
@@ -39,6 +40,8 @@ MANIFEST_PATH      = os.path.join(_HERE, '..', 'manifest.json')
 # Tenu à la main : jamais écrit par ce script (voir README, « Rotation Premier »)
 ROTATION_PATH      = os.path.join(_HERE, '..', 'rotation.json')
 ANNOUNCEMENTS_PATH = os.path.join(_HERE, '..', 'announcements.json')
+# Cartes ajoutées à la main, en attendant leur publication par l'API
+CORRECTIONS_PATH   = os.path.join(_HERE, '..', 'corrections.json')
 # Lu uniquement par l'app Android (les annonces de release iOS restent dans announcements.json)
 ANNOUNCEMENTS_ANDROID_PATH = os.path.join(_HERE, '..', 'announcements-android.json')
 
@@ -70,8 +73,6 @@ def detect_branch():
 
 CURRENT_BRANCH = detect_branch()
 BRANCH = CURRENT_BRANCH if CURRENT_BRANCH in DATA_BRANCHES else "main"
-
-COMPARE_EXCLUDED = {'SOR', 'TWI', 'SHD'}
 
 # Au-delà, les cartes connues absentes de l'API trahissent une panne ou une correspondance
 # ratée (swucardex-data#46, #47). Quelques absences sont normales : jusqu'à 10 par set en
@@ -332,6 +333,29 @@ def sync_mode():
 
 # ─── MODE COMPARE ─────────────────────────────────────────────────────────────
 
+def drop_replaced_additions(card_ids):
+    """
+    Retire de corrections.json les cartes ajoutées à la main désormais présentes dans les
+    sets (l'app iOS les afficherait en double). Retourne leurs Card.id (swucardex-data#54).
+    """
+    with open(CORRECTIONS_PATH, encoding='utf-8') as f:
+        corrections = json.load(f)
+    kept, replaced = [], set()
+    for addition in corrections.get('additions') or []:
+        key = card_id(addition['Set'], addition.get('Number'), addition.get('Name'), addition.get('VariantType'))
+        if key in card_ids:
+            replaced.add(key)
+        else:
+            kept.append(addition)
+    if replaced:
+        corrections['additions'] = kept
+        with open(CORRECTIONS_PATH, 'w', encoding='utf-8') as f:
+            json.dump(corrections, f, indent=2, ensure_ascii=False)
+            f.write("\n")
+        print(f"\n🧹 {len(replaced)} ajout(s) manuel(s) retiré(s) de corrections.json : {sorted(replaced)}")
+    return replaced
+
+
 def find_anomalies(catalog, codes):
     """Sets dont trop de cartes connues manquent dans l'API, un message par set."""
     found = {card['id'] for card in catalog.known.values()}
@@ -357,11 +381,11 @@ def compare_mode():
 
     manifest        = load_manifest()
     catalog         = load_catalog()
-    new_cards_items = []  # (set_code, card_number, card_name)
+    new_cards       = {}  # Card.id → (set_code, card_number, card_name)
     updated_items   = []  # (set_code, card_number, card_name)
     changed         = False
 
-    codes = {entry['code'].upper() for entry in manifest['sets']} - COMPARE_EXCLUDED
+    codes = {entry['code'].upper() for entry in manifest['sets']}
     anomalies = find_anomalies(catalog, sorted(codes))
     if anomalies:
         sys.exit("\n".join(["❌ Écarts anormaux avec l'API, aucun fichier modifié :"]
@@ -369,9 +393,6 @@ def compare_mode():
 
     for entry in manifest['sets']:
         code = entry['code'].upper()
-        if code in COMPARE_EXCLUDED:
-            print(f"⏭️  {code} — exclu")
-            continue
         existing = catalog.local.cards_by_code.get(code)
         if existing is None:
             print(f"⚠️  {code} — fichier local absent, ignoré")
@@ -383,7 +404,9 @@ def compare_mode():
         for card in cards:
             num, label = describe(card)
             print(f"     + #{num} {label} (id:{card['id']})")
-            new_cards_items.append((code, num, label))
+            attrs = card['attributes']
+            variant = attrs['variantTypes']['data'][0]['attributes']['name']
+            new_cards[card_id(code, attrs['cardNumber'], attrs['title'], variant)] = (code, num, label)
         refreshed, updated = 0, 0
         for p in catalog.by_set[code]:
             if p['id'] not in catalog.known:
@@ -408,6 +431,9 @@ def compare_mode():
         if cards or rotated or updated:
             entry['dataVersion'] = entry.get('dataVersion', 1) + 1
 
+    replaced = drop_replaced_additions(new_cards.keys())
+    # Une carte déjà visible par ajout manuel n'est pas une nouveauté pour l'utilisateur
+    new_cards_items = [item for key, item in new_cards.items() if key not in replaced]
     if new_cards_items:
         sets   = list(dict.fromkeys(c for c, _, _ in new_cards_items))
         detail = "\n".join(["Nouvelles cartes :"] + [f"- {s} {n} - {name}" for s, n, name in new_cards_items])
@@ -420,7 +446,7 @@ def compare_mode():
         write_announcement_entry(f"Cartes mises à jour - {', '.join(sets)}", "#7C3AED",
                                  {"added": None, "updated": sets}, detail)
         print(f"\n✏️  {len(updated_items)} carte(s) mise(s) à jour dans {sets}.")
-    if not (new_cards_items or updated_items):
+    if not (new_cards or updated_items):
         print("\n✅ Aucune nouvelle carte ni mise à jour dans les sets existants.")
     if changed:
         manifest['lastUpdated'] = date.today().isoformat()
