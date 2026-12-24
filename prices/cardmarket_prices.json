@@ -183207,9 +183207,9 @@
           "avg30_foil": null,
           "idExpansion": 6788
         },
-        "foil_prestige": {
+        "hyperspace_foil": {
           "idProduct": 915397,
-          "card_number": 888,
+          "card_number": 549,
           "avg": 4.43,
           "low": 3.43,
           "trend": 3.29,
@@ -183224,9 +183224,9 @@
           "avg30_foil": 4.97,
           "idExpansion": 6788
         },
-        "serialized_prestige": {
+        "foil_prestige": {
           "idProduct": 915535,
-          "card_number": 936,
+          "card_number": 888,
           "avg": 12.3,
           "low": 8,
           "trend": 9.69,
@@ -183241,9 +183241,9 @@
           "avg30_foil": 10.85,
           "idExpansion": 6788
         },
-        "hyperspace_foil": {
+        "serialized_prestige": {
           "idProduct": 915536,
-          "card_number": 549,
+          "card_number": 936,
           "avg": null,
           "low": null,
           "trend": null,
@@ -183387,9 +183387,9 @@
           "avg30_foil": null,
           "idExpansion": 6788
         },
-        "foil_prestige": {
+        "hyperspace_foil": {
           "idProduct": 915399,
-          "card_number": 870,
+          "card_number": 551,
           "avg": 3.33,
           "low": 2.7,
           "trend": 2.98,
@@ -183404,9 +183404,9 @@
           "avg30_foil": 4.38,
           "idExpansion": 6788
         },
-        "serialized_prestige": {
+        "foil_prestige": {
           "idProduct": 915476,
-          "card_number": 918,
+          "card_number": 870,
           "avg": 24.99,
           "low": 13.99,
           "trend": 24.99,
@@ -183421,9 +183421,9 @@
           "avg30_foil": 24.99,
           "idExpansion": 6788
         },
-        "hyperspace_foil": {
+        "serialized_prestige": {
           "idProduct": 915477,
-          "card_number": 551,
+          "card_number": 918,
           "avg": null,
           "low": 300,
           "trend": null,
@@ -183693,9 +183693,9 @@
           "avg30_foil": null,
           "idExpansion": 6788
         },
-        "foil_prestige": {
+        "hyperspace_foil": {
           "idProduct": 915403,
-          "card_number": 849,
+          "card_number": 555,
           "avg": 1.05,
           "low": 0.7,
           "trend": 0.75,
@@ -183710,9 +183710,9 @@
           "avg30_foil": 1.26,
           "idExpansion": 6788
         },
-        "serialized_prestige": {
+        "foil_prestige": {
           "idProduct": 915434,
-          "card_number": 897,
+          "card_number": 849,
           "avg": 8.15,
           "low": 7.25,
           "trend": 7.27,
@@ -183727,9 +183727,9 @@
           "avg30_foil": 8.3,
           "idExpansion": 6788
         },
-        "hyperspace_foil": {
+        "serialized_prestige": {
           "idProduct": 915435,
-          "card_number": 555,
+          "card_number": 897,
           "avg": 60,
           "low": 149.99,
           "trend": 59,
@@ -183810,9 +183810,9 @@
           "avg30_foil": null,
           "idExpansion": 6788
         },
-        "foil_prestige": {
+        "hyperspace_foil": {
           "idProduct": 915404,
-          "card_number": 850,
+          "card_number": 556,
           "avg": 1.97,
           "low": 0.75,
           "trend": 2.58,
@@ -183827,9 +183827,9 @@
           "avg30_foil": 1.74,
           "idExpansion": 6788
         },
-        "serialized_prestige": {
+        "foil_prestige": {
           "idProduct": 915436,
-          "card_number": 898,
+          "card_number": 850,
           "avg": 6.36,
           "low": 5.74,
           "trend": 6.14,
@@ -183844,9 +183844,9 @@
           "avg30_foil": 6.41,
           "idExpansion": 6788
         },
-        "hyperspace_foil": {
+        "serialized_prestige": {
           "idProduct": 915437,
-          "card_number": 556,
+          "card_number": 898,
           "avg": null,
           "low": 109.99,
           "trend": null,
@@ -183990,9 +183990,9 @@
           "avg30_foil": null,
           "idExpansion": 6788
         },
-        "foil_prestige": {
+        "hyperspace_foil": {
           "idProduct": 915406,
-          "card_number": 889,
+          "card_number": 558,
           "avg": 16.23,
           "low": 11.5,
           "trend": 12.69,
@@ -184007,9 +184007,9 @@
           "avg30_foil": 16.67,
           "idExpansion": 6788
         },
-        "serialized_prestige": {
+        "foil_prestige": {
           "idProduct": 915537,
-          "card_number": 937,
+          "card_number": 889,
           "avg": 30.02,
           "low": 24.99,
           "trend": 27.35,
@@ -184024,9 +184024,9 @@
           "avg30_foil": 31.3,
           "idExpansion": 6788
         },
-        "hyperspace_foil": {
+        "serialized_prestige": {
           "idProduct": 915538,
-          "card_number": 558,
+          "card_number": 937,
           "avg": null,
           "low": 2499.95,
           "trend": null,
@@ -184107,9 +184107,9 @@
           "avg30_foil": null,
           "idExpansion": 6788
         },
-        "foil_prestige": {
+        "hyperspace_foil": {
           "idProduct": 915407,
-          "card_number": 871,
+          "card_number": 559,
           "avg": 2.06,
           "low": 1.44,
           "trend": 1.47,
@@ -184124,9 +184124,9 @@
           "avg30_foil": 2.58,
           "idExpansion": 6788
         },
-        "serialized_prestige": {
+        "foil_prestige": {
           "idProduct": 915478,
-          "card_number": 919,
+          "card_number": 871,
           "avg": null,
           "low": 12,
           "trend": 0,
@@ -184141,9 +184141,9 @@
           "avg30_foil": 16.88,
           "idExpansion": 6788
         },
-        "hyperspace_foil": {
+        "serialized_prestige": {
           "idProduct": 915479,
-          "card_number": 559,
+          "card_number": 919,
           "avg": null,
           "low": 250,
           "trend": null,
@@ -184287,9 +184287,9 @@
           "avg30_foil": null,
           "idExpansion": 6788
         },
-        "foil_prestige": {
+        "hyperspace_foil": {
           "idProduct": 915409,
-          "card_number": 882,
+          "card_number": 561,
           "avg": 5.96,
           "low": 5,
           "trend": 3.57,
@@ -184304,9 +184304,9 @@
           "avg30_foil": 21.85,
           "idExpansion": 6788
         },
-        "serialized_prestige": {
+        "foil_prestige": {
           "idProduct": 915523,
-          "card_number": 930,
+          "card_number": 882,
           "avg": 6.25,
           "low": 5.99,
           "trend": 6.58,
@@ -184321,9 +184321,9 @@
           "avg30_foil": 7.05,
           "idExpansion": 6788
         },
-        "hyperspace_foil": {
+        "serialized_prestige": {
           "idProduct": 915524,
-          "card_number": 561,
+          "card_number": 930,
           "avg": null,
           "low": 480,
           "trend": null,
@@ -184404,9 +184404,9 @@
           "avg30_foil": null,
           "idExpansion": 6788
         },
-        "foil_prestige": {
+        "hyperspace_foil": {
           "idProduct": 915410,
-          "card_number": 851,
+          "card_number": 562,
           "avg": 0.33,
           "low": 0.14,
           "trend": 0.09,
@@ -184421,9 +184421,9 @@
           "avg30_foil": 0.59,
           "idExpansion": 6788
         },
-        "serialized_prestige": {
+        "foil_prestige": {
           "idProduct": 915438,
-          "card_number": 899,
+          "card_number": 851,
           "avg": 3.76,
           "low": 3.51,
           "trend": 3.54,
@@ -184438,9 +184438,9 @@
           "avg30_foil": 4.11,
           "idExpansion": 6788
         },
-        "hyperspace_foil": {
+        "serialized_prestige": {
           "idProduct": 915439,
-          "card_number": 562,
+          "card_number": 899,
           "avg": null,
           "low": 80,
           "trend": null,
@@ -184521,9 +184521,9 @@
           "avg30_foil": null,
           "idExpansion": 6788
         },
-        "foil_prestige": {
+        "hyperspace_foil": {
           "idProduct": 915411,
-          "card_number": 891,
+          "card_number": 563,
           "avg": 2.92,
           "low": 1.5,
           "trend": 1.78,
@@ -184538,9 +184538,9 @@
           "avg30_foil": 3.29,
           "idExpansion": 6788
         },
-        "serialized_prestige": {
+        "foil_prestige": {
           "idProduct": 915541,
-          "card_number": 939,
+          "card_number": 891,
           "avg": 6.99,
           "low": 5.49,
           "trend": 6.99,
@@ -184555,9 +184555,9 @@
           "avg30_foil": 6.99,
           "idExpansion": 6788
         },
-        "hyperspace_foil": {
+        "serialized_prestige": {
           "idProduct": 915542,
-          "card_number": 563,
+          "card_number": 939,
           "avg": 80,
           "low": 70,
           "trend": 80,
@@ -184701,9 +184701,9 @@
           "avg30_foil": null,
           "idExpansion": 6788
         },
-        "foil_prestige": {
+        "hyperspace_foil": {
           "idProduct": 915413,
-          "card_number": 883,
+          "card_number": 565,
           "avg": 21.27,
           "low": 17.49,
           "trend": 17.61,
@@ -184718,9 +184718,9 @@
           "avg30_foil": 26.85,
           "idExpansion": 6788
         },
-        "serialized_prestige": {
+        "foil_prestige": {
           "idProduct": 915525,
-          "card_number": 931,
+          "card_number": 883,
           "avg": 29.99,
           "low": 25,
           "trend": 31.52,
@@ -184735,9 +184735,9 @@
           "avg30_foil": 45.31,
           "idExpansion": 6788
         },
-        "hyperspace_foil": {
+        "serialized_prestige": {
           "idProduct": 915526,
-          "card_number": 565,
+          "card_number": 931,
           "avg": null,
           "low": 300,
           "trend": null,
@@ -185322,9 +185322,9 @@
           "avg30_foil": null,
           "idExpansion": 6788
         },
-        "foil_prestige": {
+        "hyperspace_foil": {
           "idProduct": 915422,
-          "card_number": 852,
+          "card_number": 574,
           "avg": 0.91,
           "low": 0.54,
           "trend": 0.58,
@@ -185339,9 +185339,9 @@
           "avg30_foil": 1.15,
           "idExpansion": 6788
         },
-        "serialized_prestige": {
+        "foil_prestige": {
           "idProduct": 915440,
-          "card_number": 900,
+          "card_number": 852,
           "avg": 11.5,
           "low": 9.55,
           "trend": 9.24,
@@ -185356,9 +185356,9 @@
           "avg30_foil": 14.03,
           "idExpansion": 6788
         },
-        "hyperspace_foil": {
+        "serialized_prestige": {
           "idProduct": 915441,
-          "card_number": 574,
+          "card_number": 900,
           "avg": 99.99,
           "low": 98.99,
           "trend": 99.99,
@@ -185439,9 +185439,9 @@
           "avg30_foil": null,
           "idExpansion": 6788
         },
-        "foil_prestige": {
+        "hyperspace_foil": {
           "idProduct": 915423,
-          "card_number": 872,
+          "card_number": 575,
           "avg": 1.78,
           "low": 1.33,
           "trend": 0.02,
@@ -185456,9 +185456,9 @@
           "avg30_foil": 2.7,
           "idExpansion": 6788
         },
-        "serialized_prestige": {
+        "foil_prestige": {
           "idProduct": 915480,
-          "card_number": 920,
+          "card_number": 872,
           "avg": null,
           "low": 7.98,
           "trend": 0,
@@ -185473,9 +185473,9 @@
           "avg30_foil": 14,
           "idExpansion": 6788
         },
-        "hyperspace_foil": {
+        "serialized_prestige": {
           "idProduct": 915481,
-          "card_number": 575,
+          "card_number": 920,
           "avg": null,
           "low": 1400,
           "trend": null,
@@ -185619,9 +185619,9 @@
           "avg30_foil": null,
           "idExpansion": 6788
         },
-        "foil_prestige": {
+        "hyperspace_foil": {
           "idProduct": 915425,
-          "card_number": 873,
+          "card_number": 577,
           "avg": 1.97,
           "low": 1.88,
           "trend": 1.22,
@@ -185636,9 +185636,9 @@
           "avg30_foil": 3.01,
           "idExpansion": 6788
         },
-        "serialized_prestige": {
+        "foil_prestige": {
           "idProduct": 915482,
-          "card_number": 921,
+          "card_number": 873,
           "avg": 10,
           "low": 8.94,
           "trend": 10,
@@ -185653,9 +185653,9 @@
           "avg30_foil": 10,
           "idExpansion": 6788
         },
-        "hyperspace_foil": {
+        "serialized_prestige": {
           "idProduct": 915483,
-          "card_number": 577,
+          "card_number": 921,
           "avg": null,
           "low": null,
           "trend": null,
@@ -186051,9 +186051,9 @@
           "avg30_foil": null,
           "idExpansion": 6788
         },
-        "foil_prestige": {
+        "hyperspace_foil": {
           "idProduct": 915431,
-          "card_number": 853,
+          "card_number": 583,
           "avg": 0.19,
           "low": 0.09,
           "trend": 0.02,
@@ -186068,9 +186068,9 @@
           "avg30_foil": 0.31,
           "idExpansion": 6788
         },
-        "serialized_prestige": {
+        "foil_prestige": {
           "idProduct": 915442,
-          "card_number": 901,
+          "card_number": 853,
           "avg": 4.96,
           "low": 3.99,
           "trend": 4.9,
@@ -186085,9 +186085,9 @@
           "avg30_foil": 4.83,
           "idExpansion": 6788
         },
-        "hyperspace_foil": {
+        "serialized_prestige": {
           "idProduct": 915443,
-          "card_number": 583,
+          "card_number": 901,
           "avg": 80,
           "low": 80,
           "trend": 80,
@@ -186168,9 +186168,9 @@
           "avg30_foil": null,
           "idExpansion": 6788
         },
-        "foil_prestige": {
+        "hyperspace_foil": {
           "idProduct": 915432,
-          "card_number": 892,
+          "card_number": 584,
           "avg": 1.22,
           "low": 0.5,
           "trend": 1.49,
@@ -186185,9 +186185,9 @@
           "avg30_foil": 1.06,
           "idExpansion": 6788
         },
-        "serialized_prestige": {
+        "foil_prestige": {
           "idProduct": 915543,
-          "card_number": 940,
+          "card_number": 892,
           "avg": 11.15,
           "low": 9.98,
           "trend": 10.78,
@@ -186202,9 +186202,9 @@
           "avg30_foil": 13.96,
           "idExpansion": 6788
         },
-        "hyperspace_foil": {
+        "serialized_prestige": {
           "idProduct": 915544,
-          "card_number": 584,
+          "card_number": 940,
           "avg": null,
           "low": 89.99,
           "trend": null,
@@ -186582,9 +186582,9 @@
           "avg30_foil": null,
           "idExpansion": 6788
         },
-        "foil_prestige": {
+        "hyperspace_foil": {
           "idProduct": 915502,
-          "card_number": 885,
+          "card_number": 588,
           "avg": 23.19,
           "low": 20,
           "trend": 19.72,
@@ -186599,9 +186599,9 @@
           "avg30_foil": 23.28,
           "idExpansion": 6788
         },
-        "serialized_prestige": {
+        "foil_prestige": {
           "idProduct": 915529,
-          "card_number": 933,
+          "card_number": 885,
           "avg": 23.71,
           "low": 22.68,
           "trend": 20.94,
@@ -186616,9 +186616,9 @@
           "avg30_foil": 25.62,
           "idExpansion": 6788
         },
-        "hyperspace_foil": {
+        "serialized_prestige": {
           "idProduct": 915530,
-          "card_number": 588,
+          "card_number": 933,
           "avg": null,
           "low": null,
           "trend": null,
