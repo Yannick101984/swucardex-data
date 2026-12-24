@@ -1,0 +1,34 @@
+name: SWU — Report main → staging
+
+# Un correctif de code poussé directement sur main est reporté sur staging (#20).
+# Les données de staging sont conservées ; un conflit fait échouer le job sans rien pousser.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/**"
+  workflow_dispatch:
+
+concurrency:
+  group: sync-main-to-staging
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Fusionner main dans staging (données de staging conservées)
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          bash scripts/sync_main_to_staging.sh
