@@ -1,16 +1,18 @@
 {
   "version": 1,
-  "lastUpdated": "2026-10-20",
+  "lastUpdated": "2026-12-24",
   "premier": {
     "blocks": [
       { "mark": null, "sets": ["SOR", "SHD", "TWI"], "legalUntil": "2026-03-13" },
-      { "mark": "A", "sets": ["JTL", "LOF", "IBH", "SEC"], "legalUntil": null },
-      { "mark": "B", "sets": ["LAW", "ASH", "HMW", "IC27"], "legalUntil": null }
+      { "mark": "A", "sets": ["JTL", "LOF", "IBH", "SEC"], "legalUntil": "2027-02-12" },
+      { "mark": "B", "sets": ["LAW", "ASH", "HMW", "IC27"], "legalUntil": null },
+      { "mark": "C", "sets": ["SKY"], "legalUntil": null }
     ],
     "legalFrom": {
       "LAW": "2026-03-13",
       "HMW": "2026-10-09",
-      "IC27": "2026-11-20"
+      "IC27": "2026-11-20",
+      "SKY": "2027-02-12"
     }
   }
 }

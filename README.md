@@ -222,7 +222,7 @@ Même schéma pour les deux fichiers : tableau d'objets `id`, `title`, `detail`,
 
 ## Rotation Premier (`rotation.json`)
 
-La légalité en Premier ne se déduit pas des données récupérées automatiquement. L'API officielle ne donne ni date de sortie, ni marque de rotation, ni distinction entre set principal et mini-set (cas d'IC27). Ce fichier est donc **tenu à la main**. `sync_sets.py` ne le modifie jamais : il ouvre une issue « Rotation : classer … » quand il ajoute un set absent du fichier.
+La légalité en Premier ne se déduit pas des données récupérées automatiquement. L'API officielle donne la légalité actuelle de chaque carte (`gameFormats`), mais ni marque de rotation ni date de rotation à venir, et la date de sortie d'un set annoncé peut manquer (cas de SKY). Ce fichier est donc **tenu à la main**. `sync_sets.py` ne le modifie jamais : il ouvre une issue « Rotation : classer … » quand il ajoute un set absent du fichier.
 
 ```json
 {
