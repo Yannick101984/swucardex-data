@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-24",
   "latestMainSet": "sky",
   "announcement": {
     "id": "ann-1781021226",
@@ -11,7 +11,7 @@
   "sets": [
     {
       "id": "sor",
-      "dataVersion": 1,
+      "dataVersion": 2,
       "code": "SOR",
       "name": "Étincelle de Rébellion",
       "type": "main",
@@ -34,7 +34,7 @@
     },
     {
       "id": "shd",
-      "dataVersion": 1,
+      "dataVersion": 2,
       "code": "SHD",
       "name": "Ombres de la Galaxie",
       "type": "main",
@@ -57,7 +57,7 @@
     },
     {
       "id": "twi",
-      "dataVersion": 2,
+      "dataVersion": 3,
       "code": "TWI",
       "name": "Crépuscule de la République",
       "type": "main",

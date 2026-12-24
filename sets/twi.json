@@ -536126,6 +536126,170 @@
         },
         "validationId": "2872203891"
       }
+    },
+    {
+      "id": 17021,
+      "attributes": {
+        "cardNumber": 2,
+        "title": "Tranquility",
+        "subtitle": "Inspiring Flagship",
+        "cardCount": 2,
+        "artist": "Kyle Petchock",
+        "hasFoil": true,
+        "cost": 7,
+        "hp": 6,
+        "power": 7,
+        "text": "When Played: You may return a Republic unit from your discard pile to your hand.\nOn Attack: Each of the next 3 Republic cards you play this phase costs[cost_1]less.",
+        "deployBox": null,
+        "epicAction": null,
+        "locale": "en",
+        "unique": true,
+        "cardUid": "3628987731",
+        "validationId": "3628987731",
+        "rules": "La réduction de coût offerte par la capacité « En Attaque » du Tranquility reste active même si le Tranquility est éliminé.",
+        "upgradeHp": null,
+        "upgradePower": null,
+        "artFront": {
+          "data": {
+            "attributes": {
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002_SWH03_RHXUV_Tranquility_PQ Top 8_EN.png",
+              "formats": {
+                "card": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002_SWH03_RHXUV_Tranquility_PQ Top 8_EN-400x557.webp"
+                },
+                "xxsmall": {
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002_SWH03_RHXUV_Tranquility_PQ Top 8_EN-200x279.webp"
+                }
+              }
+            }
+          }
+        },
+        "artBack": {
+          "data": null
+        },
+        "aspects": {
+          "data": [
+            {
+              "id": 22,
+              "attributes": {
+                "name": "Héroïsme",
+                "description": "<p>Lutter pour la paix et la justice avec des cartes représentant les «&nbsp;gentils&nbsp;» de la galaxie Star Wars. Cette affinité est idéale pour ceux qui souhaitent que leurs cartes se soutiennent et se protègent mutuellement tout en attaquant. Cette affinité est souvent associée à une autre affinité sur la carte.</p>",
+                "color": "#ffffff",
+                "createdAt": "2023-08-10T21:17:26.974Z",
+                "updatedAt": "2024-07-15T21:41:00.637Z",
+                "publishedAt": "2024-01-02T18:25:10.259Z",
+                "locale": "fr",
+                "englishName": "Heroism",
+                "sortValue": 25
+              }
+            }
+          ]
+        },
+        "type": {
+          "data": {
+            "id": null,
+            "attributes": {
+              "name": "Unité",
+              "description": "",
+              "value": "Unit",
+              "createdAt": "2023-08-15T18:04:32.553Z",
+              "updatedAt": "2024-04-25T13:52:29.937Z",
+              "publishedAt": "2024-01-04T21:29:14.943Z",
+              "locale": "fr",
+              "sortValue": 3
+            }
+          }
+        },
+        "type2": {
+          "data": null
+        },
+        "traits": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Véhicule"
+              }
+            },
+            {
+              "attributes": {
+                "name": "Vaisseau Capital"
+              }
+            },
+            {
+              "attributes": {
+                "name": "République"
+              }
+            }
+          ]
+        },
+        "arenas": {
+          "data": [
+            {
+              "attributes": {
+                "name": "Spatiale"
+              }
+            }
+          ]
+        },
+        "keywords": {
+          "data": []
+        },
+        "rarity": {
+          "data": {
+            "id": 12,
+            "attributes": {
+              "name": "Rare",
+              "character": "R",
+              "color": "#f1c000",
+              "createdAt": "2023-08-14T21:29:34.676Z",
+              "updatedAt": "2025-06-17T21:46:47.442Z",
+              "publishedAt": "2024-01-04T16:41:34.918Z",
+              "locale": "fr",
+              "englishName": "Rare",
+              "sortValue": 4
+            }
+          }
+        },
+        "expansion": {
+          "data": {
+            "attributes": {
+              "code": "TWI",
+              "name": "Crépuscule de la République"
+            }
+          }
+        },
+        "variantTypes": {
+          "data": [
+            {
+              "attributes": {
+                "name": "PQ Top 8"
+              }
+            }
+          ]
+        },
+        "variantOf": {
+          "data": {
+            "id": 15394
+          }
+        },
+        "reprintOf": {
+          "data": null
+        },
+        "localizations": {
+          "data": [
+            {
+              "id": 17021,
+              "attributes": {
+                "locale": "en",
+                "title": "Tranquility",
+                "subtitle": "Inspiring Flagship"
+              }
+            }
+          ]
+        },
+        "payloadPrintingId": "6abbafdbc4b1477fa26567dc",
+        "payloadUpdatedAt": "2026-12-18T08:50:03.527Z"
+      }
     }
   ]
 }
