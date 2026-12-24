@@ -21,7 +21,7 @@ import json
 import os
 import re
 import time
-from collections import defaultdict
+from collections import Counter, defaultdict
 
 import requests
 
@@ -394,7 +394,7 @@ class Catalog:
                            self.vocab,
                            parent_id=self.json_ids[parent['id']] if parent else None,
                            reprint_id=self.json_ids[original['id']] if original else None,
-                           card_count=self._card_count(code, parent),
+                           card_count=self._card_count(code, parent, printing['variantType']['name']),
                            detail=fetch_printing_detail(printing['id']))
 
     def refresh(self, printing):
@@ -420,11 +420,20 @@ class Catalog:
         attrs['payloadUpdatedAt'] = stamp
         return changed
 
-    def _card_count(self, code, parent):
+    def _card_count(self, code, parent, variant):
         """
-        Total imprimé (NUM/TOTAL, scanner) : celui de la carte d'origine connue ; pour un set
-        sans aucune carte connue, le nombre de cartes standard du set ; sinon absent.
+        Total imprimé (NUM/TOTAL, scanner) : celui des variantes de même famille du set (les
+        Weekly Play, PQ, Prerelease… ont leur propre numérotation) ; à défaut, celui de la carte
+        d'origine connue ; pour un set sans aucune carte connue, le nombre de cartes standard
+        du set ; sinon absent.
         """
+        family = variant.split()[0]
+        totals = Counter(card['attributes'].get('cardCount') for card in self.local.cards_by_code.get(code, [])
+                         if (_variant_name(card['attributes']) or '').split()[:1] == [family])
+        totals.pop(None, None)
+        totals.pop(0, None)
+        if totals:
+            return totals.most_common(1)[0][0]
         known = self.known.get(parent['id']) if parent else None
         if known:
             return known['attributes'].get('cardCount')

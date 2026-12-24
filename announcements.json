@@ -1,5 +1,22 @@
 [
   {
+    "id": "ann-1798102584",
+    "title": "Nouvelles cartes ajoutées - SOR, SHD, TWI",
+    "detail": "Nouvelles cartes :\n- SOR 1 - Darth Vader (Prerelease Judge)\n- SOR 2 - Luke Skywalker (Prerelease Judge)\n- SOR 285 - Complexe de Sécurité (Hyperspace)\n- SOR 288 - Laboratoire de Conversion d'Énergie (Hyperspace)\n- SOR 364 - Wedge Antilles (Hyperspace)\n- SHD 100 - Cohorte des Modifiés (Standard Foil)\n- SHD 184 - Bazine Netal (Standard Foil)\n- SHD 370 - Wing de Patrouille d'Adelphi (Hyperspace Foil)\n- TWI 2 - Tranquility (PQ Top 8)",
+    "color": "#7C3AED",
+    "url": null,
+    "imageURL": null,
+    "date": "2026-12-24",
+    "changes": {
+      "added": [
+        "SOR",
+        "SHD",
+        "TWI"
+      ],
+      "updated": null
+    }
+  },
+  {
     "id": "ann-1798016293",
     "title": "Nouvelles cartes ajoutées - LOF, P25, P26, IC27",
     "detail": "Nouvelles cartes :\n- LOF 482 - Fuite Impossible (Hyperspace)\n- P25 150 - Anakin Skywalker (SQ Judge)\n- P25 178 - Luke Skywalker (RQ Judge)\n- P26 276 - Open Fire (Weekly Play)\n- P26 277 - Hera Syndulla (Weekly Play)\n- P26 278 - Qui-Gon Jinn (Weekly Play)\n- IC27 576 - Cassian Andor (Foil Prestige)",
