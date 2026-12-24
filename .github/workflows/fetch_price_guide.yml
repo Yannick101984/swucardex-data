@@ -23,13 +23,8 @@ jobs:
         with:
           ref: ${{ matrix.branch }}
 
-      - name: Télécharger price_guide.json
-        run: |
-          curl -sSL "https://downloads.s3.cardmarket.com/productCatalog/priceGuide/price_guide_21.json"             -o cardmarket/price_guide.json
-
-      - name: Télécharger products_singles.json
-        run: |
-          curl -sSL "https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_21.json"             -o cardmarket/products_singles.json
+      - name: Télécharger et vérifier price_guide.json et products_singles.json
+        run: python3 scripts/fetch_cardmarket.py
 
       - name: Commit et push si modifié
         run: |

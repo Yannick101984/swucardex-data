@@ -191,7 +191,9 @@ def fetch_all_swu_products() -> list[dict]:
     while True:
         url = f"{STORE_API}?category=starwarsunlimited&per_page=100&page={page}"
         data = fetch_with_fallback(url)
-        if not data or not isinstance(data, list):
+        if not isinstance(data, list):
+            sys.exit(f"❌ Gamegenic : page {page} illisible, catalogue inchangé.")
+        if not data:
             break
         results.extend(data)
         print(f"  page {page} : {len(data)} produits")
@@ -199,6 +201,8 @@ def fetch_all_swu_products() -> list[dict]:
             break
         page += 1
         time.sleep(DELAY)
+    if not results:
+        sys.exit("❌ Gamegenic : aucun produit reçu, catalogue inchangé.")
     print(f"  Total : {len(results)} produits SWU trouvés.")
     return results
 
