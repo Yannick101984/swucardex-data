@@ -9,6 +9,8 @@ on:
     paths:
       - "scripts/**"
       - ".github/**"
+      - "rotation.json"
+      - "prebuilt_decks.json"
   workflow_dispatch:
 
 concurrency:

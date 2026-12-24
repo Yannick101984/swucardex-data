@@ -3,15 +3,8 @@
 # Lancé par sync_main_to_staging.yml ; ne pousse jamais en force.
 set -euo pipefail
 
-# Mêmes chemins que ceux restaurés depuis main par promote_staging.yml : les deux listes
-# doivent rester identiques, sinon la promotion suivante écraserait des données de main.
-DATA_PATHS=(
-  sets/ manifest.json corrections.json news.json
-  announcements.json announcements-android.json
-  cardmarket/price_guide.json cardmarket/products_singles.json
-  cardmarket/manual_mappings.json
-  prices/cardmarket_prices.json prices/cardmarket_prices_history.json
-)
+# Données propres à chaque branche, liste partagée avec promote_staging.yml.
+mapfile -t DATA_PATHS < scripts/data_paths.txt
 
 # La promotion ne les restaure pas : staging garde ses versions, mais les fichiers propres à
 # main sont conservés, sinon la promotion suivante les supprimerait de main.

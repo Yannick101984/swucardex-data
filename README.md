@@ -74,20 +74,19 @@ l'incident du 2026-07-23 (86 jours d'historique de prix effacés par une version
 `staging` — voir swucardex-data#5) dans le cas où les deux branches auraient malgré tout
 diverger sur la donnée (panne d'un cron, ajout manuel, etc.).
 
-**`sync_main_to_staging.yml`** fait le chemin inverse : un push sur `main` qui touche `scripts/` ou
-`.github/` est fusionné automatiquement dans `staging` (lançable aussi à la main). `staging` garde
-ses fichiers de données, dont les `dataURL`. En cas de conflit, le job échoue sans rien pousser et
-une issue s'ouvre : fusionner alors `main` dans `staging` à la main, en gardant les données de
-`staging`.
+**`sync_main_to_staging.yml`** fait le chemin inverse : un push sur `main` qui touche `scripts/`,
+`.github/`, `rotation.json` ou `prebuilt_decks.json` est fusionné automatiquement dans `staging`
+(lançable aussi à la main). `staging` garde ses fichiers de données (`scripts/data_paths.txt`),
+dont les `dataURL`. En cas de conflit, le job échoue sans rien pousser et une issue s'ouvre :
+fusionner alors `main` dans `staging` à la main, en gardant les données de `staging`.
 
 ### Quel circuit pour quel changement ?
 
 | Changement | Circuit |
 |---|---|
-| Code (`scripts/`, `.github/`) | PR → `staging`, test dans l'app Debug, puis promotion → `main` |
-| `rotation.json`, `prebuilt_decks.json` | idem. Si urgent : PR → `main`, puis lancer `sync_main_to_staging.yml` à la main |
+| Code (`scripts/`, `.github/`), `rotation.json`, `prebuilt_decks.json` | PR → `staging`, test dans l'app Debug, puis promotion → `main` |
+| Les mêmes, en urgence | PR → `main`, report automatique sur `staging` |
 | `corrections.json`, `cardmarket/manual_mappings.json`, `announcements*.json`, `sets/` | une PR par branche : ni la promotion ni le report ne les transportent |
-| Hotfix de code urgent | PR → `main`, report automatique sur `staging` |
 | Données des crons | rien à faire, chaque branche génère les siennes |
 
 Ne jamais faire `git push origin main:refs/heads/staging --force` : cela efface le travail en cours
