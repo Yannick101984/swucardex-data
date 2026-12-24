@@ -74,8 +74,8 @@ journée (UTC), avec des rattrapages les jours suivants.
   sans rien pousser. Le groupe `concurrency` reste propre à chaque workflow et à chaque branche : GitHub ne
   garde qu'un job en attente par groupe, un groupe commun annulerait des mises à jour sans alerte.
 - **Branche dans les scripts** : sur un cron, `GITHUB_REF_NAME` vaut toujours `main` et GitHub interdit de la
-  redéfinir. Les workflows de sets passent donc `DATA_BRANCH`. `fetch_gamegenic.yml` ne le fait pas encore :
-  les images du catalogue de `staging` pointent vers `main` (#36).
+  redéfinir. Les workflows de sets et `fetch_gamegenic.yml` passent donc `DATA_BRANCH`, lue en priorité par les
+  scripts.
 
 ---
 
