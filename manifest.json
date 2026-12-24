@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-23",
   "latestMainSet": "sky",
   "announcement": {
     "id": "ann-1781021226",
@@ -11,7 +11,7 @@
   "sets": [
     {
       "id": "sor",
-      "dataVersion": 2,
+      "dataVersion": 1,
       "code": "SOR",
       "name": "Étincelle de Rébellion",
       "type": "main",
@@ -30,11 +30,11 @@
         "es",
         "it"
       ],
-      "langPackVersion": 5
+      "langPackVersion": 2
     },
     {
       "id": "shd",
-      "dataVersion": 2,
+      "dataVersion": 1,
       "code": "SHD",
       "name": "Ombres de la Galaxie",
       "type": "main",
@@ -53,7 +53,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 3
+      "langPackVersion": 2
     },
     {
       "id": "twi",
@@ -76,7 +76,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 3
+      "langPackVersion": 2
     },
     {
       "id": "jtl",
