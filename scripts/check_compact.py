@@ -11,7 +11,8 @@ Pour chaque set du manifest :
 - dataURLv3 et langPacksURL sont renseignés ;
 - les packs langue présents se lisent, ont la bonne langue et ne contiennent
   que des cardUid connus du set (sauf cartes absentes de l'API française, #857) ;
-- aucun nom ni sous-titre ne contient la balise <Return> (swucardex-data#31).
+- aucun nom ni sous-titre ne contient la balise <Return> (swucardex-data#31) ;
+- chaque carte a un type de variante (swucardex-data#35).
 """
 
 import json
@@ -79,6 +80,10 @@ def check_set(entry, errors):
         missing = list((expected - actual).elements())[:3]
         extra   = list((actual - expected).elements())[:3]
         errors.append(f"{code} : Card.id différents du JSON brut (manquants {missing}, en trop {extra})")
+
+    untyped = [f"{c.get('Number')} {c.get('Name')}" for c in cards if not c.get('VariantType')]
+    if untyped:
+        errors.append(f"{code} : {len(untyped)} carte(s) sans variante {untyped[:3]}")
 
     uids = Counter(c.get('cardUid') for c in cards)
     if None in uids:

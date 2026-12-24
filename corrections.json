@@ -44,6 +44,600 @@
         "from": "SOR-13-Cassian Andor-Hyperspace",
         "to": "SOR-279-Cassian Andor-Hyperspace"
       }
+    },
+    {
+      "match": {
+        "Set": "G25",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "G25-2-Darth Sidious-Normal",
+        "to": "G25-2-Darth Sidious-Gift Box"
+      }
+    },
+    {
+      "match": {
+        "Set": "G25",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "G25-3-Obi-Wan Kenobi-Normal",
+        "to": "G25-3-Obi-Wan Kenobi-Gift Box"
+      }
+    },
+    {
+      "match": {
+        "Set": "P25",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P25-161-Karis-Normal",
+        "to": "P25-161-Karis-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P25",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P25-162-Darth Vader-Normal",
+        "to": "P25-162-Darth Vader-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P25",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P25-163-Shatterpoint-Normal",
+        "to": "P25-163-Shatterpoint-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P25",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P25-164-Victor Leader-Normal",
+        "to": "P25-164-Victor Leader-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P25",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P25-165-Maul-Normal",
+        "to": "P25-165-Maul-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P25",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P25-166-General's Blade-Normal",
+        "to": "P25-166-General's Blade-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P25",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P25-167-Black One-Normal",
+        "to": "P25-167-Black One-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P25",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P25-168-Poe Dameron-Normal",
+        "to": "P25-168-Poe Dameron-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P25",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P25-169-Profundity-Normal",
+        "to": "P25-169-Profundity-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P25",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P25-170-Ahsoka Tano-Normal",
+        "to": "P25-170-Ahsoka Tano-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P26",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P26-86-Karis-Normal",
+        "to": "P26-86-Karis-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P26",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P26-87-Darth Sion-Normal",
+        "to": "P26-87-Darth Sion-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P26",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P26-88-Darth Vader-Normal",
+        "to": "P26-88-Darth Vader-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P26",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P26-89-Always Two-Normal",
+        "to": "P26-89-Always Two-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P26",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P26-90-Shatterpoint-Normal",
+        "to": "P26-90-Shatterpoint-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P26",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P26-91-Naboo Royal Starship-Normal",
+        "to": "P26-91-Naboo Royal Starship-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P26",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P26-92-Black One-Normal",
+        "to": "P26-92-Black One-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P26",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P26-93-Karis Nemik-Normal",
+        "to": "P26-93-Karis Nemik-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P26",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P26-94-Ahsoka Tano-Normal",
+        "to": "P26-94-Ahsoka Tano-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P26",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P26-95-Darth Nihilus-Normal",
+        "to": "P26-95-Darth Nihilus-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P26",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P26-96-Cad Bane-Normal",
+        "to": "P26-96-Cad Bane-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P26",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P26-97-Han Solo-Normal",
+        "to": "P26-97-Han Solo-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P26",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P26-98-Max Rebo-Normal",
+        "to": "P26-98-Max Rebo-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P26",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P26-99-Lawbringer-Normal",
+        "to": "P26-99-Lawbringer-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P26",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P26-100-Karis Nemik-Normal",
+        "to": "P26-100-Karis Nemik-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P26",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P26-101-Sabine's Masterpiece-Normal",
+        "to": "P26-101-Sabine's Masterpiece-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P26",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P26-279-Paz Vizsla-Normal",
+        "to": "P26-279-Paz Vizsla-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P26",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P26-280-Shadow of Stygeon Prime-Normal",
+        "to": "P26-280-Shadow of Stygeon Prime-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P26",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P26-281-K-2SO-Normal",
+        "to": "P26-281-K-2SO-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P26",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P26-282-Jabba the Hutt-Normal",
+        "to": "P26-282-Jabba the Hutt-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "P26",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "P26-283-The Cyborg Mech-Normal",
+        "to": "P26-283-The Cyborg Mech-RQ Event Pack"
+      }
+    },
+    {
+      "match": {
+        "Set": "SEC",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "SEC-1125-Senator Chuchi-Normal",
+        "to": "SEC-1125-Senator Chuchi-Serialized Prestige - Rose Gold"
+      }
+    },
+    {
+      "match": {
+        "Set": "SEC",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "SEC-1126-Mina Bonteri-Normal",
+        "to": "SEC-1126-Mina Bonteri-Serialized Prestige - Rose Gold"
+      }
+    },
+    {
+      "match": {
+        "Set": "SEC",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "SEC-1127-Queen Amidala-Normal",
+        "to": "SEC-1127-Queen Amidala-Serialized Prestige - Rose Gold"
+      }
+    },
+    {
+      "match": {
+        "Set": "SEC",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "SEC-1128-Mon Mothma-Normal",
+        "to": "SEC-1128-Mon Mothma-Serialized Prestige - Rose Gold"
+      }
+    },
+    {
+      "match": {
+        "Set": "SEC",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "SEC-1129-Bail Organa-Normal",
+        "to": "SEC-1129-Bail Organa-Serialized Prestige - Rose Gold"
+      }
+    },
+    {
+      "match": {
+        "Set": "SEC",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "SEC-1130-Nute Gunray-Normal",
+        "to": "SEC-1130-Nute Gunray-Serialized Prestige - Rose Gold"
+      }
+    },
+    {
+      "match": {
+        "Set": "SEC",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "SEC-1131-Sly Moore-Normal",
+        "to": "SEC-1131-Sly Moore-Serialized Prestige - Rose Gold"
+      }
+    },
+    {
+      "match": {
+        "Set": "SEC",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "SEC-1132-Major Partagaz-Normal",
+        "to": "SEC-1132-Major Partagaz-Serialized Prestige - Rose Gold"
+      }
+    },
+    {
+      "match": {
+        "Set": "SEC",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "SEC-1133-Vice Admiral Rampart-Normal",
+        "to": "SEC-1133-Vice Admiral Rampart-Serialized Prestige - Rose Gold"
+      }
+    },
+    {
+      "match": {
+        "Set": "SEC",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "SEC-1134-Mas Amedda-Normal",
+        "to": "SEC-1134-Mas Amedda-Serialized Prestige - Rose Gold"
+      }
+    },
+    {
+      "match": {
+        "Set": "SEC",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "SEC-1135-Dedra Meero-Normal",
+        "to": "SEC-1135-Dedra Meero-Serialized Prestige - Rose Gold"
+      }
+    },
+    {
+      "match": {
+        "Set": "SEC",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "SEC-1136-Director Krennic-Normal",
+        "to": "SEC-1136-Director Krennic-Serialized Prestige - Rose Gold"
+      }
+    },
+    {
+      "match": {
+        "Set": "SEC",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "SEC-1137-Syril Karn-Normal",
+        "to": "SEC-1137-Syril Karn-Serialized Prestige - Rose Gold"
+      }
+    },
+    {
+      "match": {
+        "Set": "SEC",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "SEC-1138-General Grievous-Normal",
+        "to": "SEC-1138-General Grievous-Serialized Prestige - Rose Gold"
+      }
+    },
+    {
+      "match": {
+        "Set": "SEC",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "SEC-1139-Grand Moff Tarkin-Normal",
+        "to": "SEC-1139-Grand Moff Tarkin-Serialized Prestige - Rose Gold"
+      }
+    },
+    {
+      "match": {
+        "Set": "SEC",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "SEC-1140-Grand Admiral Thrawn-Normal",
+        "to": "SEC-1140-Grand Admiral Thrawn-Serialized Prestige - Rose Gold"
+      }
+    },
+    {
+      "match": {
+        "Set": "SEC",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "SEC-1141-Lando Calrissian-Normal",
+        "to": "SEC-1141-Lando Calrissian-Serialized Prestige - Rose Gold"
+      }
+    },
+    {
+      "match": {
+        "Set": "SEC",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "SEC-1142-Chancellor Valorum-Normal",
+        "to": "SEC-1142-Chancellor Valorum-Serialized Prestige - Rose Gold"
+      }
+    },
+    {
+      "match": {
+        "Set": "SEC",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "SEC-1143-Jar Jar Binks-Normal",
+        "to": "SEC-1143-Jar Jar Binks-Serialized Prestige - Rose Gold"
+      }
+    },
+    {
+      "match": {
+        "Set": "SEC",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "SEC-1144-Orn Free Taa-Normal",
+        "to": "SEC-1144-Orn Free Taa-Serialized Prestige - Rose Gold"
+      }
+    },
+    {
+      "match": {
+        "Set": "SEC",
+        "Number": "__addition__"
+      },
+      "apply": {},
+      "migrate": {
+        "from": "SEC-1145-Chairman Papanoida-Normal",
+        "to": "SEC-1145-Chairman Papanoida-Serialized Prestige - Rose Gold"
+      }
     }
   ],
   "additions": []
