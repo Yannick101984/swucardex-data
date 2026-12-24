@@ -2,12 +2,6 @@
   "version": 2,
   "lastUpdated": "2026-12-24",
   "latestMainSet": "sky",
-  "announcement": {
-    "id": "ann-1781021226",
-    "text": "Nouvelles cartes ajoutées - LAW",
-    "color": "#7C3AED",
-    "url": ""
-  },
   "sets": [
     {
       "id": "sor",

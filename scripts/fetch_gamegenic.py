@@ -55,6 +55,7 @@ RAW_REPO_URL = "https://raw.githubusercontent.com/Yannick101984/swucardex-data/"
 # Branches publiées : chacune doit référencer ses propres images (#19).
 DATA_BRANCHES = ("main", "staging")
 USER_AGENT = "Mozilla/5.0 (compatible; swucardex-gamegenic-bot/1.0)"
+MAX_ORPHANS = 20  # au-delà, aucune image orpheline n'est supprimée (garde-fou)
 DELAY = 1.5  # secondes entre deux requêtes réseau (uniquement pour les items nouveaux)
 
 # Figée : uniquement les sets ajoutés avant l'auto-détection par catégorie.
@@ -638,6 +639,10 @@ def sync(
     return new_products, new_items, backfilled
 
 
+def sealed_image_name(product: dict) -> str:
+    return f"{product['id']}.png"
+
+
 def merge_sealed(
     sealed: list[dict],
     existing_catalogue_ids: dict[str, dict],
@@ -665,7 +670,7 @@ def merge_sealed(
         source_url = product["sourceImageUrl"]
         # Images versionnées et parfois retouchées (fond transparent, pastille de
         # revendeur retirée) : le téléchargement ne sert que si le fichier manque.
-        img_filename = f"{product['id']}.png"
+        img_filename = sealed_image_name(product)
         img_url_github = BASE_IMG_URL + img_filename
         if dry_run or not download_image(source_url, images_dir / img_filename):
             img_url_github = source_url
@@ -684,6 +689,28 @@ def merge_sealed(
             changed += 1
             print(f"   + scellé : {product['id']}")
     return changed
+
+
+# ── Images orphelines ─────────────────────────────────────────────────────────
+
+def remove_orphan_images(
+    catalogue: dict[str, dict], sealed: list[dict], images_dir: Path, dry_run: bool
+) -> None:
+    """
+    Supprime les images que le catalogue ne référence plus (#22). Celles des produits
+    scellés sont toujours gardées : certaines sont retouchées à la main. Au-delà de
+    MAX_ORPHANS, le catalogue est suspect : on ne supprime rien.
+    """
+    kept = {item.get("imageURL", "").rsplit("/", 1)[-1] for item in catalogue.values()}
+    kept |= {sealed_image_name(product) for product in sealed}
+    orphans = sorted(p for p in images_dir.iterdir() if p.is_file() and p.name not in kept)
+    if len(orphans) > MAX_ORPHANS:
+        print(f"::warning::{len(orphans)} images orphelines (max {MAX_ORPHANS}) : aucune supprimée, à vérifier.")
+        return
+    for path in orphans:
+        print(f"   - image orpheline : {path.name}")
+        if not dry_run:
+            path.unlink()
 
 
 # ── Point d'entrée ────────────────────────────────────────────────────────────
@@ -728,6 +755,8 @@ def main() -> None:
         f"{backfilled} directUrl mis à jour, {relinked} imageURL réécrite(s) vers {BRANCH}"
         + (", catalogue retrié." if reordered else ".")
     )
+
+    remove_orphan_images(existing_catalogue_ids, sealed, images_dir, args.dry_run)
 
     if args.dry_run:
         print("[dry-run] Aucun fichier modifié.")
