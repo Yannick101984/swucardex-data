@@ -26,7 +26,7 @@ from collections import Counter, defaultdict
 import requests
 
 from check_compact import card_id
-from compact_format import _attributes, _names
+from compact_format import _attributes, _names, clean_name
 
 API_BASE  = "https://back.starwarsunlimited.com/api"
 PAGE_SIZE = 1000
@@ -280,8 +280,8 @@ def to_raw_card(printing, json_id, set_code, set_name, vocab, parent_id=None, re
         'id': json_id,
         'attributes': {
             'cardNumber':   printing['cardNumber'],
-            'title':        card.get('title'),
-            'subtitle':     card.get('subtitle'),
+            'title':        clean_name(card.get('title')),
+            'subtitle':     clean_name(card.get('subtitle')),
             'cardCount':    card_count,
             'artist':       _artist(detail),
             'hasFoil':      printing.get('hasFoil'),
@@ -312,7 +312,8 @@ def to_raw_card(printing, json_id, set_code, set_name, vocab, parent_id=None, re
             'variantOf':    {'data': {'id': parent_id} if parent_id else None},
             'reprintOf':    {'data': {'id': reprint_id} if reprint_id else None},
             'localizations': {'data': [{'id': printing.get('legacyId'), 'attributes': {
-                'locale': 'en', 'title': en.get('title'), 'subtitle': en.get('subtitle')}}]
+                'locale': 'en', 'title': clean_name(en.get('title')),
+                'subtitle': clean_name(en.get('subtitle'))}}]
                 if en.get('title') else []},
             'payloadPrintingId': printing['id'],
             'payloadUpdatedAt':  updated_at(printing),

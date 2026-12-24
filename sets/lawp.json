@@ -9081,7 +9081,7 @@
             {
               "id": 50670,
               "attributes": {
-                "title": "Exploración temeraria<return>",
+                "title": "Exploración temeraria",
                 "subtitle": "",
                 "cardNumber": 16,
                 "cardCount": 0,
@@ -9098,7 +9098,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=8526157405\" class=\"card-tooltip\" data-card=\"8526157405\">Exploración temeraria<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=8526157405\" class=\"card-tooltip\" data-card=\"8526157405\">Exploración temeraria</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:42:14.672Z",
                 "updatedAt": "2026-05-14T19:04:41.489Z",
@@ -20687,7 +20687,7 @@
             {
               "id": 50769,
               "attributes": {
-                "title": "Exploración temeraria<return>",
+                "title": "Exploración temeraria",
                 "subtitle": "",
                 "cardNumber": 36,
                 "cardCount": 0,
@@ -20704,7 +20704,7 @@
                 "deployBoxStyled": null,
                 "epicAction": "",
                 "epicActionStyled": "<p></p>",
-                "linkHtml": "<a href=\"/cards?cid=1402697187\" class=\"card-tooltip\" data-card=\"1402697187\">Exploración temeraria<return></a>",
+                "linkHtml": "<a href=\"/cards?cid=1402697187\" class=\"card-tooltip\" data-card=\"1402697187\">Exploración temeraria</a>",
                 "cardId": null,
                 "createdAt": "2025-12-12T02:43:26.069Z",
                 "updatedAt": "2026-05-14T19:04:41.730Z",
