@@ -1,223 +1,149 @@
 # swucardex-data
 
-Dépôt de données pour l'application **SWU Cardex** (iOS).
-Contient les cartes Star Wars Unlimited, le manifest des sets, et les prix Cardmarket.
+Données des applications **SWU Cardex** iOS et Android : cartes Star Wars Unlimited, prix Cardmarket,
+actualités, annonces, accessoires, rotation Premier et decks préconstruits.
+
+Les apps lisent les fichiers directement sur GitHub :
+`https://raw.githubusercontent.com/Yannick101984/swucardex-data/{branche}/{chemin}`
+
+| App | Branche lue |
+|---|---|
+| iOS Release (App Store, TestFlight) | `main` |
+| iOS Debug (lancée depuis Xcode) | `staging` |
+| Android (toutes versions, debug compris) | `main` |
+
+Un changement sur `staging` ne se teste donc que dans l'app iOS Debug.
 
 ---
 
-## Structure du repo
+## Fichiers
 
-```
-swucardex-data/
-├── manifest.json                        # Manifest des sets (chargé au démarrage de l'app)
-├── rotation.json                        # Rotation Premier, tenue à la main (voir plus bas)
-├── prebuilt_decks.json                  # Decks préconstruits officiels, tenus à la main (voir plus bas)
-├── sets/                                # JSONs des cartes par set
-│   ├── sor.json                         # Étincelle de Rébellion
-│   ├── shd.json                         # Ombres de la Galaxie
-│   ├── twi.json                         # Crépuscule de la République
-│   ├── jtl.json                         # Passage en Vitesse Lumière
-│   ├── lof.json                         # Légendes de la Force
-│   ├── sec.json                         # Secrets du Pouvoir
-│   ├── law.json                         # Sans Foi Ni Loi
-│   ├── ...                              # Sets spéciaux et promos
-│   ├── v3/{id}.json                     # Format compact v3, généré (voir « Formats compacts »)
-│   └── lang/{locale}/{id}.json          # Packs langue fr/en/de/es/it, générés
-│       └── pending.json                 # Cartes pas encore trouvées par langue (staging)
-├── cardmarket/                          # Fichiers source Cardmarket (mis à jour manuellement)
-│   ├── products_singles.json            # Catalogue des singles (nom, idExpansion, idMetacard)
-│   └── price_guide.json                 # Prix actuels (avg, low, trend, foil…)
-├── prices/                              # Générés automatiquement par GitHub Actions
-│   ├── cardmarket_prices.json           # Prix actuels structurés par carte et variante
-│   └── cardmarket_prices_history.json   # Historique accumulé des snapshots de prix
-└── scripts/
-    ├── generate_prices.py               # Script de génération des fichiers de prix
-    ├── sync_sets.py                     # Nouveaux sets, mises à jour, format v3 (--mode v3)
-    ├── sync_lang_packs.py               # Packs langue
-    ├── fetch_cardmarket.py              # Téléchargement et contrôle des fichiers Cardmarket
-    ├── compact_format.py                # Conversion vers les formats compacts (commun)
-    ├── check_compact.py                 # Contrôle v3 / packs avant chaque commit des workflows
-    └── push_data.sh                     # Push des workflows de données (rebase et nouvel essai)
-```
+| Fichier | Rôle | Produit par | Lu par |
+|---|---|---|---|
+| `manifest.json` | Liste des sets : nom, type, couleur, visuels, URLs, versions | `sync_sets.py`, `sync_lang_packs.py` ; couleur et artwork à la main | iOS, Android |
+| `sets/{id}.json` | Cartes d'un set, format complet de l'API | `sync_sets.py` | iOS et Android, en repli du v3 |
+| `sets/v3/{id}.json` | Cartes d'un set, format compact | `sync_sets.py` | iOS, Android |
+| `sets/lang/{locale}/{id}.json` | Packs langue fr, en, de, es, it | `sync_lang_packs.py` | aucune app pour l'instant |
+| `sets/lang/pending.json` | Cartes pas encore trouvées dans une langue | `sync_lang_packs.py` | scripts |
+| `corrections.json` | Correctifs de cartes, cartes ajoutées, migrations de possession | à la main ; `sync_sets.py` retire les ajouts devenus inutiles | iOS, Android |
+| `rotation.json` | Rotation Premier | à la main | iOS, Android |
+| `prebuilt_decks.json` | Decks préconstruits officiels | à la main | iOS, Android |
+| `news.json` | Articles FR de starwarsunlimited.com | `fetch_news.py` | iOS, Android |
+| `announcements.json` | Annonces in-app iOS | à la main et `sync_sets.py` | iOS |
+| `announcements-android.json` | Annonces in-app Android | à la main et `sync_sets.py` | Android |
+| `accessories/catalogue.json`, `accessories/images/` | Catalogue des accessoires et ses images | `fetch_gamegenic.py` | iOS, Android |
+| `accessories/products.json` | Produits Gamegenic connus | `fetch_gamegenic.py` | scripts |
+| `accessories/sealed_products.json` | Boosters, displays et boîtes | à la main | scripts (fusionné dans le catalogue) |
+| `cardmarket/price_guide.json`, `cardmarket/products_singles.json` | Fichiers sources Cardmarket | `fetch_cardmarket.py` | scripts |
+| `cardmarket/manual_mappings.json` | Variantes sans prix, à relier à un produit Cardmarket | liste tenue par `generate_prices.py`, `idProduct` à la main | scripts |
+| `prices/cardmarket_prices.json` | Prix actuels par carte et variante | `generate_prices.py` | iOS, Android |
+| `prices/cardmarket_prices_history.json` | Historique des prix | `generate_prices.py` | iOS, Android |
+| `images/{set}/` | Leaders et bases remis en paysage (provisoire : SWUCardex#894, SWUCardexAndroid#421) | `landscape_images.py`, appelé par `sync_sets.py` | iOS, Android, par les URLs des cartes (toujours sur `staging`) |
+
+Autres scripts : `payload_api.py` (accès à l'API officielle), `compact_format.py` et `check_compact.py`
+(formats compacts), `push_data.sh` (push des workflows), `sync_main_to_staging.sh` et `data_paths.txt`
+(circuit de branches).
 
 ---
 
-## Stratégie de branches : `main` vs `staging`
+## Workflows
 
-**`main`** est l'unique source de vérité pour la production (App Store) — c'est la branche
-que lisent les builds Release de l'app. **`staging`** est utilisée par les builds Debug
-(TestFlight interne / device de dev) pour tester des changements de **code** (scripts,
-workflows) avant de les valider sur `main`.
+Horaires en UTC. GitHub peut lancer un cron avec plusieurs heures de retard.
 
-Tous les workflows qui génèrent de la donnée tournent en matrice `[main, staging]` et
-poussent indépendamment sur les deux branches (`fetch_news.yml`, `fetch_gamegenic.yml`,
-`fetch_price_guide.yml` + `generate_prices.yml`, `swu_sync_sets.yml`, `swu_compare_sets.yml`) :
-chaque branche exécute le même script contre la même source externe et commite son propre
-résultat. `staging` reste donc à jour automatiquement sans jamais dépendre d'une promotion —
-et le code (scripts/workflows) reste librement testable sur `staging` sans qu'un cron nocturne
-ne l'écrase, puisque seuls les fichiers de données sont touchés par ces jobs.
+| Workflow | Rôle | Déclencheur | Branches |
+|---|---|---|---|
+| `swu_sync_sets.yml` | Ajoute les nouveaux sets | jeudi et samedi 05h07, manuel | `main` et `staging` |
+| `swu_compare_sets.yml` | Ajoute les nouvelles cartes aux sets connus | jeudi et samedi 05h37, manuel | `main` et `staging` |
+| `swu_lang_packs.yml` | Régénère le v3 et complète les packs langue | après `swu_compare_sets`, manuel | `main` et `staging` |
+| `fetch_price_guide.yml` | Télécharge les fichiers Cardmarket | tous les jours 03h37, manuel | `main` et `staging` |
+| `generate_prices.yml` | Génère les prix et l'historique | après `fetch_price_guide`, push sur `cardmarket/`, manuel | celle du déclenchement |
+| `fetch_news.yml` | Met à jour `news.json` | tous les jours 04h47, manuel | `main` et `staging` |
+| `fetch_gamegenic.yml` | Met à jour le catalogue d'accessoires | lundi 02h30, manuel | `main` et `staging` |
+| `promote_staging.yml` | Promotion `staging` → `main` | manuel (taper « oui ») | `main` |
+| `sync_main_to_staging.yml` | Report `main` → `staging` | push sur `main` touchant `scripts/`, `.github/`, `rotation.json` ou `prebuilt_decks.json`, manuel | `staging` |
+| `alert_failure.yml` | Ouvre une issue quand un workflow de données ou le report échoue | fin de ces workflows | `main` |
+| `add-to-project.yml` | Ajoute les nouvelles issues à la Roadmap | issue ouverte, rouverte ou transférée | aucune |
 
-**Pushs simultanés** : ces workflows poussent avec `scripts/push_data.sh` (rebase puis nouvel essai,
-3 au total, si un autre job a poussé entre-temps ; un conflit fait échouer le job sans rien pousser).
-Le groupe `concurrency` est propre à chaque workflow et à chaque branche : GitHub ne garde qu'un job
-en attente par groupe, un groupe commun annulerait donc des mises à jour sans alerte.
+Les sets sont vérifiés le jeudi et le samedi car le site officiel publie surtout le mercredi en fin de
+journée (UTC), avec des rattrapages les jours suivants.
 
-**En cas d'échec** : `alert_failure.yml` ouvre une issue « Échec du workflow : … » (une seule à la
-fois par workflow, à fermer une fois la panne réglée). Une source vide ou anormale fait échouer le
-workflow sans modifier les données. GitHub n'active cette alerte que depuis `main`.
+- **Échec** : une source vide ou anormale fait échouer le workflow sans modifier les données. L'issue
+  « Échec du workflow : … » est à fermer une fois la panne réglée : tant qu'elle est ouverte, les échecs
+  suivants du même workflow n'en créent pas d'autre.
+- **Pushs simultanés** : `push_data.sh` fait un rebase et réessaie (3 essais). Un conflit fait échouer le job
+  sans rien pousser. Le groupe `concurrency` reste propre à chaque workflow et à chaque branche : GitHub ne
+  garde qu'un job en attente par groupe, un groupe commun annulerait des mises à jour sans alerte.
+- **Branche dans les scripts** : sur un cron, `GITHUB_REF_NAME` vaut toujours `main` et GitHub interdit de la
+  redéfinir. Les workflows de sets passent donc `DATA_BRANCH`. `fetch_gamegenic.yml` ne le fait pas encore :
+  les images du catalogue de `staging` pointent vers `main` (#36).
 
-Point d'attention pour les crons déclenchés par `schedule` : la variable `GITHUB_REF_NAME`
-vaut toujours la branche par défaut (`main`), même quand le job checkout `staging` via
-`ref: ${{ matrix.branch }}`. Le step qui appelle `scripts/sync_sets.py` force donc
-`GITHUB_REF_NAME` à `${{ matrix.branch }}` dans son `env:` pour que les `dataURL` générés dans
-`manifest.json` référencent la bonne branche sur chaque leg de la matrice.
+---
 
-**`promote_staging.yml`** (déclenchement manuel, publication TestFlight/App Store) reste le
-mécanisme pour faire passer un changement de **code** de `staging` vers `main` : il fusionne
-`staging` → `main` avec `-X theirs` (le code de `staging` gagne), puis **restaure
-explicitement la version de `main`** pour tous les fichiers de données. Ça évite de rejouer
-l'incident du 2026-07-23 (86 jours d'historique de prix effacés par une version figée de
-`staging` — voir swucardex-data#5) dans le cas où les deux branches auraient malgré tout
-diverger sur la donnée (panne d'un cron, ajout manuel, etc.).
+## Circuit de branches
 
-**`sync_main_to_staging.yml`** fait le chemin inverse : un push sur `main` qui touche `scripts/`,
-`.github/`, `rotation.json` ou `prebuilt_decks.json` est fusionné automatiquement dans `staging`
-(lançable aussi à la main). `staging` garde ses fichiers de données (`scripts/data_paths.txt`),
-dont les `dataURL`. En cas de conflit, le job échoue sans rien pousser et une issue s'ouvre :
-fusionner alors `main` dans `staging` à la main, en gardant les données de `staging`.
-
-### Quel circuit pour quel changement ?
+`main` est la production. `staging` sert à tester avant publication. Les workflows de données tournent sur
+les deux : chaque branche génère ses propres données.
 
 | Changement | Circuit |
 |---|---|
-| Code (`scripts/`, `.github/`), `rotation.json`, `prebuilt_decks.json` | PR → `staging`, test dans l'app Debug, puis promotion → `main` |
-| Les mêmes, en urgence | PR → `main`, report automatique sur `staging` |
-| `corrections.json`, `cardmarket/manual_mappings.json`, `announcements*.json`, `sets/` | une PR par branche : ni la promotion ni le report ne les transportent |
-| Données des crons | rien à faire, chaque branche génère les siennes |
+| Code (`scripts/`, `.github/`), README, `rotation.json`, `prebuilt_decks.json`, `accessories/`, `images/` | PR → `staging`, test dans l'app iOS Debug, puis promotion → `main` |
+| Code, `rotation.json` ou `prebuilt_decks.json`, en urgence | PR → `main`, report automatique sur `staging` |
+| `manifest.json`, `sets/`, `corrections.json`, `announcements*.json`, `cardmarket/manual_mappings.json` | une PR par branche : ni la promotion ni le report ne les transportent |
+| Données des crons | rien à faire |
 
-Ne jamais faire `git push origin main:refs/heads/staging --force` : cela efface le travail en cours
-sur `staging` et y met les `dataURL` de `main`.
+- **Promotion** (`promote_staging.yml`) : fusionne `staging` dans `main`, où `staging` gagne en cas de conflit,
+  puis remet les données de `main` (liste dans `scripts/data_paths.txt`). Sans cela, une version ancienne de
+  `staging` pourrait écraser l'historique des prix, comme le 2026-07-23 (#5).
+- **Après une promotion qui touche aux formats compacts**, lancer `swu_lang_packs.yml` : les fichiers
+  générés sur `staging` ne passent pas sur `main`.
+- **Report** (`sync_main_to_staging.yml`) : fusionne `main` dans `staging` en gardant les données de `staging`.
+  En cas de conflit, rien n'est poussé et une issue s'ouvre : fusionner alors `main` dans `staging` à la main,
+  en gardant les données de `staging`.
 
----
-
-## Ajouter un nouveau set
-
-### 1. Préparer le JSON du set
-
-Le fichier doit respecter le format `{"data": [...]}` avec la structure API officielle SWU.
-Se référer au fichier `README - Format fichier JSON.txt` dans l'app Xcode pour le détail complet.
-
-### 2. Ajouter le fichier dans `sets/`
-
-```
-sets/nom_du_set.json
-```
-
-Le code du set (ex: `LAW`) doit correspondre au champ `expansion.data.attributes.code` dans le JSON.
-
-### 3. Mettre à jour `manifest.json`
-
-Ajouter une entrée dans le tableau `sets` :
-
-```json
-{
-  "id": "NEW",
-  "name": "Nom français du set",
-  "code": "NEW",
-  "type": "main",
-  "color": "#RRGGBB",
-  "dataURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/main/sets/new.json",
-  "logoURL": "...",
-  "artworkURL": "...",
-  "foilShared": false
-}
-```
-
-### 4. Pousser
-
-```bash
-git add sets/new.json manifest.json
-git commit -m "Ajout set NEW"
-git push
-```
-
-L'app détecte automatiquement le nouveau set au prochain lancement (via le refresh du manifest).
-
-Pour un set ajouté à la main, générer ensuite son fichier v3 et ses packs langue :
-`python3 scripts/sync_sets.py --mode v3` puis le workflow « SWU - Format v3 et packs langue »
-avec le set en paramètre (voir « Formats compacts »).
-
-### 5. Classer le set dans `rotation.json`
-
-Voir « Rotation Premier » ci-dessous. Tant que le set n'y figure pas, il ne compte pas dans la rotation.
+Ne jamais faire `git push origin main:refs/heads/staging --force` : cela efface le travail en cours sur
+`staging` et y met les `dataURL` de `main`.
 
 ---
 
-## Mettre à jour les prix Cardmarket
+## Nouveau set
 
-Les prix sont fournis par [Cardmarket](https://www.cardmarket.com) via leurs fichiers d'export JSON publics.
-Le suffixe `_21` dans les URLs est l'ID de catégorie SWU sur Cardmarket — il ne changera pas.
+`swu_sync_sets.yml` détecte le set et crée tout seul ses fichiers de cartes, son entrée dans le manifest et
+l'annonce in-app. Les packs langue suivent avec `swu_compare_sets.yml`, une demi-heure plus tard.
+Pour ne pas attendre le cron, lancer ces deux workflows à la main, dans cet ordre.
 
-Tout est **automatique**, aucune manipulation manuelle requise :
+À vérifier ensuite dans `manifest.json`, avec une PR par branche pour chaque correction :
 
-### Ce que fait GitHub Actions
+1. **Couleur** (`color`) : toujours `#888888` à l'ajout, à remplacer.
+2. **Artwork** (`artworkURL`) : toujours vide à l'ajout, à renseigner (#18).
+3. **Type** (`type`) : `main` ou `special`, déduit de l'API. Un set `main` devient aussi `latestMainSet`.
+4. **Nom et logo** (`name`, `logoURL`) : repris de l'API, le logo peut manquer.
 
-1. **`fetch_price_guide.yml`** (tous les jours à 00h01 UTC, ou déclenchement manuel) :
-   télécharge `price_guide_21.json` → `cardmarket/price_guide.json` et
-   `products_singles_21.json` → `cardmarket/products_singles.json`, puis commit/push si changement.
-2. **`generate_prices.yml`** (déclenché automatiquement à la suite du workflow ci-dessus,
-   ou à tout push modifiant `cardmarket/*.json`) :
-   - Exécute `scripts/generate_prices.py`
-   - Génère `prices/cardmarket_prices.json` — prix actuels par carte et variante
-   - Met à jour `prices/cardmarket_prices_history.json` — ajoute un snapshot daté (les anciens snapshots sont conservés)
-   - Commite et pousse les fichiers générés
+Puis :
 
-Si un fichier Cardmarket est indisponible ou invalide, le workflow échoue et les prix restent inchangés.
+5. **Rotation** : une issue « Rotation : classer … » s'ouvre. Voir « Rotation Premier ».
+6. **Prix** : au premier passage avec des produits du set, reporter l'association proposée (voir « Prix Cardmarket »).
 
-Les deux workflows peuvent aussi être relancés manuellement depuis l'onglet **Actions** du repo sur GitHub.
+### Ajout manuel (si l'API ne fournit pas le set)
 
-### Ajouter un nouveau set aux prix Cardmarket
-
-Rien à faire dans `scripts/generate_prices.py` : la liste des sets pris en charge
-(`SET_FILES`, `WEEKLY_PLAY_SETS`, `SPECIAL_PURE_SETS`) est dérivée automatiquement de
-`manifest.json` à chaque exécution. Il suffit d'avoir suivi la procédure
-["Ajouter un nouveau set"](#ajouter-un-nouveau-set) ci-dessus (fichier dans `sets/` + entrée
-dans `manifest.json`) pour que le set soit pris en compte au prochain run.
-
-Seul le mapping `EXPANSION_MAP_CONFIRMED` (idExpansion Cardmarket → set) reste manuel : au
-premier run suivant l'apparition d'un nouveau set chez Cardmarket, le script tente un
-auto-mapping par similarité de noms et l'affiche dans les logs avec `⚠️ À CONFIRMER` — il est
-recommandé de le reporter ensuite en dur dans `EXPANSION_MAP_CONFIRMED` pour fiabiliser les runs
-suivants.
-
-### Historique des prix
-
-Chaque push ajoute un snapshot daté dans `cardmarket_prices_history.json` :
-
-```json
-{
-  "snapshots": [
-    { "date": "2026-04-12", "prices": { "SOR|Director Krennic, Aspiring to Authority": { "standard": 0.08 } } },
-    { "date": "2026-05-15", "prices": { ... } }
-  ]
-}
-```
-
-L'app utilise cet historique pour afficher les graphes d'évolution des prix dans la fiche de chaque carte.
+1. Créer `sets/{id}.json` au format `{"data": [...]}` de l'API officielle.
+2. Ajouter l'entrée dans `manifest.json` en copiant celle d'un set existant (`dataURL` vers la bonne branche).
+3. Générer le v3 : `DATA_BRANCH=staging python3 scripts/sync_sets.py --mode v3` (ou `DATA_BRANCH=main`).
+4. Ouvrir une PR par branche, puis lancer `swu_lang_packs.yml` avec l'id du set.
 
 ---
 
-## Couverture des prix
+## Prix Cardmarket
 
-| Sets | Couverture |
-|---|---|
-| SOR, SHD, TWI, JTL, LOF, SEC, LAW | ~100% (Standard, Hyperspace, Foil, Prestige, Showcase) |
-| IBH, P25, P26 | 96–100% |
-| C24, C25, GG, J24, J25, TS26 | 0% — non disponibles sur Cardmarket |
-| JTLP, LOFP, SECP, LAWP, ASH, ASHP | à revérifier après la correction du #98 (codes W→P) et du bug ASH — voir historique du repo |
+`fetch_price_guide.yml` télécharge les exports publics de [Cardmarket](https://www.cardmarket.com), puis lance
+`generate_prices.yml`, qui écrit les prix actuels et ajoute un relevé daté à l'historique (graphes des fiches cartes).
 
-Les tokens (Experience, Shield, etc.) ne sont pas vendus séparément sur Cardmarket — normal.
-Les variantes **Prestige** et **Serialized Prestige** sont couvertes à partir de JTL.
+- **Nouveau set** : la liste des sets vient de `manifest.json`. Le script devine l'extension Cardmarket par
+  similarité de noms et l'affiche dans son journal avec « À CONFIRMER » : la reporter dans
+  `EXPANSION_MAP_CONFIRMED` (`scripts/generate_prices.py`).
+- **Variante sans prix** : renseigner son `idProduct` dans `cardmarket/manual_mappings.json`. Le push relance
+  la génération.
+- **Couverture** : un set absent de `prices/cardmarket_prices.json` n'a aucun prix (CST, G26 et SKY au
+  24/12/2026). Les jetons (Experience, Shield…) ne sont pas vendus séparément.
 
 ---
 
@@ -301,8 +227,8 @@ Listes des decks préconstruits officiels (starters deux joueurs, Spotlight Deck
 
 Les JSON bruts de `sets/` (réponse complète de l'API officielle, ~257 MB) sont accompagnés de
 fichiers compacts qui ne gardent que ce que les apps affichent (SWUCardex#43, SWUCardex#834).
-Les JSON bruts restent la source : ils sont lus par les versions des apps antérieures au v3 et
-servent à régénérer le v3. Leur suppression est suivie dans SWUCardex#854.
+Les JSON bruts restent la source : ils servent à régénérer le v3, et les apps les lisent en repli
+(ou directement, pour les versions antérieures au v3). Leur suppression est suivie dans SWUCardex#854.
 
 ### Format v3 : `sets/v3/{id}.json` (~9 MB pour tous les sets)
 
@@ -369,11 +295,7 @@ Comme `dataURL`, ces URLs pointent vers la branche qui les porte (`main` ou `sta
 - Carte introuvable dans une langue (pas encore publiée) : notée dans `sets/lang/pending.json`
   avec la date de sa première absence et redemandée à chaque passage, puis abandonnée au bout
   de 60 jours (elle n'existe sans doute pas dans cette langue). `--full` remet les abandons à zéro.
-- Workflow **« SWU - Format v3 et packs langue »** : appelé à la fin de chaque « Comparaison et
-  mise à jour des sets » (jeudi et samedi), pas de planification propre. Un passage sans carte
-  manquante ne fait aucune requête. Lancement manuel possible (liste de sets, case « Tout
-  re-scraper »). Avant la promotion du workflow sur main :
-  `gh workflow run swu_lang_packs.yml --ref staging`.
+- `swu_lang_packs.yml` lancé à la main accepte une liste de sets et une case « Tout re-scraper » (`--full`).
 - **Économie de requêtes sur l'API officielle** (éviter un blocage) : le pack `fr` vient des JSON
   bruts locaux (aucune requête), pages de 250 cartes (maximum de l'API) avec 3 s de pause, un seul
   scrape par run (sur `staging`, `main` reprend les mêmes packs avec `--reuse`). Un run complet
@@ -384,24 +306,4 @@ Comme `dataURL`, ces URLs pointent vers la branche qui les porte (`main` ou `sta
   (même défaut dans `fetch_cards`, swucardex-data#40).
 - `check_compact.py` tourne avant chaque commit des workflows : mêmes cartes et mêmes `Card.id`
   (clé de possession) entre JSON brut et v3, `cardUid` uniques, packs lisibles. Au moindre écart, rien n'est commité.
-- **Après une promotion staging → main**, lancer le workflow à la main : la promotion restaure
-  `sets/` et `manifest.json` de `main`, les fichiers générés sur `staging` n'y arrivent pas.
-- En local, préfixer par `DATA_BRANCH=staging` pour que les URLs du manifest visent staging
-  (les workflows passent `DATA_BRANCH`, GitHub interdisant de redéfinir `GITHUB_REF_NAME`, swucardex-data#36).
-
----
-
-## URLs utilisées par l'app
-
-```
-Manifest    : https://raw.githubusercontent.com/Yannick101984/swucardex-data/main/manifest.json
-Rotation    : https://raw.githubusercontent.com/Yannick101984/swucardex-data/main/rotation.json
-Préconstruits: https://raw.githubusercontent.com/Yannick101984/swucardex-data/main/prebuilt_decks.json
-Set JSON    : https://raw.githubusercontent.com/Yannick101984/swucardex-data/main/sets/{id}.json
-Set v3      : https://raw.githubusercontent.com/Yannick101984/swucardex-data/main/sets/v3/{id}.json
-Pack langue : https://raw.githubusercontent.com/Yannick101984/swucardex-data/main/sets/lang/{locale}/{id}.json
-Prix actuels: https://raw.githubusercontent.com/Yannick101984/swucardex-data/main/prices/cardmarket_prices.json
-Historique  : https://raw.githubusercontent.com/Yannick101984/swucardex-data/main/prices/cardmarket_prices_history.json
-Annonces iOS     : https://raw.githubusercontent.com/Yannick101984/swucardex-data/main/announcements.json
-Annonces Android : https://raw.githubusercontent.com/Yannick101984/swucardex-data/main/announcements-android.json
-```
+- En local, préfixer par `DATA_BRANCH=staging` pour que les URLs du manifest visent staging.
