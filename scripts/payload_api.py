@@ -21,7 +21,7 @@ import json
 import os
 import re
 import time
-from collections import defaultdict
+from collections import Counter, defaultdict
 
 import requests
 
@@ -60,7 +60,10 @@ def get_json(path, params=None, retries=3, timeout=180):
     raise PayloadError(f"Échec après {retries} tentatives : {url}")
 
 
-def fetch_printings(locale='fr'):
+BASE_LOCALE = 'fr'  # langue des JSON bruts de sets/
+
+
+def fetch_printings(locale=BASE_LOCALE):
     """Toutes les impressions de l'API dans une langue ; lève si la liste est vide ou incomplète."""
     printings, expected, page = {}, None, 1
     while True:
@@ -96,13 +99,18 @@ def fetch_printing_detail(printing_id):
     if _detail_failures >= DETAIL_MAX_FAILURES:
         return {}
     try:
-        detail = get_json(f"card-database/card-printing/{printing_id}", {'locale': 'fr'})
+        detail = get_json(f"card-database/card-printing/{printing_id}", {'locale': BASE_LOCALE})
         _detail_failures = 0
         return detail
     except PayloadError as e:
         _detail_failures += 1
         print(f"  ⚠️  Détail {printing_id} indisponible : {e}")
         return {}
+
+
+def is_translated(printing, locale):
+    """Faux si l'API a renvoyé une autre langue (souvent en) faute de traduction."""
+    return printing.get('locale') in (None, locale)
 
 
 def manifest_code(api_code):
@@ -283,7 +291,7 @@ def to_raw_card(printing, json_id, set_code, set_name, vocab, parent_id=None, re
             'text':         html_to_text(card.get('abilityText_html')),
             'deployBox':    html_to_text(reverse.get('abilityText_html')) if is_leader else None,
             'epicAction':   html_to_text(card.get('auxiliaryText_html')),
-            'locale':       'fr',
+            'locale':       printing.get('locale') or BASE_LOCALE,
             'unique':       card.get('unique'),
             'cardUid':      uid,
             'validationId': uid,
@@ -318,6 +326,8 @@ UPDATABLE = ('subtitle', 'artist', 'hasFoil', 'cost', 'hp', 'power', 'text', 'de
              'epicAction', 'unique', 'rules', 'aspects', 'type', 'type2', 'traits', 'arenas',
              'keywords', 'rarity', 'localizations')
 FILL_ONLY = ('artFront', 'artBack')
+# Champs dans la langue de l'impression : pas écrasés par un repli anglais
+LOCALIZED = ('subtitle', 'text', 'deployBox', 'epicAction', 'rules', 'traits', 'arenas', 'keywords')
 
 
 def _empty(value):
@@ -384,7 +394,7 @@ class Catalog:
                            self.vocab,
                            parent_id=self.json_ids[parent['id']] if parent else None,
                            reprint_id=self.json_ids[original['id']] if original else None,
-                           card_count=self._card_count(code, parent),
+                           card_count=self._card_count(code, parent, printing['variantType']['name']),
                            detail=fetch_printing_detail(printing['id']))
 
     def refresh(self, printing):
@@ -398,18 +408,32 @@ class Catalog:
         if not attrs.get('payloadPrintingId') or attrs.get('payloadUpdatedAt') == stamp:
             return None
         fresh = self.build(printing)['attributes']
-        changed = [k for k in UPDATABLE if not _empty(fresh[k]) and fresh[k] != attrs.get(k)]
-        changed += [k for k in FILL_ONLY if _empty(attrs.get(k)) and not _empty(fresh[k])]
+        stored_ok = attrs.get('locale', BASE_LOCALE) == BASE_LOCALE
+        fresh_ok = is_translated(printing, BASE_LOCALE)
+        fields = [k for k in UPDATABLE if fresh_ok or not stored_ok or k not in LOCALIZED]
+        if fresh_ok and not stored_ok:
+            fields += [*FILL_ONLY, 'locale']
+        changed = [k for k in fields if not _empty(fresh[k]) and fresh[k] != attrs.get(k)]
+        changed += [k for k in FILL_ONLY if k not in fields and _empty(attrs.get(k)) and not _empty(fresh[k])]
         for key in changed:
             attrs[key] = fresh[key]
         attrs['payloadUpdatedAt'] = stamp
         return changed
 
-    def _card_count(self, code, parent):
+    def _card_count(self, code, parent, variant):
         """
-        Total imprimé (NUM/TOTAL, scanner) : celui de la carte d'origine connue ; pour un set
-        sans aucune carte connue, le nombre de cartes standard du set ; sinon absent.
+        Total imprimé (NUM/TOTAL, scanner) : celui des variantes de même famille du set (les
+        Weekly Play, PQ, Prerelease… ont leur propre numérotation) ; à défaut, celui de la carte
+        d'origine connue ; pour un set sans aucune carte connue, le nombre de cartes standard
+        du set ; sinon absent.
         """
+        family = variant.split()[0]
+        totals = Counter(card['attributes'].get('cardCount') for card in self.local.cards_by_code.get(code, [])
+                         if (_variant_name(card['attributes']) or '').split()[:1] == [family])
+        totals.pop(None, None)
+        totals.pop(0, None)
+        if totals:
+            return totals.most_common(1)[0][0]
         known = self.known.get(parent['id']) if parent else None
         if known:
             return known['attributes'].get('cardCount')

@@ -44,13 +44,13 @@ from datetime import date, timedelta
 from compact_format import (
     LANG_PACK_LOCALES, card_to_lang_entry, lang_pack_path, render_lang_pack, write_if_changed,
 )
-from payload_api import LocalIndex, Vocabulary, fetch_printings, manifest_code, to_raw_card
+from payload_api import BASE_LOCALE, LocalIndex, Vocabulary, fetch_printings, is_translated, manifest_code, to_raw_card
 from sync_sets import (
     CURRENT_BRANCH, SETS_DIR, ensure_compact_urls, load_manifest, normalize_data_urls, save_manifest,
     set_file_path,
 )
 
-LOCAL_LOCALE = "fr" # langue des JSON bruts de sets/ : pack construit sans requête
+LOCAL_LOCALE = BASE_LOCALE  # pack construit depuis les JSON bruts, sans requête
 RETRY_DAYS   = 60   # au-delà, une carte manquante n'est plus recherchée
 PENDING_PATH = os.path.join(os.path.dirname(os.path.dirname(lang_pack_path(LOCAL_LOCALE, 'x'))), 'pending.json')
 
@@ -66,8 +66,7 @@ def locale_entries(locale):
     print(f"\n🌐 Lecture de l'API en {locale}")
     vocab, entries = Vocabulary(), {}
     for printing in fetch_printings(locale):
-        # impression pas encore traduite : l'API renvoie une autre langue (souvent en)
-        if printing.get('locale') not in (None, locale):
+        if not is_translated(printing, locale):
             continue
         card = local_index().find(manifest_code(printing['set']['code']), printing)
         uid = card and card['attributes'].get('cardUid')

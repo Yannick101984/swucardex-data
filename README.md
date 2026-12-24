@@ -34,6 +34,7 @@ swucardex-data/
     ├── generate_prices.py               # Script de génération des fichiers de prix
     ├── sync_sets.py                     # Nouveaux sets, mises à jour, format v3 (--mode v3)
     ├── sync_lang_packs.py               # Packs langue
+    ├── fetch_cardmarket.py              # Téléchargement et contrôle des fichiers Cardmarket
     ├── compact_format.py                # Conversion vers les formats compacts (commun)
     └── check_compact.py                 # Contrôle v3 / packs avant chaque commit des workflows
 ```
@@ -54,6 +55,10 @@ chaque branche exécute le même script contre la même source externe et commit
 résultat. `staging` reste donc à jour automatiquement sans jamais dépendre d'une promotion —
 et le code (scripts/workflows) reste librement testable sur `staging` sans qu'un cron nocturne
 ne l'écrase, puisque seuls les fichiers de données sont touchés par ces jobs.
+
+**En cas d'échec** : `alert_failure.yml` ouvre une issue « Échec du workflow : … » (une seule à la
+fois par workflow, à fermer une fois la panne réglée). Une source vide ou anormale fait échouer le
+workflow sans modifier les données. GitHub n'active cette alerte que depuis `main`.
 
 Point d'attention pour les crons déclenchés par `schedule` : la variable `GITHUB_REF_NAME`
 vaut toujours la branche par défaut (`main`), même quand le job checkout `staging` via
@@ -149,6 +154,8 @@ Tout est **automatique**, aucune manipulation manuelle requise :
    - Génère `prices/cardmarket_prices.json` — prix actuels par carte et variante
    - Met à jour `prices/cardmarket_prices_history.json` — ajoute un snapshot daté (les anciens snapshots sont conservés)
    - Commite et pousse les fichiers générés
+
+Si un fichier Cardmarket est indisponible ou invalide, le workflow échoue et les prix restent inchangés.
 
 Les deux workflows peuvent aussi être relancés manuellement depuis l'onglet **Actions** du repo sur GitHub.
 
