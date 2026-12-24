@@ -36,7 +36,8 @@ swucardex-data/
     ├── sync_lang_packs.py               # Packs langue
     ├── fetch_cardmarket.py              # Téléchargement et contrôle des fichiers Cardmarket
     ├── compact_format.py                # Conversion vers les formats compacts (commun)
-    └── check_compact.py                 # Contrôle v3 / packs avant chaque commit des workflows
+    ├── check_compact.py                 # Contrôle v3 / packs avant chaque commit des workflows
+    └── push_data.sh                     # Push des workflows de données (rebase et nouvel essai)
 ```
 
 ---
@@ -55,6 +56,11 @@ chaque branche exécute le même script contre la même source externe et commit
 résultat. `staging` reste donc à jour automatiquement sans jamais dépendre d'une promotion —
 et le code (scripts/workflows) reste librement testable sur `staging` sans qu'un cron nocturne
 ne l'écrase, puisque seuls les fichiers de données sont touchés par ces jobs.
+
+**Pushs simultanés** : ces workflows poussent avec `scripts/push_data.sh` (rebase puis nouvel essai,
+3 au total, si un autre job a poussé entre-temps ; un conflit fait échouer le job sans rien pousser).
+Le groupe `concurrency` est propre à chaque workflow et à chaque branche : GitHub ne garde qu'un job
+en attente par groupe, un groupe commun annulerait donc des mises à jour sans alerte.
 
 **En cas d'échec** : `alert_failure.yml` ouvre une issue « Échec du workflow : … » (une seule à la
 fois par workflow, à fermer une fois la panne réglée). Une source vide ou anormale fait échouer le

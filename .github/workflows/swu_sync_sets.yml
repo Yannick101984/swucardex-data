@@ -14,6 +14,10 @@ jobs:
       contents: write
       issues: write
 
+    concurrency:
+      group: ${{ github.workflow }}-${{ matrix.branch }}
+      cancel-in-progress: false
+
     strategy:
       fail-fast: false
       matrix:
@@ -21,12 +25,12 @@ jobs:
 
     steps:
       - name: Checkout ${{ matrix.branch }}
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ matrix.branch }}
 
       - name: Setup Python 3.11
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.11"
 
@@ -55,7 +59,7 @@ jobs:
             echo "Aucun nouveau set — rien à commiter."
           else
             git commit -m "Auto [sync]: nouveau(x) set(s) SWU ajouté(s) [$(date '+%Y-%m-%d')] [skip ci]"
-            git push origin HEAD:${{ matrix.branch }}
+            bash scripts/push_data.sh ${{ matrix.branch }}
           fi
 
       # rotation.json est tenu à la main : un set qu'il ne classe pas ne compte pas

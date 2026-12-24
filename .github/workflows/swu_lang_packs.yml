@@ -46,19 +46,19 @@ jobs:
 
     steps:
       - name: Checkout main
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: main
           path: main
 
       - name: Checkout staging
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: staging
           path: staging
 
       - name: Setup Python 3.11
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.11"
 
@@ -106,6 +106,5 @@ jobs:
             fi
             git commit -m "Auto [lang]: format v3 et packs langue [$(date '+%Y-%m-%d')] [skip ci]"
             # Un workflow de prix a pu pousser pendant le scrape
-            git pull --rebase origin "$branch"
-            git push origin "HEAD:$branch"
+            bash "$GITHUB_WORKSPACE/staging/scripts/push_data.sh" "$branch"
           done

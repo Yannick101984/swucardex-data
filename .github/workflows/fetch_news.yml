@@ -16,6 +16,10 @@ jobs:
     permissions:
       contents: write
 
+    concurrency:
+      group: ${{ github.workflow }}-${{ matrix.branch }}
+      cancel-in-progress: false
+
     strategy:
       fail-fast: false
       matrix:
@@ -23,12 +27,12 @@ jobs:
 
     steps:
       - name: Checkout ${{ matrix.branch }}
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ matrix.branch }}
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.11"
 
@@ -41,6 +45,6 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add news.json
           git diff --cached --quiet && echo "Aucun changement." || (
-            git commit -m "Auto: news.json mis à jour [$(date '+%Y-%m-%d')]"
-            git push origin HEAD:${{ matrix.branch }}
+            git commit -m "Auto: news.json mis à jour [$(date '+%Y-%m-%d')] [skip ci]"
+            bash scripts/push_data.sh ${{ matrix.branch }}
           )

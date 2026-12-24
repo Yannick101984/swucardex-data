@@ -8,6 +8,10 @@ on:
       - "cardmarket/manual_mappings.json"  # déclenché aussi quand tu ajoutes un ID manuellement
   workflow_dispatch:  # permet de relancer manuellement depuis GitHub
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref_name }}
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -16,10 +20,13 @@ jobs:
 
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
+        with:
+          # Tête de branche : un job mis en attente repartirait sinon d'un ancien commit
+          ref: ${{ github.ref_name }}
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.11"
 
@@ -31,5 +38,5 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add prices/cardmarket_prices.json prices/cardmarket_prices_history.json cardmarket/manual_mappings.json
-          git diff --cached --quiet || git commit -m "Auto: prix Cardmarket mis à jour [$(date '+%Y-%m-%d')]"
-          git push
+          git diff --cached --quiet || git commit -m "Auto: prix Cardmarket mis à jour [$(date '+%Y-%m-%d')] [skip ci]"
+          bash scripts/push_data.sh "$GITHUB_REF_NAME"
