@@ -512,7 +512,13 @@
           }
         },
         "variantTypes": {
-          "data": []
+          "data": [
+            {
+              "attributes": {
+                "name": "Gift Box"
+              }
+            }
+          ]
         },
         "variantOf": {
           "data": null
@@ -1071,7 +1077,13 @@
           }
         },
         "variantTypes": {
-          "data": []
+          "data": [
+            {
+              "attributes": {
+                "name": "Gift Box"
+              }
+            }
+          ]
         },
         "variantOf": {
           "data": null

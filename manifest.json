@@ -126,7 +126,7 @@
     },
     {
       "id": "sec",
-      "dataVersion": 4,
+      "dataVersion": 5,
       "code": "SEC",
       "name": "Secrets du Pouvoir",
       "type": "main",
@@ -356,7 +356,7 @@
     },
     {
       "id": "g25",
-      "dataVersion": 3,
+      "dataVersion": 4,
       "code": "G25",
       "name": "2025 Gift Box",
       "type": "promo",
@@ -379,7 +379,7 @@
     },
     {
       "id": "p25",
-      "dataVersion": 4,
+      "dataVersion": 5,
       "code": "P25",
       "name": "2025 Promo",
       "type": "promo",
@@ -402,7 +402,7 @@
     },
     {
       "id": "p26",
-      "dataVersion": 10,
+      "dataVersion": 11,
       "code": "P26",
       "name": "2026 Promo",
       "type": "promo",
