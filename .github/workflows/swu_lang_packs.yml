@@ -105,6 +105,6 @@ jobs:
               continue
             fi
             git commit -m "Auto [lang]: format v3 et packs langue [$(date '+%Y-%m-%d')] [skip ci]"
-            # Un workflow de prix a pu pousser pendant le scrape
+            # Copie de staging pour les deux branches : main peut ne pas encore avoir le script
             bash "$GITHUB_WORKSPACE/staging/scripts/push_data.sh" "$branch"
           done

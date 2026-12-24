@@ -14,7 +14,6 @@ jobs:
 
     concurrency:
       group: ${{ github.workflow }}-${{ matrix.branch }}
-      cancel-in-progress: false
 
     strategy:
       fail-fast: false
