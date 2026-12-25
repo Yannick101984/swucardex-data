@@ -1873,14 +1873,6 @@
   },
   {
     "set_code": "SOR",
-    "en_name": "Sabine Wren, Explosives Artist",
-    "card_number": 405,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SOR",
     "en_name": "Fighters for Freedom",
     "card_number": 406,
     "variant_type": "Hyperspace",
@@ -2411,14 +2403,6 @@
     "set_code": "TWI",
     "en_name": "Manufactured Soldiers",
     "card_number": 373,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "TWI",
-    "en_name": "501st Liberator",
-    "card_number": 379,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
