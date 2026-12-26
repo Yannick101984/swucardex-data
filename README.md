@@ -38,9 +38,10 @@ Un changement sur `staging` ne se teste donc que dans l'app iOS Debug.
 | `cardmarket/manual_mappings.json` | Variantes sans prix, à relier à un produit Cardmarket | liste tenue par `generate_prices.py`, `idProduct` à la main | scripts |
 | `prices/cardmarket_prices.json` | Prix actuels par carte et variante | `generate_prices.py` | iOS, Android |
 | `prices/cardmarket_prices_history.json` | Historique des prix | `generate_prices.py` | iOS, Android |
-| `images/{set}/` | Leaders et bases remis en paysage (provisoire : SWUCardex#894, SWUCardexAndroid#421) | `landscape_images.py`, appelé par `sync_sets.py` | iOS, Android, par les URLs des cartes (toujours sur `staging`) |
+| `images/{set}/` | Leaders et bases remis en paysage (provisoire : SWUCardex#894, SWUCardexAndroid#421) et images absentes du nouveau CDN (#48) | `landscape_images.py`, appelé par `sync_sets.py` ; à la main pour #48 | iOS, Android, par les URLs des cartes (toujours sur `staging`) |
 
-Autres scripts : `payload_api.py` (accès à l'API officielle), `compact_format.py` et `check_compact.py`
+Autres scripts : `payload_api.py` (accès à l'API officielle), `migrate_cdn.py` et `check_cdn.py` (images des
+cartes), `compact_format.py` et `check_compact.py`
 (formats compacts), `push_data.sh` (push des workflows), `sync_main_to_staging.sh` et `data_paths.txt`
 (circuit de branches).
 
@@ -61,6 +62,7 @@ Horaires en UTC. GitHub peut lancer un cron avec plusieurs heures de retard.
 | `fetch_gamegenic.yml` | Met à jour le catalogue d'accessoires | lundi 02h30, manuel | `main` et `staging` |
 | `promote_staging.yml` | Promotion `staging` → `main` | manuel (taper « oui ») | `main` |
 | `sync_main_to_staging.yml` | Report `main` → `staging` | push sur `main` touchant `scripts/`, `.github/`, `rotation.json` ou `prebuilt_decks.json`, manuel | `staging` |
+| `check_cdn.yml` | Vérifie qu'un échantillon d'images de cartes répond | lundi 06h17, manuel | `main` |
 | `alert_failure.yml` | Ouvre une issue quand un workflow de données ou le report échoue | fin de ces workflows | `main` |
 | `add-to-project.yml` | Ajoute les nouvelles issues à la Roadmap | issue ouverte, rouverte ou transférée | aucune |
 
@@ -129,6 +131,36 @@ Puis :
 2. Ajouter l'entrée dans `manifest.json` en copiant celle d'un set existant (`dataURL` vers la bonne branche).
 3. Générer le v3 : `DATA_BRANCH=staging python3 scripts/sync_sets.py --mode v3` (ou `DATA_BRANCH=main`).
 4. Ouvrir une PR par branche, puis lancer `swu_lang_packs.yml` avec l'id du set.
+
+---
+
+## Images des cartes
+
+Les images viennent des CDN officiels, sauf celles de `images/` (voir plus bas) :
+
+| CDN | Cartes | Format |
+|---|---|---|
+| `cdn.starwarsunlimited.com` (ancien) | toutes celles d'avant le 13/12/2026 | png |
+| `cdn.svc.asmodee.net` (nouveau) | celles ajoutées depuis | png, vignettes 200 et 400 px en webp |
+
+L'ancien CDN peut fermer à tout moment (#48). `check_cdn.yml` le contrôle chaque semaine et un échec ouvre une issue.
+
+**Bascule vers le nouveau CDN** : dès que la 1.9 iOS ou Android est validée par un store, ou tout de suite si
+l'ancien CDN ferme. La 1.9 tourne les leaders et bases livrés en portrait (SWUCardex#894, SWUCardexAndroid#421) ;
+les versions plus anciennes les afficheront couchés, c'est accepté.
+
+1. Sur une branche tirée de `staging` : `DATA_BRANCH=staging python3 scripts/migrate_cdn.py --cache /tmp/cdn.json`
+   (`--dry-run` pour compter sans rien écrire). La lecture de l'API prend une quinzaine de minutes.
+2. `python3 scripts/check_compact.py` et `python3 scripts/check_cdn.py`, puis PR vers `staging` et test dans l'app iOS Debug.
+3. Même chose sur une branche tirée de `main`, avec `DATA_BRANCH=main` et le même fichier `--cache` (aucune requête).
+
+**Images hébergées** (`images/`, liste dans `scripts/hosted_images.json`, utilisées à partir de la bascule) : ce que
+le nouveau CDN n'a pas, soit les jetons, les versos de DJ (SEC), 8 traductions (SOR 1 participation, IBH en espagnol),
+les logos et illustrations de sets, et 6 unités JTL en paysage (Annihilator, Executor) qu'il livre couchées.
+Le reste n'est pas hébergé ici (SWUCardex#167) ; une sauvegarde privée complète existe hors du dépôt.
+
+Les apps acceptent les adresses complètes depuis le v3 : `CDN_PREFIX` ne change pas. Pour tester une image de
+l'ancien CDN, utiliser `curl` et non `requests`, qui réduit le `//` de l'adresse et reçoit un faux 403.
 
 ---
 
