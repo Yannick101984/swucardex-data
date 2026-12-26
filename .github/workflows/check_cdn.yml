@@ -1,0 +1,30 @@
+name: SWU - Contrôle des images des cartes
+
+# Vérifie chaque semaine qu'un échantillon d'images de cartes répond (swucardex-data#48).
+# Un échec ouvre une issue (alert_failure.yml).
+
+on:
+  schedule:
+    # Lundi à 6h17 UTC
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+
+      - name: Contrôler un échantillon d'images
+        run: python3 scripts/check_cdn.py
