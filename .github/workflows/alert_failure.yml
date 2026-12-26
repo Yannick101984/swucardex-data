@@ -16,6 +16,7 @@ on:
       - "Récupérer catalogue + price_guide Cardmarket"
       - "Générer cardmarket_prices.json"
       - "SWU — Report main → staging"
+      - "SWU - Contrôle des images des cartes"
     types: [completed]
 
 concurrency:
