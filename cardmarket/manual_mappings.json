@@ -1705,6 +1705,14 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "Repair",
+    "card_number": 339,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "It Binds All Things",
     "card_number": 340,
     "variant_type": "Hyperspace",
@@ -1715,6 +1723,14 @@
     "set_code": "SOR",
     "en_name": "Vanquish",
     "card_number": 343,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "General Tagge, Concerned Commander",
+    "card_number": 345,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1753,8 +1769,32 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "Gladiator Star Destroyer",
+    "card_number": 350,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Relentless, Konstantine's Folly",
+    "card_number": 353,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "Devastator, Inescapable",
     "card_number": 354,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "The Emperor's Legion",
+    "card_number": 355,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1771,6 +1811,30 @@
     "set_code": "SOR",
     "en_name": "Battlefield Marine",
     "card_number": 359,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Mon Mothma, Voice Of The Rebellion",
+    "card_number": 360,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Admiral Ackbar, Brilliant Strategist",
+    "card_number": 361,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Rebel Assault",
+    "card_number": 367,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -2403,6 +2467,14 @@
     "set_code": "TWI",
     "en_name": "Manufactured Soldiers",
     "card_number": 373,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
+    "en_name": "Coruscant Guard",
+    "card_number": 377,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
