@@ -873,14 +873,6 @@
   },
   {
     "set_code": "SHD",
-    "en_name": "The Client, Dictated by Discretion",
-    "card_number": 308,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SHD",
     "en_name": "Village Protectors",
     "card_number": 319,
     "variant_type": "Hyperspace",
@@ -1225,14 +1217,6 @@
   },
   {
     "set_code": "SHD",
-    "en_name": "Vambrace Flamethrower",
-    "card_number": 446,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SHD",
     "en_name": "Daring Raid",
     "card_number": 447,
     "variant_type": "Hyperspace",
@@ -1323,14 +1307,6 @@
     "set_code": "SHD",
     "en_name": "Enticing Reward",
     "card_number": 490,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SHD",
-    "en_name": "Unrefusable Offer",
-    "card_number": 493,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1729,6 +1705,14 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "Admiral Piett, Captain of the Executor",
+    "card_number": 344,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "General Tagge, Concerned Commander",
     "card_number": 345,
     "variant_type": "Hyperspace",
@@ -1905,6 +1889,14 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "First Legion Snowtrooper",
+    "card_number": 394,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "Seventh Sister, Implacable Inquisitor",
     "card_number": 397,
     "variant_type": "Hyperspace",
@@ -1985,6 +1977,14 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "No Good to Me Dead",
+    "card_number": 449,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "Spark of Rebellion",
     "card_number": 462,
     "variant_type": "Hyperspace",
@@ -2035,6 +2035,14 @@
     "set_code": "SOR",
     "en_name": "Surprise Strike",
     "card_number": 482,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "Snowtrooper Lieutenant",
+    "card_number": 488,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
