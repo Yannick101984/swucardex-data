@@ -250,6 +250,7 @@ Listes des decks préconstruits officiels (starters deux joueurs, Spotlight Deck
 - Les decks utilisent le format JSON de SWUDB : `leader`, `secondleader` (Twin Suns uniquement), `base`, `deck` et `sideboard`, avec des identifiants `SET_NNN` (le numéro de nos `sets/*.json`, sur 3 chiffres).
 - Une carte réimprimée peut garder l'identifiant de son set d'origine. Une même carte sous plusieurs numéros (IBH : un numéro par exemplaire) n'a qu'une entrée, avec le total des exemplaires.
 - Un deck fait 50 cartes (80 en Twin Suns), leader(s) et base non compris. Il faut au plus 3 exemplaires par carte (1 en Twin Suns).
+- `accessoryId` (facultatif) : `id` du produit scellé de `accessories/catalogue.json` qui contient le deck. Les deux decks d'un starter ont le même. Il est absent si le produit n'est pas dans les accessoires. L'app s'en sert pour proposer d'ajouter le deck quand on coche le produit (SWUCardex#807).
 - `sources` indique d'où vient la liste. Les images officielles des articles starwarsunlimited.com font foi. Attention, sur ces images, les cartes JTL marquées * ont un numéro supérieur de 2 à celui de nos données : il faut les retrouver par leur nom.
 - Il faut mettre à jour `lastUpdated` à chaque modification : l'app garde la version la plus récente entre son cache et le fichier fourni avec l'app.
 
