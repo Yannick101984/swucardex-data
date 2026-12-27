@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-27",
   "products": [
     {
       "id": "ic27-starter",
@@ -105,6 +105,7 @@
         {
           "id": "hmw-tarkin",
           "name": "Grand Moff Tarkin",
+          "accessoryId": "hmw_sealed_spotlight-deck_grand-moff-tarkin",
           "leader": { "id": "HMW_004", "count": 1 },
           "base": { "id": "SEC_022", "count": 1 },
           "deck": [
@@ -143,6 +144,7 @@
         {
           "id": "hmw-chewbacca",
           "name": "Chewbacca",
+          "accessoryId": "hmw_sealed_spotlight-deck_chewbacca",
           "leader": { "id": "HMW_009", "count": 1 },
           "base": { "id": "HMW_029", "count": 1 },
           "deck": [
@@ -190,6 +192,7 @@
         {
           "id": "ash-luke",
           "name": "Luke Skywalker",
+          "accessoryId": "ash_sealed_spotlight-deck_luke-skywalker",
           "leader": { "id": "ASH_005", "count": 1 },
           "base": { "id": "ASH_024", "count": 1 },
           "deck": [
@@ -226,6 +229,7 @@
         {
           "id": "ash-palpatine",
           "name": "Empereur Palpatine",
+          "accessoryId": "ash_sealed_spotlight-deck_emperor-palpatine",
           "leader": { "id": "ASH_015", "count": 1 },
           "base": { "id": "ASH_021", "count": 1 },
           "deck": [
@@ -650,6 +654,7 @@
         {
           "id": "law-leia",
           "name": "Leia Organa",
+          "accessoryId": "law_sealed_spotlight-deck_leia-organa",
           "leader": { "id": "LAW_010", "count": 1 },
           "base": { "id": "LAW_020", "count": 1 },
           "deck": [
@@ -685,6 +690,7 @@
         {
           "id": "law-jabba",
           "name": "Jabba le Hutt",
+          "accessoryId": "law_sealed_spotlight-deck_jabba-the-hutt",
           "leader": { "id": "LAW_015", "count": 1 },
           "base": { "id": "LAW_023", "count": 1 },
           "deck": [
@@ -728,6 +734,7 @@
         {
           "id": "sec-palpatine",
           "name": "Chancelier Palpatine",
+          "accessoryId": "sec_sealed_spotlight-deck_chancellor-palpatine",
           "leader": { "id": "SEC_001", "count": 1 },
           "base": { "id": "SEC_022", "count": 1 },
           "deck": [
@@ -767,6 +774,7 @@
         {
           "id": "sec-padme",
           "name": "Padmé Amidala",
+          "accessoryId": "sec_sealed_spotlight-deck_padme-amidala",
           "leader": { "id": "SEC_016", "count": 1 },
           "base": { "id": "SEC_022", "count": 1 },
           "deck": [
@@ -894,6 +902,7 @@
         {
           "id": "lof-maul",
           "name": "Dark Maul",
+          "accessoryId": "lof_sealed_spotlight-deck_darth-maul",
           "leader": { "id": "LOF_009", "count": 1 },
           "base": { "id": "LOF_021", "count": 1 },
           "deck": [
@@ -930,6 +939,7 @@
         {
           "id": "lof-qui-gon",
           "name": "Qui-Gon Jinn",
+          "accessoryId": "lof_sealed_spotlight-deck_qui-gon-jinn",
           "leader": { "id": "LOF_016", "count": 1 },
           "base": { "id": "LOF_023", "count": 1 },
           "deck": [
@@ -975,6 +985,7 @@
         {
           "id": "jtl-boba",
           "name": "Boba Fett",
+          "accessoryId": "jtl_sealed_spotlight-deck_boba-fett",
           "leader": { "id": "JTL_009", "count": 1 },
           "base": { "id": "SHD_026", "count": 1 },
           "deck": [
@@ -1011,6 +1022,7 @@
         {
           "id": "jtl-han",
           "name": "Han Solo",
+          "accessoryId": "jtl_sealed_spotlight-deck_han-solo",
           "leader": { "id": "JTL_017", "count": 1 },
           "base": { "id": "SOR_024", "count": 1 },
           "deck": [
@@ -1057,6 +1069,7 @@
         {
           "id": "twi-ahsoka",
           "name": "Ahsoka Tano",
+          "accessoryId": "twi_sealed_two-player-starter",
           "leader": { "id": "TWI_011", "count": 1 },
           "base": { "id": "TWI_024", "count": 1 },
           "deck": [
@@ -1099,6 +1112,7 @@
         {
           "id": "twi-grievous",
           "name": "Général Grievous",
+          "accessoryId": "twi_sealed_two-player-starter",
           "leader": { "id": "TWI_015", "count": 1 },
           "base": { "id": "TWI_023", "count": 1 },
           "deck": [
@@ -1149,6 +1163,7 @@
         {
           "id": "shd-mandalorian",
           "name": "Le Mandalorien",
+          "accessoryId": "shd_sealed_two-player-starter",
           "leader": { "id": "SHD_018", "count": 1 },
           "base": { "id": "SHD_020", "count": 1 },
           "deck": [
@@ -1190,6 +1205,7 @@
         {
           "id": "shd-gideon",
           "name": "Moff Gideon",
+          "accessoryId": "shd_sealed_two-player-starter",
           "leader": { "id": "SHD_007", "count": 1 },
           "base": { "id": "SHD_019", "count": 1 },
           "deck": [
@@ -1237,6 +1253,7 @@
         {
           "id": "sor-luke",
           "name": "Luke Skywalker",
+          "accessoryId": "sor_sealed_two-player-starter",
           "leader": { "id": "SOR_005", "count": 1 },
           "base": { "id": "SOR_029", "count": 1 },
           "deck": [
@@ -1279,6 +1296,7 @@
         {
           "id": "sor-vador",
           "name": "Dark Vador",
+          "accessoryId": "sor_sealed_two-player-starter",
           "leader": { "id": "SOR_010", "count": 1 },
           "base": { "id": "SOR_023", "count": 1 },
           "deck": [
