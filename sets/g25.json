@@ -37,109 +37,16 @@
         "upgradePower": null,
         "artFront": {
           "data": {
-            "id": 45386,
             "attributes": {
-              "name": "G25090002EN_Darth_Sidious.png",
-              "alternativeText": null,
-              "caption": null,
-              "width": 718,
-              "height": 1000,
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002_SWHA023_SBVUZ_Darth Sidious_EN-1.png",
               "formats": {
                 "card": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//card_G25090002_EN_Darth_Sidious_9c593bf212.png",
-                  "hash": "card_G25090002_EN_Darth_Sidious_9c593bf212",
-                  "mime": "image/png",
-                  "name": "card_G25090002EN_Darth_Sidious.png",
-                  "path": null,
-                  "size": 320.98,
-                  "width": 287,
-                  "height": 400,
-                  "sizeInBytes": 320979
-                },
-                "small": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//small_G25090002_EN_Darth_Sidious_9c593bf212.png",
-                  "hash": "small_G25090002_EN_Darth_Sidious_9c593bf212",
-                  "mime": "image/png",
-                  "name": "small_G25090002EN_Darth_Sidious.png",
-                  "path": null,
-                  "size": 495.94,
-                  "width": 359,
-                  "height": 500,
-                  "sizeInBytes": 495940
-                },
-                "medium": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//medium_G25090002_EN_Darth_Sidious_9c593bf212.png",
-                  "hash": "medium_G25090002_EN_Darth_Sidious_9c593bf212",
-                  "mime": "image/png",
-                  "name": "medium_G25090002EN_Darth_Sidious.png",
-                  "path": null,
-                  "size": 962.25,
-                  "width": 503,
-                  "height": 700,
-                  "sizeInBytes": 962249
-                },
-                "xsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xsmall_G25090002_EN_Darth_Sidious_9c593bf212.png",
-                  "hash": "xsmall_G25090002_EN_Darth_Sidious_9c593bf212",
-                  "mime": "image/png",
-                  "name": "xsmall_G25090002EN_Darth_Sidious.png",
-                  "path": null,
-                  "size": 182.8,
-                  "width": 215,
-                  "height": 300,
-                  "sizeInBytes": 182798
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002_SWHA023_SBVUZ_Darth Sidious_EN-1-400x557.webp"
                 },
                 "xxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxsmall_G25090002_EN_Darth_Sidious_9c593bf212.png",
-                  "hash": "xxsmall_G25090002_EN_Darth_Sidious_9c593bf212",
-                  "mime": "image/png",
-                  "name": "xxsmall_G25090002EN_Darth_Sidious.png",
-                  "path": null,
-                  "size": 85.01,
-                  "width": 144,
-                  "height": 200,
-                  "sizeInBytes": 85005
-                },
-                "xxxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxxsmall_G25090002_EN_Darth_Sidious_9c593bf212.png",
-                  "hash": "xxxsmall_G25090002_EN_Darth_Sidious_9c593bf212",
-                  "mime": "image/png",
-                  "name": "xxxsmall_G25090002EN_Darth_Sidious.png",
-                  "path": null,
-                  "size": 49.34,
-                  "width": 108,
-                  "height": 150,
-                  "sizeInBytes": 49335
-                },
-                "thumbnail": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//thumbnail_G25090002_EN_Darth_Sidious_9c593bf212.png",
-                  "hash": "thumbnail_G25090002_EN_Darth_Sidious_9c593bf212",
-                  "mime": "image/png",
-                  "name": "thumbnail_G25090002EN_Darth_Sidious.png",
-                  "path": null,
-                  "size": 52.88,
-                  "width": 112,
-                  "height": 156,
-                  "sizeInBytes": 52880
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002_SWHA023_SBVUZ_Darth Sidious_EN-1-200x279.webp"
                 }
-              },
-              "hash": "G25090002_EN_Darth_Sidious_9c593bf212",
-              "ext": ".png",
-              "mime": "image/png",
-              "size": 455.56,
-              "url": "https://cdn.starwarsunlimited.com//G25090002_EN_Darth_Sidious_9c593bf212.png",
-              "previewUrl": null,
-              "provider": "aws-s3",
-              "provider_metadata": null,
-              "createdAt": "2025-12-04T18:42:45.915Z",
-              "updatedAt": "2025-12-04T18:42:45.915Z"
+              }
             }
           }
         },
@@ -602,109 +509,16 @@
         "upgradePower": null,
         "artFront": {
           "data": {
-            "id": 45387,
             "attributes": {
-              "name": "G25090003EN_Obi-Wan_Kenobi.png",
-              "alternativeText": null,
-              "caption": null,
-              "width": 718,
-              "height": 1000,
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003_SWHA023_SGHUZ_Obi Wan Kenobi_EN-1.png",
               "formats": {
                 "card": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//card_G25090003_EN_Obi_Wan_Kenobi_363ae5ae2d.png",
-                  "hash": "card_G25090003_EN_Obi_Wan_Kenobi_363ae5ae2d",
-                  "mime": "image/png",
-                  "name": "card_G25090003EN_Obi-Wan_Kenobi.png",
-                  "path": null,
-                  "size": 331.28,
-                  "width": 287,
-                  "height": 400,
-                  "sizeInBytes": 331281
-                },
-                "small": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//small_G25090003_EN_Obi_Wan_Kenobi_363ae5ae2d.png",
-                  "hash": "small_G25090003_EN_Obi_Wan_Kenobi_363ae5ae2d",
-                  "mime": "image/png",
-                  "name": "small_G25090003EN_Obi-Wan_Kenobi.png",
-                  "path": null,
-                  "size": 506.78,
-                  "width": 359,
-                  "height": 500,
-                  "sizeInBytes": 506779
-                },
-                "medium": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//medium_G25090003_EN_Obi_Wan_Kenobi_363ae5ae2d.png",
-                  "hash": "medium_G25090003_EN_Obi_Wan_Kenobi_363ae5ae2d",
-                  "mime": "image/png",
-                  "name": "medium_G25090003EN_Obi-Wan_Kenobi.png",
-                  "path": null,
-                  "size": 972.15,
-                  "width": 503,
-                  "height": 700,
-                  "sizeInBytes": 972149
-                },
-                "xsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xsmall_G25090003_EN_Obi_Wan_Kenobi_363ae5ae2d.png",
-                  "hash": "xsmall_G25090003_EN_Obi_Wan_Kenobi_363ae5ae2d",
-                  "mime": "image/png",
-                  "name": "xsmall_G25090003EN_Obi-Wan_Kenobi.png",
-                  "path": null,
-                  "size": 191.18,
-                  "width": 215,
-                  "height": 300,
-                  "sizeInBytes": 191177
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003_SWHA023_SGHUZ_Obi Wan Kenobi_EN-1-400x557.webp"
                 },
                 "xxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxsmall_G25090003_EN_Obi_Wan_Kenobi_363ae5ae2d.png",
-                  "hash": "xxsmall_G25090003_EN_Obi_Wan_Kenobi_363ae5ae2d",
-                  "mime": "image/png",
-                  "name": "xxsmall_G25090003EN_Obi-Wan_Kenobi.png",
-                  "path": null,
-                  "size": 88.79,
-                  "width": 144,
-                  "height": 200,
-                  "sizeInBytes": 88789
-                },
-                "xxxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxxsmall_G25090003_EN_Obi_Wan_Kenobi_363ae5ae2d.png",
-                  "hash": "xxxsmall_G25090003_EN_Obi_Wan_Kenobi_363ae5ae2d",
-                  "mime": "image/png",
-                  "name": "xxxsmall_G25090003EN_Obi-Wan_Kenobi.png",
-                  "path": null,
-                  "size": 51.35,
-                  "width": 108,
-                  "height": 150,
-                  "sizeInBytes": 51351
-                },
-                "thumbnail": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//thumbnail_G25090003_EN_Obi_Wan_Kenobi_363ae5ae2d.png",
-                  "hash": "thumbnail_G25090003_EN_Obi_Wan_Kenobi_363ae5ae2d",
-                  "mime": "image/png",
-                  "name": "thumbnail_G25090003EN_Obi-Wan_Kenobi.png",
-                  "path": null,
-                  "size": 135.9,
-                  "width": 180,
-                  "height": 250,
-                  "sizeInBytes": 135899
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003_SWHA023_SGHUZ_Obi Wan Kenobi_EN-1-200x279.webp"
                 }
-              },
-              "hash": "G25090003_EN_Obi_Wan_Kenobi_363ae5ae2d",
-              "ext": ".png",
-              "mime": "image/png",
-              "size": 438.8,
-              "url": "https://cdn.starwarsunlimited.com//G25090003_EN_Obi_Wan_Kenobi_363ae5ae2d.png",
-              "previewUrl": null,
-              "provider": "aws-s3",
-              "provider_metadata": null,
-              "createdAt": "2025-12-04T18:42:48.571Z",
-              "updatedAt": "2025-12-04T18:42:48.571Z"
+              }
             }
           }
         },
