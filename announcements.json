@@ -1,5 +1,15 @@
 [
   {
+    "id": "ann-v1.9.0-update",
+    "title": "v1.9.0 disponible !",
+    "detail": "Nouveautés 1.9.0 :\n• Cartes en plusieurs langues : possède une carte en français, anglais, allemand, espagnol ou italien, avec une quantité par langue\n• Filtre par langue dans chaque set\n• Packs langue : installe l'allemand, l'espagnol et l'italien depuis les Paramètres\n• Scanner : la carte est ajoutée dans la langue imprimée dessus\n• Export et import : la langue de chaque carte est conservée\n• Scanner : modes en texte (Manuel, Auto, Vérif.), à changer d'un glissement\n• Recherche : les cartes trouvées par leur nom passent en premier\n• Scanner : moins de cartes refusées à tort ou confondues\n\n👉 Touchez « En savoir plus » ci-dessous pour mettre à jour l'application sur l'App Store.",
+    "color": "#1C7C54",
+    "url": "https://apps.apple.com/fr/app/swu-cardex/id6762050359",
+    "imageURL": null,
+    "date": "2026-12-30",
+    "changes": null
+  },
+  {
     "id": "ann-1798109106",
     "title": "Nouvelles cartes ajoutées - SOR, SHD, TWI",
     "detail": "Nouvelles cartes :\n- SOR 1 - Infanterie de Marine (Weekly Play)\n- SOR 1 - Darth Vader (Prerelease Judge)\n- SOR 2 - Luke Skywalker (Prerelease Judge)\n- SOR 12 - Réapprovisionnement (Weekly Play)\n- SOR 279 - Cassian Andor (Hyperspace)\n- SOR 285 - Complexe de Sécurité (Hyperspace)\n- SOR 288 - Laboratoire de Conversion d'Énergie (Hyperspace)\n- SOR 339 - Réparation (Hyperspace)\n- SOR 344 - Amiral Piett (Hyperspace)\n- SOR 364 - Wedge Antilles (Hyperspace)\n- SOR 398 - Raider Impitoyable (Hyperspace)\n- SHD 100 - Cohorte des Modifiés (Standard Foil)\n- SHD 184 - Bazine Netal (Standard Foil)\n- SHD 370 - Wing de Patrouille d'Adelphi (Hyperspace Foil)\n- TWI 2 - Tranquility (PQ Top 8)",
