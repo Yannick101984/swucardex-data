@@ -37,80 +37,16 @@
         "upgradePower": 3,
         "artFront": {
           "data": {
-            "id": 36531,
             "attributes": {
-              "name": "C25080001EN_L337.png",
-              "alternativeText": null,
-              "caption": null,
-              "width": 300,
-              "height": 419,
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001_SWHA008_RBHUZ_L3 37_EN-1.png",
               "formats": {
                 "card": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//card_C25080001_EN_L337_e9302ba0aa.png",
-                  "hash": "card_C25080001_EN_L337_e9302ba0aa",
-                  "mime": "image/png",
-                  "name": "card_C25080001EN_L337.png",
-                  "path": null,
-                  "size": 166.91,
-                  "width": 286,
-                  "height": 400
-                },
-                "xsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xsmall_C25080001_EN_L337_e9302ba0aa.png",
-                  "hash": "xsmall_C25080001_EN_L337_e9302ba0aa",
-                  "mime": "image/png",
-                  "name": "xsmall_C25080001EN_L337.png",
-                  "path": null,
-                  "size": 102.29,
-                  "width": 215,
-                  "height": 300
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001_SWHA008_RBHUZ_L3 37_EN-1-400x559.webp"
                 },
                 "xxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxsmall_C25080001_EN_L337_e9302ba0aa.png",
-                  "hash": "xxsmall_C25080001_EN_L337_e9302ba0aa",
-                  "mime": "image/png",
-                  "name": "xxsmall_C25080001EN_L337.png",
-                  "path": null,
-                  "size": 52.64,
-                  "width": 143,
-                  "height": 200
-                },
-                "xxxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxxsmall_C25080001_EN_L337_e9302ba0aa.png",
-                  "hash": "xxxsmall_C25080001_EN_L337_e9302ba0aa",
-                  "mime": "image/png",
-                  "name": "xxxsmall_C25080001EN_L337.png",
-                  "path": null,
-                  "size": 32.5,
-                  "width": 107,
-                  "height": 150
-                },
-                "thumbnail": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//thumbnail_C25080001_EN_L337_e9302ba0aa.png",
-                  "hash": "thumbnail_C25080001_EN_L337_e9302ba0aa",
-                  "mime": "image/png",
-                  "name": "thumbnail_C25080001EN_L337.png",
-                  "path": null,
-                  "size": 76.08,
-                  "width": 179,
-                  "height": 250
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001_SWHA008_RBHUZ_L3 37_EN-1-200x279.webp"
                 }
-              },
-              "hash": "C25080001_EN_L337_e9302ba0aa",
-              "ext": ".png",
-              "mime": "image/png",
-              "size": 46.4,
-              "url": "https://cdn.starwarsunlimited.com//C25080001_EN_L337_e9302ba0aa.png",
-              "previewUrl": null,
-              "provider": "aws-s3",
-              "provider_metadata": null,
-              "createdAt": "2025-04-25T15:55:38.151Z",
-              "updatedAt": "2025-04-25T15:55:38.151Z"
+              }
             }
           }
         },
@@ -602,80 +538,16 @@
         "upgradePower": 1,
         "artFront": {
           "data": {
-            "id": 36532,
             "attributes": {
-              "name": "C25080002EN_BB8.png",
-              "alternativeText": null,
-              "caption": null,
-              "width": 300,
-              "height": 419,
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002_SWHA008_URHUZ_BB 8_EN-1.png",
               "formats": {
                 "card": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//card_C25080002_EN_BB_8_228559782a.png",
-                  "hash": "card_C25080002_EN_BB_8_228559782a",
-                  "mime": "image/png",
-                  "name": "card_C25080002EN_BB8.png",
-                  "path": null,
-                  "size": 154,
-                  "width": 286,
-                  "height": 400
-                },
-                "xsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xsmall_C25080002_EN_BB_8_228559782a.png",
-                  "hash": "xsmall_C25080002_EN_BB_8_228559782a",
-                  "mime": "image/png",
-                  "name": "xsmall_C25080002EN_BB8.png",
-                  "path": null,
-                  "size": 96.81,
-                  "width": 215,
-                  "height": 300
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002_SWHA008_URHUZ_BB 8_EN-1-400x559.webp"
                 },
                 "xxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxsmall_C25080002_EN_BB_8_228559782a.png",
-                  "hash": "xxsmall_C25080002_EN_BB_8_228559782a",
-                  "mime": "image/png",
-                  "name": "xxsmall_C25080002EN_BB8.png",
-                  "path": null,
-                  "size": 51.75,
-                  "width": 143,
-                  "height": 200
-                },
-                "xxxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxxsmall_C25080002_EN_BB_8_228559782a.png",
-                  "hash": "xxxsmall_C25080002_EN_BB_8_228559782a",
-                  "mime": "image/png",
-                  "name": "xxxsmall_C25080002EN_BB8.png",
-                  "path": null,
-                  "size": 32.77,
-                  "width": 107,
-                  "height": 150
-                },
-                "thumbnail": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//thumbnail_C25080002_EN_BB_8_228559782a.png",
-                  "hash": "thumbnail_C25080002_EN_BB_8_228559782a",
-                  "mime": "image/png",
-                  "name": "thumbnail_C25080002EN_BB8.png",
-                  "path": null,
-                  "size": 72.99,
-                  "width": 179,
-                  "height": 250
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002_SWHA008_URHUZ_BB 8_EN-1-200x279.webp"
                 }
-              },
-              "hash": "C25080002_EN_BB_8_228559782a",
-              "ext": ".png",
-              "mime": "image/png",
-              "size": 42.83,
-              "url": "https://cdn.starwarsunlimited.com//C25080002_EN_BB_8_228559782a.png",
-              "previewUrl": null,
-              "provider": "aws-s3",
-              "provider_metadata": null,
-              "createdAt": "2025-04-25T15:55:39.103Z",
-              "updatedAt": "2025-04-25T15:55:39.103Z"
+              }
             }
           }
         },
@@ -1167,80 +1039,16 @@
         "upgradePower": 1,
         "artFront": {
           "data": {
-            "id": 36528,
             "attributes": {
-              "name": "C25080003EN_R2D2.png",
-              "alternativeText": null,
-              "caption": null,
-              "width": 300,
-              "height": 419,
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003_SWHA008_UHXUZ_R2 D2_EN-1.png",
               "formats": {
                 "card": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//card_C25080003_EN_R2_D2_56f3eb1550.png",
-                  "hash": "card_C25080003_EN_R2_D2_56f3eb1550",
-                  "mime": "image/png",
-                  "name": "card_C25080003EN_R2D2.png",
-                  "path": null,
-                  "size": 154.66,
-                  "width": 286,
-                  "height": 400
-                },
-                "xsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xsmall_C25080003_EN_R2_D2_56f3eb1550.png",
-                  "hash": "xsmall_C25080003_EN_R2_D2_56f3eb1550",
-                  "mime": "image/png",
-                  "name": "xsmall_C25080003EN_R2D2.png",
-                  "path": null,
-                  "size": 97.74,
-                  "width": 215,
-                  "height": 300
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003_SWHA008_UHXUZ_R2 D2_EN-1-400x559.webp"
                 },
                 "xxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxsmall_C25080003_EN_R2_D2_56f3eb1550.png",
-                  "hash": "xxsmall_C25080003_EN_R2_D2_56f3eb1550",
-                  "mime": "image/png",
-                  "name": "xxsmall_C25080003EN_R2D2.png",
-                  "path": null,
-                  "size": 51.96,
-                  "width": 143,
-                  "height": 200
-                },
-                "xxxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxxsmall_C25080003_EN_R2_D2_56f3eb1550.png",
-                  "hash": "xxxsmall_C25080003_EN_R2_D2_56f3eb1550",
-                  "mime": "image/png",
-                  "name": "xxxsmall_C25080003EN_R2D2.png",
-                  "path": null,
-                  "size": 32.77,
-                  "width": 107,
-                  "height": 150
-                },
-                "thumbnail": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//thumbnail_C25080003_EN_R2_D2_56f3eb1550.png",
-                  "hash": "thumbnail_C25080003_EN_R2_D2_56f3eb1550",
-                  "mime": "image/png",
-                  "name": "thumbnail_C25080003EN_R2D2.png",
-                  "path": null,
-                  "size": 73.73,
-                  "width": 179,
-                  "height": 250
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003_SWHA008_UHXUZ_R2 D2_EN-1-200x279.webp"
                 }
-              },
-              "hash": "C25080003_EN_R2_D2_56f3eb1550",
-              "ext": ".png",
-              "mime": "image/png",
-              "size": 39.13,
-              "url": "https://cdn.starwarsunlimited.com//C25080003_EN_R2_D2_56f3eb1550.png",
-              "previewUrl": null,
-              "provider": "aws-s3",
-              "provider_metadata": null,
-              "createdAt": "2025-04-25T15:55:35.382Z",
-              "updatedAt": "2025-04-25T15:55:35.382Z"
+              }
             }
           }
         },
@@ -1718,80 +1526,16 @@
         "upgradePower": null,
         "artFront": {
           "data": {
-            "id": 36530,
             "attributes": {
-              "name": "C25080004EN_BD1.png",
-              "alternativeText": null,
-              "caption": null,
-              "width": 300,
-              "height": 419,
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0004_SWHA008_UYHUZ_BD 1_EN-1.png",
               "formats": {
                 "card": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//card_C25080004_EN_BD_1_1816476eed.png",
-                  "hash": "card_C25080004_EN_BD_1_1816476eed",
-                  "mime": "image/png",
-                  "name": "card_C25080004EN_BD1.png",
-                  "path": null,
-                  "size": 139.35,
-                  "width": 286,
-                  "height": 400
-                },
-                "xsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xsmall_C25080004_EN_BD_1_1816476eed.png",
-                  "hash": "xsmall_C25080004_EN_BD_1_1816476eed",
-                  "mime": "image/png",
-                  "name": "xsmall_C25080004EN_BD1.png",
-                  "path": null,
-                  "size": 87.86,
-                  "width": 215,
-                  "height": 300
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0004_SWHA008_UYHUZ_BD 1_EN-1-400x559.webp"
                 },
                 "xxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxsmall_C25080004_EN_BD_1_1816476eed.png",
-                  "hash": "xxsmall_C25080004_EN_BD_1_1816476eed",
-                  "mime": "image/png",
-                  "name": "xxsmall_C25080004EN_BD1.png",
-                  "path": null,
-                  "size": 46.96,
-                  "width": 143,
-                  "height": 200
-                },
-                "xxxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxxsmall_C25080004_EN_BD_1_1816476eed.png",
-                  "hash": "xxxsmall_C25080004_EN_BD_1_1816476eed",
-                  "mime": "image/png",
-                  "name": "xxxsmall_C25080004EN_BD1.png",
-                  "path": null,
-                  "size": 30.15,
-                  "width": 107,
-                  "height": 150
-                },
-                "thumbnail": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//thumbnail_C25080004_EN_BD_1_1816476eed.png",
-                  "hash": "thumbnail_C25080004_EN_BD_1_1816476eed",
-                  "mime": "image/png",
-                  "name": "thumbnail_C25080004EN_BD1.png",
-                  "path": null,
-                  "size": 66.41,
-                  "width": 179,
-                  "height": 250
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0004_SWHA008_UYHUZ_BD 1_EN-1-200x279.webp"
                 }
-              },
-              "hash": "C25080004_EN_BD_1_1816476eed",
-              "ext": ".png",
-              "mime": "image/png",
-              "size": 38.69,
-              "url": "https://cdn.starwarsunlimited.com//C25080004_EN_BD_1_1816476eed.png",
-              "previewUrl": null,
-              "provider": "aws-s3",
-              "provider_metadata": null,
-              "createdAt": "2025-04-25T15:55:37.332Z",
-              "updatedAt": "2025-04-25T15:55:37.332Z"
+              }
             }
           }
         },
@@ -2283,80 +2027,16 @@
         "upgradePower": null,
         "artFront": {
           "data": {
-            "id": 36529,
             "attributes": {
-              "name": "C25080005EN_C3P0.png",
-              "alternativeText": null,
-              "caption": null,
-              "width": 300,
-              "height": 419,
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0005_SWHA008_SGHUZ_C 3PO_EN-1.png",
               "formats": {
                 "card": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//card_C25080005_EN_C3_P0_795050b390.png",
-                  "hash": "card_C25080005_EN_C3_P0_795050b390",
-                  "mime": "image/png",
-                  "name": "card_C25080005EN_C3P0.png",
-                  "path": null,
-                  "size": 167.19,
-                  "width": 286,
-                  "height": 400
-                },
-                "xsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xsmall_C25080005_EN_C3_P0_795050b390.png",
-                  "hash": "xsmall_C25080005_EN_C3_P0_795050b390",
-                  "mime": "image/png",
-                  "name": "xsmall_C25080005EN_C3P0.png",
-                  "path": null,
-                  "size": 100.05,
-                  "width": 215,
-                  "height": 300
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0005_SWHA008_SGHUZ_C 3PO_EN-1-400x559.webp"
                 },
                 "xxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxsmall_C25080005_EN_C3_P0_795050b390.png",
-                  "hash": "xxsmall_C25080005_EN_C3_P0_795050b390",
-                  "mime": "image/png",
-                  "name": "xxsmall_C25080005EN_C3P0.png",
-                  "path": null,
-                  "size": 49.72,
-                  "width": 143,
-                  "height": 200
-                },
-                "xxxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxxsmall_C25080005_EN_C3_P0_795050b390.png",
-                  "hash": "xxxsmall_C25080005_EN_C3_P0_795050b390",
-                  "mime": "image/png",
-                  "name": "xxxsmall_C25080005EN_C3P0.png",
-                  "path": null,
-                  "size": 30.77,
-                  "width": 107,
-                  "height": 150
-                },
-                "thumbnail": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//thumbnail_C25080005_EN_C3_P0_795050b390.png",
-                  "hash": "thumbnail_C25080005_EN_C3_P0_795050b390",
-                  "mime": "image/png",
-                  "name": "thumbnail_C25080005EN_C3P0.png",
-                  "path": null,
-                  "size": 72.92,
-                  "width": 179,
-                  "height": 250
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0005_SWHA008_SGHUZ_C 3PO_EN-1-200x279.webp"
                 }
-              },
-              "hash": "C25080005_EN_C3_P0_795050b390",
-              "ext": ".png",
-              "mime": "image/png",
-              "size": 52.04,
-              "url": "https://cdn.starwarsunlimited.com//C25080005_EN_C3_P0_795050b390.png",
-              "previewUrl": null,
-              "provider": "aws-s3",
-              "provider_metadata": null,
-              "createdAt": "2025-04-25T15:55:36.375Z",
-              "updatedAt": "2025-04-25T15:55:36.375Z"
+              }
             }
           }
         },
@@ -2825,80 +2505,16 @@
         "upgradePower": null,
         "artFront": {
           "data": {
-            "id": 36533,
             "attributes": {
-              "name": "C25080006EN_Chopper.png",
-              "alternativeText": null,
-              "caption": null,
-              "width": 300,
-              "height": 419,
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0006_SWHA008_SRHUZ_Chopper_EN-1.png",
               "formats": {
                 "card": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//card_C25080006_EN_Chopper_ed27fd941a.png",
-                  "hash": "card_C25080006_EN_Chopper_ed27fd941a",
-                  "mime": "image/png",
-                  "name": "card_C25080006EN_Chopper.png",
-                  "path": null,
-                  "size": 131.17,
-                  "width": 286,
-                  "height": 400
-                },
-                "xsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xsmall_C25080006_EN_Chopper_ed27fd941a.png",
-                  "hash": "xsmall_C25080006_EN_Chopper_ed27fd941a",
-                  "mime": "image/png",
-                  "name": "xsmall_C25080006EN_Chopper.png",
-                  "path": null,
-                  "size": 82.97,
-                  "width": 215,
-                  "height": 300
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0006_SWHA008_SRHUZ_Chopper_EN-1-400x559.webp"
                 },
                 "xxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxsmall_C25080006_EN_Chopper_ed27fd941a.png",
-                  "hash": "xxsmall_C25080006_EN_Chopper_ed27fd941a",
-                  "mime": "image/png",
-                  "name": "xxsmall_C25080006EN_Chopper.png",
-                  "path": null,
-                  "size": 43.84,
-                  "width": 143,
-                  "height": 200
-                },
-                "xxxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxxsmall_C25080006_EN_Chopper_ed27fd941a.png",
-                  "hash": "xxxsmall_C25080006_EN_Chopper_ed27fd941a",
-                  "mime": "image/png",
-                  "name": "xxxsmall_C25080006EN_Chopper.png",
-                  "path": null,
-                  "size": 27.82,
-                  "width": 107,
-                  "height": 150
-                },
-                "thumbnail": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//thumbnail_C25080006_EN_Chopper_ed27fd941a.png",
-                  "hash": "thumbnail_C25080006_EN_Chopper_ed27fd941a",
-                  "mime": "image/png",
-                  "name": "thumbnail_C25080006EN_Chopper.png",
-                  "path": null,
-                  "size": 62.19,
-                  "width": 179,
-                  "height": 250
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0006_SWHA008_SRHUZ_Chopper_EN-1-200x279.webp"
                 }
-              },
-              "hash": "C25080006_EN_Chopper_ed27fd941a",
-              "ext": ".png",
-              "mime": "image/png",
-              "size": 39.8,
-              "url": "https://cdn.starwarsunlimited.com//C25080006_EN_Chopper_ed27fd941a.png",
-              "previewUrl": null,
-              "provider": "aws-s3",
-              "provider_metadata": null,
-              "createdAt": "2025-04-25T15:55:39.851Z",
-              "updatedAt": "2025-04-25T15:55:39.851Z"
+              }
             }
           }
         },

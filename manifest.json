@@ -5,15 +5,15 @@
   "sets": [
     {
       "id": "sor",
-      "dataVersion": 2,
+      "dataVersion": 3,
       "code": "SOR",
       "name": "Étincelle de Rébellion",
       "type": "main",
       "order": 1,
       "color": "#E6801A",
       "foilShared": true,
-      "logoURL": "https://cdn.starwarsunlimited.com//xxlarge_spark_of_rebellion_Logo_29fa5414fd.png",
-      "artworkURL": "https://cdn.starwarsunlimited.com//large_spark_of_rebellion_Key_Art_a47029d8d7.jpg",
+      "logoURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sets/xxlarge_spark_of_rebellion_Logo_29fa5414fd.webp",
+      "artworkURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sets/large_spark_of_rebellion_Key_Art_a47029d8d7.webp",
       "dataURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/sor.json",
       "dataURLv3": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/v3/sor.json",
       "langPacksURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/lang/{locale}/sor.json",
@@ -24,19 +24,19 @@
         "es",
         "it"
       ],
-      "langPackVersion": 5
+      "langPackVersion": 6
     },
     {
       "id": "shd",
-      "dataVersion": 2,
+      "dataVersion": 3,
       "code": "SHD",
       "name": "Ombres de la Galaxie",
       "type": "main",
       "order": 2,
       "color": "#9933CC",
       "foilShared": true,
-      "logoURL": "https://cdn.starwarsunlimited.com//large_shadows_of_the_galaxy_Logo_91948b8327.png",
-      "artworkURL": "https://cdn.starwarsunlimited.com//large_shadows_of_the_galaxy_Key_Art_2433d22074.jpg",
+      "logoURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sets/large_shadows_of_the_galaxy_Logo_91948b8327.webp",
+      "artworkURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sets/large_shadows_of_the_galaxy_Key_Art_2433d22074.webp",
       "dataURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/shd.json",
       "dataURLv3": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/v3/shd.json",
       "langPacksURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/lang/{locale}/shd.json",
@@ -47,19 +47,19 @@
         "es",
         "it"
       ],
-      "langPackVersion": 4
+      "langPackVersion": 5
     },
     {
       "id": "twi",
-      "dataVersion": 2,
+      "dataVersion": 3,
       "code": "TWI",
       "name": "Crépuscule de la République",
       "type": "main",
       "order": 3,
       "color": "#CC3333",
       "foilShared": true,
-      "logoURL": "https://cdn.starwarsunlimited.com//xlarge_Twilight_of_the_Republic_Logo_FR_4843a3a8fd.png",
-      "artworkURL": "https://cdn.starwarsunlimited.com//large_SWH_03_Key_Art_171e033574.png",
+      "logoURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sets/xlarge_Twilight_of_the_Republic_Logo_FR_4843a3a8fd.webp",
+      "artworkURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sets/large_SWH_03_Key_Art_171e033574.webp",
       "dataURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/twi.json",
       "dataURLv3": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/v3/twi.json",
       "langPacksURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/lang/{locale}/twi.json",
@@ -70,19 +70,19 @@
         "es",
         "it"
       ],
-      "langPackVersion": 3
+      "langPackVersion": 4
     },
     {
       "id": "jtl",
-      "dataVersion": 4,
+      "dataVersion": 5,
       "code": "JTL",
       "name": "Passage en Vitesse Lumière",
       "type": "main",
       "order": 4,
       "color": "#f2a900",
       "foilShared": false,
-      "logoURL": "https://cdn.starwarsunlimited.com//xlarge_SWH_04fr_Logo_fbdc080793.png",
-      "artworkURL": "https://cdn.starwarsunlimited.com//large_SWH_04_Key_Art_7ebe605a3b.jpg",
+      "logoURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sets/xlarge_SWH_04fr_Logo_fbdc080793.webp",
+      "artworkURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sets/large_SWH_04_Key_Art_7ebe605a3b.webp",
       "dataURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/jtl.json",
       "dataURLv3": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/v3/jtl.json",
       "langPacksURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/lang/{locale}/jtl.json",
@@ -93,19 +93,19 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "lof",
-      "dataVersion": 5,
+      "dataVersion": 6,
       "code": "LOF",
       "name": "Légendes de la Force",
       "type": "main",
       "order": 5,
       "color": "#1A66E6",
       "foilShared": false,
-      "logoURL": "https://cdn.starwarsunlimited.com//medium_Legends_of_the_Force_Logo_FR_41693db6a1.png",
-      "artworkURL": "https://cdn.starwarsunlimited.com//large_Legends_of_the_Force_Key_Art_f4849d8f16.jpg",
+      "logoURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sets/medium_Legends_of_the_Force_Logo_FR_41693db6a1.webp",
+      "artworkURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sets/large_Legends_of_the_Force_Key_Art_f4849d8f16.webp",
       "dataURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/lof.json",
       "dataURLv3": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/v3/lof.json",
       "langPacksURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/lang/{locale}/lof.json",
@@ -116,19 +116,19 @@
         "es",
         "it"
       ],
-      "langPackVersion": 4
+      "langPackVersion": 5
     },
     {
       "id": "sec",
-      "dataVersion": 5,
+      "dataVersion": 6,
       "code": "SEC",
       "name": "Secrets du Pouvoir",
       "type": "main",
       "order": 6,
       "color": "#C71780",
       "foilShared": false,
-      "logoURL": "https://cdn.starwarsunlimited.com//xxlarge_Secrets_of_Power_logo_FR_11eebec08f.png",
-      "artworkURL": "https://cdn.starwarsunlimited.com//large_SWH_06_Key_Art_5972c74fd2.jpg",
+      "logoURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sets/xxlarge_Secrets_of_Power_logo_FR_11eebec08f.webp",
+      "artworkURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sets/large_SWH_06_Key_Art_5972c74fd2.webp",
       "dataURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/sec.json",
       "dataURLv3": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/v3/sec.json",
       "langPacksURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/lang/{locale}/sec.json",
@@ -139,19 +139,19 @@
         "es",
         "it"
       ],
-      "langPackVersion": 2
+      "langPackVersion": 3
     },
     {
       "id": "law",
-      "dataVersion": 5,
+      "dataVersion": 6,
       "code": "LAW",
       "name": "Sans Foi Ni Loi",
       "type": "main",
       "order": 7,
       "color": "#FF6900",
       "foilShared": false,
-      "logoURL": "https://cdn.starwarsunlimited.com//xlarge_SWH_07fr_Logo_b459d80222.png",
-      "artworkURL": "https://cdn.starwarsunlimited.com//large_SWH_07_K_Ey_Art_070a872699.jpg",
+      "logoURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sets/xlarge_SWH_07fr_Logo_b459d80222.webp",
+      "artworkURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sets/large_SWH_07_K_Ey_Art_070a872699.webp",
       "dataURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/law.json",
       "dataURLv3": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/v3/law.json",
       "langPacksURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/lang/{locale}/law.json",
@@ -162,11 +162,11 @@
         "es",
         "it"
       ],
-      "langPackVersion": 2
+      "langPackVersion": 3
     },
     {
       "id": "gg",
-      "dataVersion": 1,
+      "dataVersion": 2,
       "code": "GG",
       "name": "Gamegenic",
       "type": "special",
@@ -185,19 +185,19 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "ibh",
-      "dataVersion": 2,
+      "dataVersion": 3,
       "code": "IBH",
       "name": "Bataille d'intro : Hoth",
       "type": "special",
       "order": 2,
       "color": "#FF8C00",
       "foilShared": false,
-      "logoURL": "https://cdn.starwarsunlimited.com//xlarge_Intro_Battle_Hoth_Logo_FR_c83cec94ef.png",
-      "artworkURL": "https://cdn.starwarsunlimited.com//large_Intro_Battle_Hoth_Key_Art_0e20193f29.jpg",
+      "logoURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sets/xlarge_Intro_Battle_Hoth_Logo_FR_c83cec94ef.webp",
+      "artworkURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sets/large_Intro_Battle_Hoth_Key_Art_0e20193f29.webp",
       "dataURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/ibh.json",
       "dataURLv3": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/v3/ibh.json",
       "langPacksURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/lang/{locale}/ibh.json",
@@ -208,11 +208,11 @@
         "es",
         "it"
       ],
-      "langPackVersion": 2
+      "langPackVersion": 3
     },
     {
       "id": "c24",
-      "dataVersion": 3,
+      "dataVersion": 4,
       "code": "C24",
       "name": "2024 Convention Exclusive",
       "type": "special",
@@ -231,11 +231,11 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "c25",
-      "dataVersion": 4,
+      "dataVersion": 5,
       "code": "C25",
       "name": "2025 Convention Exclusive",
       "type": "special",
@@ -254,11 +254,11 @@
         "es",
         "it"
       ],
-      "langPackVersion": 2
+      "langPackVersion": 3
     },
     {
       "id": "j24",
-      "dataVersion": 1,
+      "dataVersion": 2,
       "code": "J24",
       "name": "2024 Judge Program",
       "type": "promo",
@@ -277,11 +277,11 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "j25",
-      "dataVersion": 4,
+      "dataVersion": 5,
       "code": "J25",
       "name": "2025 Judge Program",
       "type": "promo",
@@ -300,11 +300,11 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "lofp",
-      "dataVersion": 4,
+      "dataVersion": 5,
       "code": "LOFP",
       "name": "Légendes de la Force Weekly Play",
       "type": "special",
@@ -323,11 +323,11 @@
         "es",
         "it"
       ],
-      "langPackVersion": 2
+      "langPackVersion": 3
     },
     {
       "id": "jtlp",
-      "dataVersion": 3,
+      "dataVersion": 4,
       "code": "JTLP",
       "name": "Passage En Vitesse Lumière Weekly Play",
       "type": "special",
@@ -346,11 +346,11 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "g25",
-      "dataVersion": 4,
+      "dataVersion": 5,
       "code": "G25",
       "name": "2025 Gift Box",
       "type": "promo",
@@ -369,11 +369,11 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "p25",
-      "dataVersion": 5,
+      "dataVersion": 6,
       "code": "P25",
       "name": "2025 Promo",
       "type": "promo",
@@ -392,11 +392,11 @@
         "es",
         "it"
       ],
-      "langPackVersion": 3
+      "langPackVersion": 4
     },
     {
       "id": "p26",
-      "dataVersion": 11,
+      "dataVersion": 12,
       "code": "P26",
       "name": "2026 Promo",
       "type": "promo",
@@ -415,11 +415,11 @@
         "es",
         "it"
       ],
-      "langPackVersion": 3
+      "langPackVersion": 4
     },
     {
       "id": "secp",
-      "dataVersion": 3,
+      "dataVersion": 4,
       "code": "SECP",
       "name": "Secrets du Pouvoir Weekly Play",
       "type": "special",
@@ -438,11 +438,11 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "lawp",
-      "dataVersion": 2,
+      "dataVersion": 3,
       "code": "LAWP",
       "name": "Sans Foi ni Loi Weekly Play",
       "type": "special",
@@ -461,11 +461,11 @@
         "es",
         "it"
       ],
-      "langPackVersion": 2
+      "langPackVersion": 3
     },
     {
       "id": "ts26",
-      "dataVersion": 3,
+      "dataVersion": 4,
       "code": "TS26",
       "name": "2026 Twin Suns",
       "type": "special",
@@ -484,19 +484,19 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "ash",
-      "dataVersion": 6,
+      "dataVersion": 7,
       "code": "ASH",
       "name": "Cendres de l'Empire",
       "type": "main",
       "order": 8,
       "color": "#425563",
       "foilShared": false,
-      "logoURL": "https://cdn.starwarsunlimited.com//xlarge_Ashes_of_the_Empire_Logo_FR_09dca0ae47.png",
-      "artworkURL": "https://cdn.starwarsunlimited.com//large_SWH_08_Key_Art_c29a904dcb.jpg",
+      "logoURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sets/xlarge_Ashes_of_the_Empire_Logo_FR_09dca0ae47.webp",
+      "artworkURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sets/large_SWH_08_Key_Art_c29a904dcb.webp",
       "dataURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/ash.json",
       "dataURLv3": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/v3/ash.json",
       "langPacksURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/lang/{locale}/ash.json",
@@ -507,11 +507,11 @@
         "es",
         "it"
       ],
-      "langPackVersion": 2
+      "langPackVersion": 3
     },
     {
       "id": "mv26",
-      "dataVersion": 3,
+      "dataVersion": 4,
       "code": "MV26",
       "name": "The Mandalorian and Grogu Movie Promo",
       "type": "special",
@@ -530,11 +530,11 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "c26",
-      "dataVersion": 2,
+      "dataVersion": 3,
       "code": "C26",
       "name": "2026 Convention Exclusive",
       "type": "special",
@@ -553,11 +553,11 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "ashp",
-      "dataVersion": 2,
+      "dataVersion": 3,
       "code": "ASHP",
       "name": "Cendres de l’Empire Weekly Play",
       "type": "special",
@@ -576,11 +576,11 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "cst",
-      "dataVersion": 1,
+      "dataVersion": 2,
       "code": "CST",
       "name": "Costco Exclusive",
       "type": "special",
@@ -599,19 +599,19 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "hmw",
-      "dataVersion": 5,
+      "dataVersion": 6,
       "code": "HMW",
       "name": "Mondes Natals",
       "type": "main",
       "order": 9,
       "color": "#007A3E",
       "foilShared": false,
-      "logoURL": "https://cdn.starwarsunlimited.com//medium_Homeworlds_Logo_FR_ad5853f414.png",
-      "artworkURL": "https://cdn.starwarsunlimited.com//large_SWH_09_HMW_Key_Art_2f48009949.png",
+      "logoURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sets/medium_Homeworlds_Logo_FR_ad5853f414.webp",
+      "artworkURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sets/large_SWH_09_HMW_Key_Art_2f48009949.webp",
       "dataURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/hmw.json",
       "dataURLv3": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/v3/hmw.json",
       "langPacksURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/lang/{locale}/hmw.json",
@@ -622,11 +622,11 @@
         "es",
         "it"
       ],
-      "langPackVersion": 2
+      "langPackVersion": 3
     },
     {
       "id": "hmwp",
-      "dataVersion": 2,
+      "dataVersion": 3,
       "code": "HMWP",
       "name": "Mondes Natals Weekly Play",
       "type": "special",
@@ -645,19 +645,19 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "ic27",
-      "dataVersion": 6,
+      "dataVersion": 7,
       "code": "IC27",
       "name": "Icons 2027 Edition",
       "type": "main",
       "order": 10,
       "color": "#888888",
       "foilShared": false,
-      "logoURL": "https://cdn.starwarsunlimited.com//xlarge_Icons_2027_Logo_FR_96397d5464.png",
-      "artworkURL": "https://cdn.starwarsunlimited.com//large_SWH_Header_ICONS_Key_Art_b8d4f770ec.png",
+      "logoURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sets/xlarge_Icons_2027_Logo_FR_96397d5464.webp",
+      "artworkURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/sets/large_SWH_Header_ICONS_Key_Art_b8d4f770ec.webp",
       "dataURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/ic27.json",
       "dataURLv3": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/v3/ic27.json",
       "langPacksURL": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/sets/lang/{locale}/ic27.json",
@@ -668,7 +668,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 4
+      "langPackVersion": 5
     },
     {
       "id": "g26",

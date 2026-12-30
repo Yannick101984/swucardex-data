@@ -37,109 +37,16 @@
         "upgradePower": null,
         "artFront": {
           "data": {
-            "id": 66019,
             "attributes": {
-              "name": "CST110002EN_Leia-Organa.png",
-              "alternativeText": null,
-              "caption": null,
-              "width": 716,
-              "height": 1000,
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002_SWHA026_SBHUZ_Leia Organa_EN-1.png",
               "formats": {
                 "card": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//card_CST_110002_EN_Leia_Organa_57fe4b354e.png",
-                  "hash": "card_CST_110002_EN_Leia_Organa_57fe4b354e",
-                  "mime": "image/png",
-                  "name": "card_CST110002EN_Leia-Organa.png",
-                  "path": null,
-                  "size": 256.51,
-                  "width": 286,
-                  "height": 400,
-                  "sizeInBytes": 256513
-                },
-                "small": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//small_CST_110002_EN_Leia_Organa_57fe4b354e.png",
-                  "hash": "small_CST_110002_EN_Leia_Organa_57fe4b354e",
-                  "mime": "image/png",
-                  "name": "small_CST110002EN_Leia-Organa.png",
-                  "path": null,
-                  "size": 374.2,
-                  "width": 358,
-                  "height": 500,
-                  "sizeInBytes": 374195
-                },
-                "medium": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//medium_CST_110002_EN_Leia_Organa_57fe4b354e.png",
-                  "hash": "medium_CST_110002_EN_Leia_Organa_57fe4b354e",
-                  "mime": "image/png",
-                  "name": "medium_CST110002EN_Leia-Organa.png",
-                  "path": null,
-                  "size": 679.45,
-                  "width": 501,
-                  "height": 700,
-                  "sizeInBytes": 679448
-                },
-                "xsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xsmall_CST_110002_EN_Leia_Organa_57fe4b354e.png",
-                  "hash": "xsmall_CST_110002_EN_Leia_Organa_57fe4b354e",
-                  "mime": "image/png",
-                  "name": "xsmall_CST110002EN_Leia-Organa.png",
-                  "path": null,
-                  "size": 155.75,
-                  "width": 215,
-                  "height": 300,
-                  "sizeInBytes": 155747
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002_SWHA026_SBHUZ_Leia Organa_EN-1-400x559.webp"
                 },
                 "xxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxsmall_CST_110002_EN_Leia_Organa_57fe4b354e.png",
-                  "hash": "xxsmall_CST_110002_EN_Leia_Organa_57fe4b354e",
-                  "mime": "image/png",
-                  "name": "xxsmall_CST110002EN_Leia-Organa.png",
-                  "path": null,
-                  "size": 77.31,
-                  "width": 143,
-                  "height": 200,
-                  "sizeInBytes": 77308
-                },
-                "xxxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxxsmall_CST_110002_EN_Leia_Organa_57fe4b354e.png",
-                  "hash": "xxxsmall_CST_110002_EN_Leia_Organa_57fe4b354e",
-                  "mime": "image/png",
-                  "name": "xxxsmall_CST110002EN_Leia-Organa.png",
-                  "path": null,
-                  "size": 45.97,
-                  "width": 107,
-                  "height": 150,
-                  "sizeInBytes": 45965
-                },
-                "thumbnail": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//thumbnail_CST_110002_EN_Leia_Organa_57fe4b354e.png",
-                  "hash": "thumbnail_CST_110002_EN_Leia_Organa_57fe4b354e",
-                  "mime": "image/png",
-                  "name": "thumbnail_CST110002EN_Leia-Organa.png",
-                  "path": null,
-                  "size": 113.07,
-                  "width": 179,
-                  "height": 250,
-                  "sizeInBytes": 113071
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002_SWHA026_SBHUZ_Leia Organa_EN-1-200x279.webp"
                 }
-              },
-              "hash": "CST_110002_EN_Leia_Organa_57fe4b354e",
-              "ext": ".png",
-              "mime": "image/png",
-              "size": 273.66,
-              "url": "https://cdn.starwarsunlimited.com//CST_110002_EN_Leia_Organa_57fe4b354e.png",
-              "previewUrl": null,
-              "provider": "aws-s3",
-              "provider_metadata": null,
-              "createdAt": "2026-09-15T18:18:17.514Z",
-              "updatedAt": "2026-09-15T18:18:17.514Z"
+              }
             }
           }
         },
@@ -623,109 +530,16 @@
         "upgradePower": null,
         "artFront": {
           "data": {
-            "id": 66021,
             "attributes": {
-              "name": "CST110003EN_Han-Solo.png",
-              "alternativeText": null,
-              "caption": null,
-              "width": 716,
-              "height": 1000,
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003_SWHA026_SRHUZ_Han Solo_EN-1.png",
               "formats": {
                 "card": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//card_CST_110003_EN_Han_Solo_961bcc1301.png",
-                  "hash": "card_CST_110003_EN_Han_Solo_961bcc1301",
-                  "mime": "image/png",
-                  "name": "card_CST110003EN_Han-Solo.png",
-                  "path": null,
-                  "size": 263.95,
-                  "width": 286,
-                  "height": 400,
-                  "sizeInBytes": 263951
-                },
-                "small": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//small_CST_110003_EN_Han_Solo_961bcc1301.png",
-                  "hash": "small_CST_110003_EN_Han_Solo_961bcc1301",
-                  "mime": "image/png",
-                  "name": "small_CST110003EN_Han-Solo.png",
-                  "path": null,
-                  "size": 389.19,
-                  "width": 358,
-                  "height": 500,
-                  "sizeInBytes": 389187
-                },
-                "medium": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//medium_CST_110003_EN_Han_Solo_961bcc1301.png",
-                  "hash": "medium_CST_110003_EN_Han_Solo_961bcc1301",
-                  "mime": "image/png",
-                  "name": "medium_CST110003EN_Han-Solo.png",
-                  "path": null,
-                  "size": 716.56,
-                  "width": 501,
-                  "height": 700,
-                  "sizeInBytes": 716558
-                },
-                "xsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xsmall_CST_110003_EN_Han_Solo_961bcc1301.png",
-                  "hash": "xsmall_CST_110003_EN_Han_Solo_961bcc1301",
-                  "mime": "image/png",
-                  "name": "xsmall_CST110003EN_Han-Solo.png",
-                  "path": null,
-                  "size": 159.47,
-                  "width": 215,
-                  "height": 300,
-                  "sizeInBytes": 159469
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003_SWHA026_SRHUZ_Han Solo_EN-1-400x559.webp"
                 },
                 "xxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxsmall_CST_110003_EN_Han_Solo_961bcc1301.png",
-                  "hash": "xxsmall_CST_110003_EN_Han_Solo_961bcc1301",
-                  "mime": "image/png",
-                  "name": "xxsmall_CST110003EN_Han-Solo.png",
-                  "path": null,
-                  "size": 77.76,
-                  "width": 143,
-                  "height": 200,
-                  "sizeInBytes": 77762
-                },
-                "xxxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxxsmall_CST_110003_EN_Han_Solo_961bcc1301.png",
-                  "hash": "xxxsmall_CST_110003_EN_Han_Solo_961bcc1301",
-                  "mime": "image/png",
-                  "name": "xxxsmall_CST110003EN_Han-Solo.png",
-                  "path": null,
-                  "size": 46.44,
-                  "width": 107,
-                  "height": 150,
-                  "sizeInBytes": 46444
-                },
-                "thumbnail": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//thumbnail_CST_110003_EN_Han_Solo_961bcc1301.png",
-                  "hash": "thumbnail_CST_110003_EN_Han_Solo_961bcc1301",
-                  "mime": "image/png",
-                  "name": "thumbnail_CST110003EN_Han-Solo.png",
-                  "path": null,
-                  "size": 114.79,
-                  "width": 179,
-                  "height": 250,
-                  "sizeInBytes": 114794
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003_SWHA026_SRHUZ_Han Solo_EN-1-200x279.webp"
                 }
-              },
-              "hash": "CST_110003_EN_Han_Solo_961bcc1301",
-              "ext": ".png",
-              "mime": "image/png",
-              "size": 276.75,
-              "url": "https://cdn.starwarsunlimited.com//CST_110003_EN_Han_Solo_961bcc1301.png",
-              "previewUrl": null,
-              "provider": "aws-s3",
-              "provider_metadata": null,
-              "createdAt": "2026-09-15T18:52:02.137Z",
-              "updatedAt": "2026-09-15T18:52:02.137Z"
+              }
             }
           }
         },

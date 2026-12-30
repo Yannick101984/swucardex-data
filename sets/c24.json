@@ -37,80 +37,16 @@
         "upgradePower": null,
         "artFront": {
           "data": {
-            "id": 14534,
             "attributes": {
-              "name": "C2401001EN_Count_Dooku.png",
-              "alternativeText": null,
-              "caption": null,
-              "width": 300,
-              "height": 418,
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001_SWHA001_SBVUZ_Count Dooku_EN-1.png",
               "formats": {
                 "card": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//card_C2401001_EN_Count_Dooku_25db78e8b2.png",
-                  "hash": "card_C2401001_EN_Count_Dooku_25db78e8b2",
-                  "mime": "image/png",
-                  "name": "card_C2401001EN_Count_Dooku.png",
-                  "path": null,
-                  "size": 146.84,
-                  "width": 287,
-                  "height": 400
-                },
-                "xsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xsmall_C2401001_EN_Count_Dooku_25db78e8b2.png",
-                  "hash": "xsmall_C2401001_EN_Count_Dooku_25db78e8b2",
-                  "mime": "image/png",
-                  "name": "xsmall_C2401001EN_Count_Dooku.png",
-                  "path": null,
-                  "size": 92.61,
-                  "width": 215,
-                  "height": 300
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001_SWHA001_SBVUZ_Count Dooku_EN-1-400x557.webp"
                 },
                 "xxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxsmall_C2401001_EN_Count_Dooku_25db78e8b2.png",
-                  "hash": "xxsmall_C2401001_EN_Count_Dooku_25db78e8b2",
-                  "mime": "image/png",
-                  "name": "xxsmall_C2401001EN_Count_Dooku.png",
-                  "path": null,
-                  "size": 46.62,
-                  "width": 144,
-                  "height": 200
-                },
-                "xxxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxxsmall_C2401001_EN_Count_Dooku_25db78e8b2.png",
-                  "hash": "xxxsmall_C2401001_EN_Count_Dooku_25db78e8b2",
-                  "mime": "image/png",
-                  "name": "xxxsmall_C2401001EN_Count_Dooku.png",
-                  "path": null,
-                  "size": 28.82,
-                  "width": 108,
-                  "height": 150
-                },
-                "thumbnail": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//thumbnail_C2401001_EN_Count_Dooku_25db78e8b2.png",
-                  "hash": "thumbnail_C2401001_EN_Count_Dooku_25db78e8b2",
-                  "mime": "image/png",
-                  "name": "thumbnail_C2401001EN_Count_Dooku.png",
-                  "path": null,
-                  "size": 67.53,
-                  "width": 179,
-                  "height": 250
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001_SWHA001_SBVUZ_Count Dooku_EN-1-200x279.webp"
                 }
-              },
-              "hash": "C2401001_EN_Count_Dooku_25db78e8b2",
-              "ext": ".png",
-              "mime": "image/png",
-              "size": 44.4,
-              "url": "https://cdn.starwarsunlimited.com//C2401001_EN_Count_Dooku_25db78e8b2.png",
-              "previewUrl": null,
-              "provider": "aws-s3",
-              "provider_metadata": null,
-              "createdAt": "2024-07-19T16:25:06.991Z",
-              "updatedAt": "2024-07-19T16:25:06.991Z"
+              }
             }
           }
         },
@@ -602,80 +538,16 @@
         "upgradePower": null,
         "artFront": {
           "data": {
-            "id": 14537,
             "attributes": {
-              "name": "C2401002EN_Darth_Vader.png",
-              "alternativeText": null,
-              "caption": null,
-              "width": 300,
-              "height": 418,
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002_SWHA001_SGVUZ_Darth Vader_EN-1.png",
               "formats": {
                 "card": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//card_C2401002_EN_Darth_Vader_f1d7ec131d.png",
-                  "hash": "card_C2401002_EN_Darth_Vader_f1d7ec131d",
-                  "mime": "image/png",
-                  "name": "card_C2401002EN_Darth_Vader.png",
-                  "path": null,
-                  "size": 181.56,
-                  "width": 287,
-                  "height": 400
-                },
-                "xsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xsmall_C2401002_EN_Darth_Vader_f1d7ec131d.png",
-                  "hash": "xsmall_C2401002_EN_Darth_Vader_f1d7ec131d",
-                  "mime": "image/png",
-                  "name": "xsmall_C2401002EN_Darth_Vader.png",
-                  "path": null,
-                  "size": 109.52,
-                  "width": 215,
-                  "height": 300
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002_SWHA001_SGVUZ_Darth Vader_EN-1-400x557.webp"
                 },
                 "xxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxsmall_C2401002_EN_Darth_Vader_f1d7ec131d.png",
-                  "hash": "xxsmall_C2401002_EN_Darth_Vader_f1d7ec131d",
-                  "mime": "image/png",
-                  "name": "xxsmall_C2401002EN_Darth_Vader.png",
-                  "path": null,
-                  "size": 52.9,
-                  "width": 144,
-                  "height": 200
-                },
-                "xxxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxxsmall_C2401002_EN_Darth_Vader_f1d7ec131d.png",
-                  "hash": "xxxsmall_C2401002_EN_Darth_Vader_f1d7ec131d",
-                  "mime": "image/png",
-                  "name": "xxxsmall_C2401002EN_Darth_Vader.png",
-                  "path": null,
-                  "size": 31.81,
-                  "width": 108,
-                  "height": 150
-                },
-                "thumbnail": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//thumbnail_C2401002_EN_Darth_Vader_f1d7ec131d.png",
-                  "hash": "thumbnail_C2401002_EN_Darth_Vader_f1d7ec131d",
-                  "mime": "image/png",
-                  "name": "thumbnail_C2401002EN_Darth_Vader.png",
-                  "path": null,
-                  "size": 78.76,
-                  "width": 179,
-                  "height": 250
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002_SWHA001_SGVUZ_Darth Vader_EN-1-200x279.webp"
                 }
-              },
-              "hash": "C2401002_EN_Darth_Vader_f1d7ec131d",
-              "ext": ".png",
-              "mime": "image/png",
-              "size": 60.41,
-              "url": "https://cdn.starwarsunlimited.com//C2401002_EN_Darth_Vader_f1d7ec131d.png",
-              "previewUrl": null,
-              "provider": "aws-s3",
-              "provider_metadata": null,
-              "createdAt": "2024-07-19T16:25:07.388Z",
-              "updatedAt": "2024-07-19T16:25:07.388Z"
+              }
             }
           }
         },
@@ -1167,80 +1039,16 @@
         "upgradePower": null,
         "artFront": {
           "data": {
-            "id": 14535,
             "attributes": {
-              "name": "C2401003EN_Emperor_Palpatine.png",
-              "alternativeText": null,
-              "caption": null,
-              "width": 300,
-              "height": 418,
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003_SWHA001_SRVUZ_Emperor Palpatine_EN-1.png",
               "formats": {
                 "card": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//card_C2401003_EN_Emperor_Palpatine_b1dcbfe7ae.png",
-                  "hash": "card_C2401003_EN_Emperor_Palpatine_b1dcbfe7ae",
-                  "mime": "image/png",
-                  "name": "card_C2401003EN_Emperor_Palpatine.png",
-                  "path": null,
-                  "size": 172.47,
-                  "width": 287,
-                  "height": 400
-                },
-                "xsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xsmall_C2401003_EN_Emperor_Palpatine_b1dcbfe7ae.png",
-                  "hash": "xsmall_C2401003_EN_Emperor_Palpatine_b1dcbfe7ae",
-                  "mime": "image/png",
-                  "name": "xsmall_C2401003EN_Emperor_Palpatine.png",
-                  "path": null,
-                  "size": 107.63,
-                  "width": 215,
-                  "height": 300
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003_SWHA001_SRVUZ_Emperor Palpatine_EN-1-400x557.webp"
                 },
                 "xxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxsmall_C2401003_EN_Emperor_Palpatine_b1dcbfe7ae.png",
-                  "hash": "xxsmall_C2401003_EN_Emperor_Palpatine_b1dcbfe7ae",
-                  "mime": "image/png",
-                  "name": "xxsmall_C2401003EN_Emperor_Palpatine.png",
-                  "path": null,
-                  "size": 53.66,
-                  "width": 144,
-                  "height": 200
-                },
-                "xxxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxxsmall_C2401003_EN_Emperor_Palpatine_b1dcbfe7ae.png",
-                  "hash": "xxxsmall_C2401003_EN_Emperor_Palpatine_b1dcbfe7ae",
-                  "mime": "image/png",
-                  "name": "xxxsmall_C2401003EN_Emperor_Palpatine.png",
-                  "path": null,
-                  "size": 32.9,
-                  "width": 108,
-                  "height": 150
-                },
-                "thumbnail": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//thumbnail_C2401003_EN_Emperor_Palpatine_b1dcbfe7ae.png",
-                  "hash": "thumbnail_C2401003_EN_Emperor_Palpatine_b1dcbfe7ae",
-                  "mime": "image/png",
-                  "name": "thumbnail_C2401003EN_Emperor_Palpatine.png",
-                  "path": null,
-                  "size": 78.44,
-                  "width": 179,
-                  "height": 250
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003_SWHA001_SRVUZ_Emperor Palpatine_EN-1-200x279.webp"
                 }
-              },
-              "hash": "C2401003_EN_Emperor_Palpatine_b1dcbfe7ae",
-              "ext": ".png",
-              "mime": "image/png",
-              "size": 48.55,
-              "url": "https://cdn.starwarsunlimited.com//C2401003_EN_Emperor_Palpatine_b1dcbfe7ae.png",
-              "previewUrl": null,
-              "provider": "aws-s3",
-              "provider_metadata": null,
-              "createdAt": "2024-07-19T16:25:07.012Z",
-              "updatedAt": "2024-07-19T16:25:07.012Z"
+              }
             }
           }
         },
@@ -1743,80 +1551,16 @@
         "upgradePower": null,
         "artFront": {
           "data": {
-            "id": 14539,
             "attributes": {
-              "name": "C2401004EN_Kylo_Ren.png",
-              "alternativeText": null,
-              "caption": null,
-              "width": 300,
-              "height": 418,
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0004_SWHA001_SRVUZ_Kylo Ren_EN-1.png",
               "formats": {
                 "card": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//card_C2401004_EN_Kylo_Ren_80b4812b8c.png",
-                  "hash": "card_C2401004_EN_Kylo_Ren_80b4812b8c",
-                  "mime": "image/png",
-                  "name": "card_C2401004EN_Kylo_Ren.png",
-                  "path": null,
-                  "size": 222.16,
-                  "width": 287,
-                  "height": 400
-                },
-                "xsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xsmall_C2401004_EN_Kylo_Ren_80b4812b8c.png",
-                  "hash": "xsmall_C2401004_EN_Kylo_Ren_80b4812b8c",
-                  "mime": "image/png",
-                  "name": "xsmall_C2401004EN_Kylo_Ren.png",
-                  "path": null,
-                  "size": 134.01,
-                  "width": 215,
-                  "height": 300
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0004_SWHA001_SRVUZ_Kylo Ren_EN-1-400x557.webp"
                 },
                 "xxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxsmall_C2401004_EN_Kylo_Ren_80b4812b8c.png",
-                  "hash": "xxsmall_C2401004_EN_Kylo_Ren_80b4812b8c",
-                  "mime": "image/png",
-                  "name": "xxsmall_C2401004EN_Kylo_Ren.png",
-                  "path": null,
-                  "size": 65.55,
-                  "width": 144,
-                  "height": 200
-                },
-                "xxxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxxsmall_C2401004_EN_Kylo_Ren_80b4812b8c.png",
-                  "hash": "xxxsmall_C2401004_EN_Kylo_Ren_80b4812b8c",
-                  "mime": "image/png",
-                  "name": "xxxsmall_C2401004EN_Kylo_Ren.png",
-                  "path": null,
-                  "size": 39.93,
-                  "width": 108,
-                  "height": 150
-                },
-                "thumbnail": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//thumbnail_C2401004_EN_Kylo_Ren_80b4812b8c.png",
-                  "hash": "thumbnail_C2401004_EN_Kylo_Ren_80b4812b8c",
-                  "mime": "image/png",
-                  "name": "thumbnail_C2401004EN_Kylo_Ren.png",
-                  "path": null,
-                  "size": 96.77,
-                  "width": 179,
-                  "height": 250
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0004_SWHA001_SRVUZ_Kylo Ren_EN-1-200x279.webp"
                 }
-              },
-              "hash": "C2401004_EN_Kylo_Ren_80b4812b8c",
-              "ext": ".png",
-              "mime": "image/png",
-              "size": 76.54,
-              "url": "https://cdn.starwarsunlimited.com//C2401004_EN_Kylo_Ren_80b4812b8c.png",
-              "previewUrl": null,
-              "provider": "aws-s3",
-              "provider_metadata": null,
-              "createdAt": "2024-07-19T16:25:07.583Z",
-              "updatedAt": "2024-07-19T16:25:07.583Z"
+              }
             }
           }
         },
@@ -2285,80 +2029,16 @@
         "upgradePower": null,
         "artFront": {
           "data": {
-            "id": 8449,
             "attributes": {
-              "name": "SWHA001_2024_Convention_Exclusive_Asajj_Ventress.png",
-              "alternativeText": "Convention Exclusive Asajj Ventress",
-              "caption": null,
-              "width": 300,
-              "height": 418,
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0005_SWHA001_SRVUZ_Asajj Ventress_EN-1.png",
               "formats": {
                 "card": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//card_SWHA_001_2024_Convention_Exclusive_Article_Asajj_Ventress_card_21bab5c8e0.png",
-                  "hash": "card_SWHA_001_2024_Convention_Exclusive_Article_Asajj_Ventress_card_21bab5c8e0",
-                  "mime": "image/png",
-                  "name": "card_SWHA001_2024_Convention_Exclusive_Asajj_Ventress.png",
-                  "path": null,
-                  "size": 197.24,
-                  "width": 287,
-                  "height": 400
-                },
-                "xsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xsmall_SWHA_001_2024_Convention_Exclusive_Article_Asajj_Ventress_card_21bab5c8e0.png",
-                  "hash": "xsmall_SWHA_001_2024_Convention_Exclusive_Article_Asajj_Ventress_card_21bab5c8e0",
-                  "mime": "image/png",
-                  "name": "xsmall_SWHA001_2024_Convention_Exclusive_Asajj_Ventress.png",
-                  "path": null,
-                  "size": 119.91,
-                  "width": 215,
-                  "height": 300
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0005_SWHA001_SRVUZ_Asajj Ventress_EN-1-400x557.webp"
                 },
                 "xxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxsmall_SWHA_001_2024_Convention_Exclusive_Article_Asajj_Ventress_card_21bab5c8e0.png",
-                  "hash": "xxsmall_SWHA_001_2024_Convention_Exclusive_Article_Asajj_Ventress_card_21bab5c8e0",
-                  "mime": "image/png",
-                  "name": "xxsmall_SWHA001_2024_Convention_Exclusive_Asajj_Ventress.png",
-                  "path": null,
-                  "size": 58.4,
-                  "width": 144,
-                  "height": 200
-                },
-                "xxxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxxsmall_SWHA_001_2024_Convention_Exclusive_Article_Asajj_Ventress_card_21bab5c8e0.png",
-                  "hash": "xxxsmall_SWHA_001_2024_Convention_Exclusive_Article_Asajj_Ventress_card_21bab5c8e0",
-                  "mime": "image/png",
-                  "name": "xxxsmall_SWHA001_2024_Convention_Exclusive_Asajj_Ventress.png",
-                  "path": null,
-                  "size": 35.27,
-                  "width": 108,
-                  "height": 150
-                },
-                "thumbnail": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//thumbnail_SWHA_001_2024_Convention_Exclusive_Article_Asajj_Ventress_card_21bab5c8e0.png",
-                  "hash": "thumbnail_SWHA_001_2024_Convention_Exclusive_Article_Asajj_Ventress_card_21bab5c8e0",
-                  "mime": "image/png",
-                  "name": "thumbnail_SWHA001_2024_Convention_Exclusive_Asajj_Ventress.png",
-                  "path": null,
-                  "size": 86.38,
-                  "width": 179,
-                  "height": 250
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0005_SWHA001_SRVUZ_Asajj Ventress_EN-1-200x279.webp"
                 }
-              },
-              "hash": "SWHA_001_2024_Convention_Exclusive_Article_Asajj_Ventress_card_21bab5c8e0",
-              "ext": ".png",
-              "mime": "image/png",
-              "size": 60.3,
-              "url": "https://cdn.starwarsunlimited.com//SWHA_001_2024_Convention_Exclusive_Article_Asajj_Ventress_card_21bab5c8e0.png",
-              "previewUrl": null,
-              "provider": "aws-s3",
-              "provider_metadata": null,
-              "createdAt": "2024-06-07T19:52:44.423Z",
-              "updatedAt": "2024-07-18T21:30:38.009Z"
+              }
             }
           }
         },
@@ -2850,80 +2530,16 @@
         "upgradePower": null,
         "artFront": {
           "data": {
-            "id": 14536,
             "attributes": {
-              "name": "C2401006EN_Darth_Maul.png",
-              "alternativeText": null,
-              "caption": null,
-              "width": 300,
-              "height": 418,
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0006_SWHA001_SRVUZ_Darth Maul_EN-1.png",
               "formats": {
                 "card": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//card_C2401006_EN_Darth_Maul_e9cf78f3ff.png",
-                  "hash": "card_C2401006_EN_Darth_Maul_e9cf78f3ff",
-                  "mime": "image/png",
-                  "name": "card_C2401006EN_Darth_Maul.png",
-                  "path": null,
-                  "size": 180.46,
-                  "width": 287,
-                  "height": 400
-                },
-                "xsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xsmall_C2401006_EN_Darth_Maul_e9cf78f3ff.png",
-                  "hash": "xsmall_C2401006_EN_Darth_Maul_e9cf78f3ff",
-                  "mime": "image/png",
-                  "name": "xsmall_C2401006EN_Darth_Maul.png",
-                  "path": null,
-                  "size": 108.57,
-                  "width": 215,
-                  "height": 300
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0006_SWHA001_SRVUZ_Darth Maul_EN-1-400x557.webp"
                 },
                 "xxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxsmall_C2401006_EN_Darth_Maul_e9cf78f3ff.png",
-                  "hash": "xxsmall_C2401006_EN_Darth_Maul_e9cf78f3ff",
-                  "mime": "image/png",
-                  "name": "xxsmall_C2401006EN_Darth_Maul.png",
-                  "path": null,
-                  "size": 51.61,
-                  "width": 144,
-                  "height": 200
-                },
-                "xxxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxxsmall_C2401006_EN_Darth_Maul_e9cf78f3ff.png",
-                  "hash": "xxxsmall_C2401006_EN_Darth_Maul_e9cf78f3ff",
-                  "mime": "image/png",
-                  "name": "xxxsmall_C2401006EN_Darth_Maul.png",
-                  "path": null,
-                  "size": 31.1,
-                  "width": 108,
-                  "height": 150
-                },
-                "thumbnail": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//thumbnail_C2401006_EN_Darth_Maul_e9cf78f3ff.png",
-                  "hash": "thumbnail_C2401006_EN_Darth_Maul_e9cf78f3ff",
-                  "mime": "image/png",
-                  "name": "thumbnail_C2401006EN_Darth_Maul.png",
-                  "path": null,
-                  "size": 77.71,
-                  "width": 179,
-                  "height": 250
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0006_SWHA001_SRVUZ_Darth Maul_EN-1-200x279.webp"
                 }
-              },
-              "hash": "C2401006_EN_Darth_Maul_e9cf78f3ff",
-              "ext": ".png",
-              "mime": "image/png",
-              "size": 59.78,
-              "url": "https://cdn.starwarsunlimited.com//C2401006_EN_Darth_Maul_e9cf78f3ff.png",
-              "previewUrl": null,
-              "provider": "aws-s3",
-              "provider_metadata": null,
-              "createdAt": "2024-07-19T16:25:07.059Z",
-              "updatedAt": "2024-07-19T16:25:07.059Z"
+              }
             }
           }
         },
