@@ -31,7 +31,6 @@ from datetime import date
 from check_compact import card_id
 from compact_format import write_v3
 from payload_api import Catalog, LocalIndex, PayloadError, fetch_printings, is_main_set
-from landscape_images import fix_set as fix_landscape_images
 
 # ─── Paths ────────────────────────────────────────────────────────────────────
 _HERE              = os.path.dirname(os.path.abspath(__file__))
@@ -283,7 +282,6 @@ def sync_mode():
         if not cards:
             print("  ⚠️  Aucune carte → set ignoré.")
             continue
-        fix_landscape_images(cards, code)
         save_set_json(code, cards)
 
         logo       = api_set.get('logo')
@@ -420,15 +418,12 @@ def compare_mode():
                 num, label = describe(catalog.known[p['id']])
                 print(f"     ~ #{num} {label} : {', '.join(fields)}")
                 updated_items.append((code, num, label))
-        rotated = fix_landscape_images(existing + cards, code)
-        if rotated:
-            print(f"  🔄 {code} — {rotated} recto(s) leader/base remis en paysage")
-        if not cards and not rotated and not refreshed:
+        if not cards and not refreshed:
             print(f"✅ {code} — aucune nouvelle carte")
             continue
         save_set_json(code, existing + cards)
         changed = True
-        if cards or rotated or updated:
+        if cards or updated:
             entry['dataVersion'] = entry.get('dataVersion', 1) + 1
 
     replaced = drop_replaced_additions(new_cards.keys())
