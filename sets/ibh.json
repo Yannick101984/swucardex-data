@@ -38,13 +38,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001a_SWHA002_SGHLX_Leia Organa_FR-1.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/ibh/0001a_SWHA002_SGHLX_Leia_Organa_FR-1.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001a_SWHA002_SGHLX_Leia Organa_FR-1-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/ibh/0001a_SWHA002_SGHLX_Leia_Organa_FR-1-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001a_SWHA002_SGHLX_Leia Organa_FR-1-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/ibh/0001a_SWHA002_SGHLX_Leia_Organa_FR-1-xxsmall.webp"
                 }
               }
             }
@@ -507,13 +507,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002_SWHA002_SYXBX_Echo Caverns_FR-1.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/ibh/0002_SWHA002_SYXBX_Echo_Caverns_FR-1.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002_SWHA002_SYXBX_Echo Caverns_FR-1-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/ibh/0002_SWHA002_SYXBX_Echo_Caverns_FR-1-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002_SWHA002_SYXBX_Echo Caverns_FR-1-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/ibh/0002_SWHA002_SYXBX_Echo_Caverns_FR-1-xxsmall.webp"
                 }
               }
             }
@@ -22858,13 +22858,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0053a_SWHA002_SRVLX_Darth Vader_FR-1.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/ibh/0053a_SWHA002_SRVLX_Darth_Vader_FR-1.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0053a_SWHA002_SRVLX_Darth Vader_FR-1-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/ibh/0053a_SWHA002_SRVLX_Darth_Vader_FR-1-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0053a_SWHA002_SRVLX_Darth Vader_FR-1-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/ibh/0053a_SWHA002_SRVLX_Darth_Vader_FR-1-xxsmall.webp"
                 }
               }
             }
@@ -23338,13 +23338,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0054_SWHA002_SBXBX_Forward Command Post_FR-1.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/ibh/0054_SWHA002_SBXBX_Forward_Command_Post_FR-1.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0054_SWHA002_SBXBX_Forward Command Post_FR-1-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/ibh/0054_SWHA002_SBXBX_Forward_Command_Post_FR-1-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0054_SWHA002_SBXBX_Forward Command Post_FR-1-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/ibh/0054_SWHA002_SBXBX_Forward_Command_Post_FR-1-xxsmall.webp"
                 }
               }
             }

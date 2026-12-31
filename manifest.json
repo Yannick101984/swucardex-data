@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-31",
   "latestMainSet": "sky",
   "sets": [
     {
       "id": "sor",
-      "dataVersion": 3,
+      "dataVersion": 4,
       "code": "SOR",
       "name": "Étincelle de Rébellion",
       "type": "main",
@@ -28,7 +28,7 @@
     },
     {
       "id": "shd",
-      "dataVersion": 3,
+      "dataVersion": 4,
       "code": "SHD",
       "name": "Ombres de la Galaxie",
       "type": "main",
@@ -51,7 +51,7 @@
     },
     {
       "id": "twi",
-      "dataVersion": 3,
+      "dataVersion": 4,
       "code": "TWI",
       "name": "Crépuscule de la République",
       "type": "main",
@@ -74,7 +74,7 @@
     },
     {
       "id": "jtl",
-      "dataVersion": 5,
+      "dataVersion": 6,
       "code": "JTL",
       "name": "Passage en Vitesse Lumière",
       "type": "main",
@@ -97,7 +97,7 @@
     },
     {
       "id": "lof",
-      "dataVersion": 6,
+      "dataVersion": 7,
       "code": "LOF",
       "name": "Légendes de la Force",
       "type": "main",
@@ -120,7 +120,7 @@
     },
     {
       "id": "sec",
-      "dataVersion": 6,
+      "dataVersion": 7,
       "code": "SEC",
       "name": "Secrets du Pouvoir",
       "type": "main",
@@ -143,7 +143,7 @@
     },
     {
       "id": "law",
-      "dataVersion": 6,
+      "dataVersion": 7,
       "code": "LAW",
       "name": "Sans Foi Ni Loi",
       "type": "main",
@@ -166,7 +166,7 @@
     },
     {
       "id": "gg",
-      "dataVersion": 2,
+      "dataVersion": 3,
       "code": "GG",
       "name": "Gamegenic",
       "type": "special",
@@ -189,7 +189,7 @@
     },
     {
       "id": "ibh",
-      "dataVersion": 3,
+      "dataVersion": 4,
       "code": "IBH",
       "name": "Bataille d'intro : Hoth",
       "type": "special",
@@ -373,7 +373,7 @@
     },
     {
       "id": "p25",
-      "dataVersion": 6,
+      "dataVersion": 7,
       "code": "P25",
       "name": "2025 Promo",
       "type": "promo",
@@ -396,7 +396,7 @@
     },
     {
       "id": "p26",
-      "dataVersion": 12,
+      "dataVersion": 13,
       "code": "P26",
       "name": "2026 Promo",
       "type": "promo",
@@ -465,7 +465,7 @@
     },
     {
       "id": "ts26",
-      "dataVersion": 4,
+      "dataVersion": 5,
       "code": "TS26",
       "name": "2026 Twin Suns",
       "type": "special",
@@ -488,7 +488,7 @@
     },
     {
       "id": "ash",
-      "dataVersion": 7,
+      "dataVersion": 8,
       "code": "ASH",
       "name": "Cendres de l'Empire",
       "type": "main",
@@ -511,7 +511,7 @@
     },
     {
       "id": "mv26",
-      "dataVersion": 4,
+      "dataVersion": 5,
       "code": "MV26",
       "name": "The Mandalorian and Grogu Movie Promo",
       "type": "special",
@@ -603,7 +603,7 @@
     },
     {
       "id": "hmw",
-      "dataVersion": 6,
+      "dataVersion": 7,
       "code": "HMW",
       "name": "Mondes Natals",
       "type": "main",
@@ -649,7 +649,7 @@
     },
     {
       "id": "ic27",
-      "dataVersion": 7,
+      "dataVersion": 8,
       "code": "IC27",
       "name": "Icons 2027 Edition",
       "type": "main",

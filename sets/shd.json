@@ -38,13 +38,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001a_SWH02_CBVLX_Gar Saxon_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0001a_SWH02_CBVLX_Gar_Saxon_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001a_SWH02_CBVLX_Gar Saxon_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0001a_SWH02_CBVLX_Gar_Saxon_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001a_SWH02_CBVLX_Gar Saxon_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0001a_SWH02_CBVLX_Gar_Saxon_FR-xxsmall.webp"
                 }
               }
             }
@@ -515,13 +515,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002a_SWH02_RBVLX_Qira_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0002a_SWH02_RBVLX_Qira_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002a_SWH02_RBVLX_Qira_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0002a_SWH02_RBVLX_Qira_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002a_SWH02_RBVLX_Qira_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0002a_SWH02_RBVLX_Qira_FR-xxsmall.webp"
                 }
               }
             }
@@ -982,13 +982,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003a_SWH02_RBHLX_Finn_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0003a_SWH02_RBHLX_Finn_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003a_SWH02_RBHLX_Finn_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0003a_SWH02_RBHLX_Finn_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003a_SWH02_RBHLX_Finn_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0003a_SWH02_RBHLX_Finn_FR-xxsmall.webp"
                 }
               }
             }
@@ -1448,13 +1448,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0004a_SWH02_CBHLX_Rey_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0004a_SWH02_CBHLX_Rey_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0004a_SWH02_CBHLX_Rey_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0004a_SWH02_CBHLX_Rey_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0004a_SWH02_CBHLX_Rey_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0004a_SWH02_CBHLX_Rey_FR-xxsmall.webp"
                 }
               }
             }
@@ -1926,13 +1926,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0005a_SWH02_CGVLX_Hondo Ohnaka_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0005a_SWH02_CGVLX_Hondo_Ohnaka_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0005a_SWH02_CGVLX_Hondo Ohnaka_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0005a_SWH02_CGVLX_Hondo_Ohnaka_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0005a_SWH02_CGVLX_Hondo Ohnaka_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0005a_SWH02_CGVLX_Hondo_Ohnaka_FR-xxsmall.webp"
                 }
               }
             }
@@ -2404,13 +2404,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0006a_SWH02_RGVLX_Jabba the Hutt_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0006a_SWH02_RGVLX_Jabba_the_Hutt_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0006a_SWH02_RGVLX_Jabba the Hutt_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0006a_SWH02_RGVLX_Jabba_the_Hutt_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0006a_SWH02_RGVLX_Jabba the Hutt_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0006a_SWH02_RGVLX_Jabba_the_Hutt_FR-xxsmall.webp"
                 }
               }
             }
@@ -2882,13 +2882,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0007a_SWH02_SGVLX_Moff Gideon_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0007a_SWH02_SGVLX_Moff_Gideon_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0007a_SWH02_SGVLX_Moff Gideon_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0007a_SWH02_SGVLX_Moff_Gideon_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0007a_SWH02_SGVLX_Moff Gideon_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0007a_SWH02_SGVLX_Moff_Gideon_FR-xxsmall.webp"
                 }
               }
             }
@@ -3360,13 +3360,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0008a_SWH02_CGHLX_Boba Fett_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0008a_SWH02_CGHLX_Boba_Fett_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0008a_SWH02_CGHLX_Boba Fett_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0008a_SWH02_CGHLX_Boba_Fett_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0008a_SWH02_CGHLX_Boba Fett_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0008a_SWH02_CGHLX_Boba_Fett_FR-xxsmall.webp"
                 }
               }
             }
@@ -3815,13 +3815,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0009a_SWH02_RGHLX_Hunter_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0009a_SWH02_RGHLX_Hunter_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0009a_SWH02_RGHLX_Hunter_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0009a_SWH02_RGHLX_Hunter_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0009a_SWH02_RGHLX_Hunter_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0009a_SWH02_RGHLX_Hunter_FR-xxsmall.webp"
                 }
               }
             }
@@ -4293,13 +4293,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0010a_SWH02_CRVLX_Bossk_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0010a_SWH02_CRVLX_Bossk_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0010a_SWH02_CRVLX_Bossk_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0010a_SWH02_CRVLX_Bossk_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0010a_SWH02_CRVLX_Bossk_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0010a_SWH02_CRVLX_Bossk_FR-xxsmall.webp"
                 }
               }
             }
@@ -4771,13 +4771,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0011a_SWH02_RRVLX_Kylo Ren_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0011a_SWH02_RRVLX_Kylo_Ren_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0011a_SWH02_RRVLX_Kylo Ren_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0011a_SWH02_RRVLX_Kylo_Ren_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0011a_SWH02_RRVLX_Kylo Ren_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0011a_SWH02_RRVLX_Kylo_Ren_FR-xxsmall.webp"
                 }
               }
             }
@@ -5237,13 +5237,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0012a_SWH02_RRHLX_Bo Katan Kryze_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0012a_SWH02_RRHLX_Bo_Katan_Kryze_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0012a_SWH02_RRHLX_Bo Katan Kryze_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0012a_SWH02_RRHLX_Bo_Katan_Kryze_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0012a_SWH02_RRHLX_Bo Katan Kryze_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0012a_SWH02_RRHLX_Bo_Katan_Kryze_FR-xxsmall.webp"
                 }
               }
             }
@@ -5692,13 +5692,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0013a_SWH02_CRHLX_Han Solo_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0013a_SWH02_CRHLX_Han_Solo_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0013a_SWH02_CRHLX_Han Solo_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0013a_SWH02_CRHLX_Han_Solo_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0013a_SWH02_CRHLX_Han Solo_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0013a_SWH02_CRHLX_Han_Solo_FR-xxsmall.webp"
                 }
               }
             }
@@ -6147,13 +6147,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0014a_SWH02_CYVLX_Cad Bane_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0014a_SWH02_CYVLX_Cad_Bane_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0014a_SWH02_CYVLX_Cad Bane_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0014a_SWH02_CYVLX_Cad_Bane_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0014a_SWH02_CYVLX_Cad Bane_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0014a_SWH02_CYVLX_Cad_Bane_FR-xxsmall.webp"
                 }
               }
             }
@@ -6625,13 +6625,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0015a_SWH02_RYVLX_Doctor Aphra_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0015a_SWH02_RYVLX_Doctor_Aphra_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0015a_SWH02_RYVLX_Doctor Aphra_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0015a_SWH02_RYVLX_Doctor_Aphra_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0015a_SWH02_RYVLX_Doctor Aphra_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0015a_SWH02_RYVLX_Doctor_Aphra_FR-xxsmall.webp"
                 }
               }
             }
@@ -7080,13 +7080,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0016a_SWH02_CYHLX_Fennec Shand_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0016a_SWH02_CYHLX_Fennec_Shand_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0016a_SWH02_CYHLX_Fennec Shand_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0016a_SWH02_CYHLX_Fennec_Shand_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0016a_SWH02_CYHLX_Fennec Shand_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0016a_SWH02_CYHLX_Fennec_Shand_FR-xxsmall.webp"
                 }
               }
             }
@@ -7558,13 +7558,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0017a_SWH02_RYHLX_Lando Calrissian_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0017a_SWH02_RYHLX_Lando_Calrissian_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0017a_SWH02_RYHLX_Lando Calrissian_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0017a_SWH02_RYHLX_Lando_Calrissian_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0017a_SWH02_RYHLX_Lando Calrissian_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0017a_SWH02_RYHLX_Lando_Calrissian_FR-xxsmall.webp"
                 }
               }
             }
@@ -8025,13 +8025,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0018a_SWH02_SYHLX_The Mandalorian_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0018a_SWH02_SYHLX_The_Mandalorian_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0018a_SWH02_SYHLX_The Mandalorian_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0018a_SWH02_SYHLX_The_Mandalorian_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0018a_SWH02_SYHLX_The Mandalorian_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0018a_SWH02_SYHLX_The_Mandalorian_FR-xxsmall.webp"
                 }
               }
             }
@@ -8491,13 +8491,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0019a_SWH02_CBXBX_Remnant Science Facility_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0019a_SWH02_CBXBX_Remnant_Science_Facility_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0019a_SWH02_CBXBX_Remnant Science Facility_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0019a_SWH02_CBXBX_Remnant_Science_Facility_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0019a_SWH02_CBXBX_Remnant Science Facility_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0019a_SWH02_CBXBX_Remnant_Science_Facility_FR-xxsmall.webp"
                 }
               }
             }
@@ -8884,13 +8884,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0020a_SWH02_CBXBX_Remote Village_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0020a_SWH02_CBXBX_Remote_Village_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0020a_SWH02_CBXBX_Remote Village_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0020a_SWH02_CBXBX_Remote_Village_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0020a_SWH02_CBXBX_Remote Village_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0020a_SWH02_CBXBX_Remote_Village_FR-xxsmall.webp"
                 }
               }
             }
@@ -9277,13 +9277,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0021a_SWH02_CGXBX_Maz Kanatas Castle_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0021a_SWH02_CGXBX_Maz_Kanatas_Castle_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0021a_SWH02_CGXBX_Maz Kanatas Castle_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0021a_SWH02_CGXBX_Maz_Kanatas_Castle_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0021a_SWH02_CGXBX_Maz Kanatas Castle_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0021a_SWH02_CGXBX_Maz_Kanatas_Castle_FR-xxsmall.webp"
                 }
               }
             }
@@ -9670,13 +9670,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0022a_SWH02_CGXBX_Nevarro City_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0022a_SWH02_CGXBX_Nevarro_City_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0022a_SWH02_CGXBX_Nevarro City_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0022a_SWH02_CGXBX_Nevarro_City_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0022a_SWH02_CGXBX_Nevarro City_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0022a_SWH02_CGXBX_Nevarro_City_FR-xxsmall.webp"
                 }
               }
             }
@@ -10063,13 +10063,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0023a_SWH02_CRXBX_Death Watch Hideout_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0023a_SWH02_CRXBX_Death_Watch_Hideout_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0023a_SWH02_CRXBX_Death Watch Hideout_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0023a_SWH02_CRXBX_Death_Watch_Hideout_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0023a_SWH02_CRXBX_Death Watch Hideout_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0023a_SWH02_CRXBX_Death_Watch_Hideout_FR-xxsmall.webp"
                 }
               }
             }
@@ -10456,13 +10456,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0024a_SWH02_CRXBX_Spice Mines_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0024a_SWH02_CRXBX_Spice_Mines_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0024a_SWH02_CRXBX_Spice Mines_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0024a_SWH02_CRXBX_Spice_Mines_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0024a_SWH02_CRXBX_Spice Mines_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0024a_SWH02_CRXBX_Spice_Mines_FR-xxsmall.webp"
                 }
               }
             }
@@ -10849,13 +10849,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0025a_SWH02_CYXBX_Coronet City_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0025a_SWH02_CYXBX_Coronet_City_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0025a_SWH02_CYXBX_Coronet City_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0025a_SWH02_CYXBX_Coronet_City_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0025a_SWH02_CYXBX_Coronet City_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0025a_SWH02_CYXBX_Coronet_City_FR-xxsmall.webp"
                 }
               }
             }
@@ -11242,13 +11242,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0026a_SWH02_CYXBX_Jabbas Palace_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0026a_SWH02_CYXBX_Jabbas_Palace_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0026a_SWH02_CYXBX_Jabbas Palace_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0026a_SWH02_CYXBX_Jabbas_Palace_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0026a_SWH02_CYXBX_Jabbas Palace_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0026a_SWH02_CYXBX_Jabbas_Palace_FR-xxsmall.webp"
                 }
               }
             }
@@ -115345,13 +115345,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0297a_SWH02_CBXBH_Remnant Science Facility_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0297a_SWH02_CBXBH_Remnant_Science_Facility_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0297a_SWH02_CBXBH_Remnant Science Facility_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0297a_SWH02_CBXBH_Remnant_Science_Facility_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0297a_SWH02_CBXBH_Remnant Science Facility_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0297a_SWH02_CBXBH_Remnant_Science_Facility_FR-xxsmall.webp"
                 }
               }
             }
@@ -115774,13 +115774,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0298a_SWH02_CBXBH_Remote Village_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0298a_SWH02_CBXBH_Remote_Village_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0298a_SWH02_CBXBH_Remote Village_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0298a_SWH02_CBXBH_Remote_Village_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0298a_SWH02_CBXBH_Remote Village_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0298a_SWH02_CBXBH_Remote_Village_FR-xxsmall.webp"
                 }
               }
             }
@@ -116203,13 +116203,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0299a_SWH02_CGXBH_Maz Kanatas Castle_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0299a_SWH02_CGXBH_Maz_Kanatas_Castle_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0299a_SWH02_CGXBH_Maz Kanatas Castle_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0299a_SWH02_CGXBH_Maz_Kanatas_Castle_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0299a_SWH02_CGXBH_Maz Kanatas Castle_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0299a_SWH02_CGXBH_Maz_Kanatas_Castle_FR-xxsmall.webp"
                 }
               }
             }
@@ -116632,13 +116632,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0300a_SWH02_CGXBH_Nevarro City_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0300a_SWH02_CGXBH_Nevarro_City_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0300a_SWH02_CGXBH_Nevarro City_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0300a_SWH02_CGXBH_Nevarro_City_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0300a_SWH02_CGXBH_Nevarro City_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0300a_SWH02_CGXBH_Nevarro_City_FR-xxsmall.webp"
                 }
               }
             }
@@ -117061,13 +117061,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0301a_SWH02_CRXBH_Death Watch Hideout_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0301a_SWH02_CRXBH_Death_Watch_Hideout_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0301a_SWH02_CRXBH_Death Watch Hideout_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0301a_SWH02_CRXBH_Death_Watch_Hideout_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0301a_SWH02_CRXBH_Death Watch Hideout_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0301a_SWH02_CRXBH_Death_Watch_Hideout_FR-xxsmall.webp"
                 }
               }
             }
@@ -117490,13 +117490,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0302a_SWH02_CRXBH_Spice Mines_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0302a_SWH02_CRXBH_Spice_Mines_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0302a_SWH02_CRXBH_Spice Mines_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0302a_SWH02_CRXBH_Spice_Mines_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0302a_SWH02_CRXBH_Spice Mines_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0302a_SWH02_CRXBH_Spice_Mines_FR-xxsmall.webp"
                 }
               }
             }
@@ -117919,13 +117919,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0303a_SWH02_CYXBH_Coronet City_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0303a_SWH02_CYXBH_Coronet_City_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0303a_SWH02_CYXBH_Coronet City_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0303a_SWH02_CYXBH_Coronet_City_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0303a_SWH02_CYXBH_Coronet City_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0303a_SWH02_CYXBH_Coronet_City_FR-xxsmall.webp"
                 }
               }
             }
@@ -118348,13 +118348,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0304a_SWH02_CYXBH_Jabbas Palace_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0304a_SWH02_CYXBH_Jabbas_Palace_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0304a_SWH02_CYXBH_Jabbas Palace_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0304a_SWH02_CYXBH_Jabbas_Palace_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0304a_SWH02_CYXBH_Jabbas Palace_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0304a_SWH02_CYXBH_Jabbas_Palace_FR-xxsmall.webp"
                 }
               }
             }
@@ -191580,13 +191580,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0263a_SWH02_CBVLS_Gar Saxon_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0263a_SWH02_CBVLS_Gar_Saxon_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0263a_SWH02_CBVLS_Gar Saxon_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0263a_SWH02_CBVLS_Gar_Saxon_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0263a_SWH02_CBVLS_Gar Saxon_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0263a_SWH02_CBVLS_Gar_Saxon_FR-xxsmall.webp"
                 }
               }
             }
@@ -192093,13 +192093,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0264a_SWH02_RBVLS_Qira_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0264a_SWH02_RBVLS_Qira_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0264a_SWH02_RBVLS_Qira_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0264a_SWH02_RBVLS_Qira_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0264a_SWH02_RBVLS_Qira_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0264a_SWH02_RBVLS_Qira_FR-xxsmall.webp"
                 }
               }
             }
@@ -192596,13 +192596,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0265a_SWH02_RBHLS_Finn_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0265a_SWH02_RBHLS_Finn_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0265a_SWH02_RBHLS_Finn_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0265a_SWH02_RBHLS_Finn_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0265a_SWH02_RBHLS_Finn_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0265a_SWH02_RBHLS_Finn_FR-xxsmall.webp"
                 }
               }
             }
@@ -193098,13 +193098,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0266a_SWH02_CBHLS_Rey_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0266a_SWH02_CBHLS_Rey_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0266a_SWH02_CBHLS_Rey_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0266a_SWH02_CBHLS_Rey_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0266a_SWH02_CBHLS_Rey_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0266a_SWH02_CBHLS_Rey_FR-xxsmall.webp"
                 }
               }
             }
@@ -193612,13 +193612,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0267a_SWH02_CGVLS_Hondo Ohnaka_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0267a_SWH02_CGVLS_Hondo_Ohnaka_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0267a_SWH02_CGVLS_Hondo Ohnaka_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0267a_SWH02_CGVLS_Hondo_Ohnaka_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0267a_SWH02_CGVLS_Hondo Ohnaka_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0267a_SWH02_CGVLS_Hondo_Ohnaka_FR-xxsmall.webp"
                 }
               }
             }
@@ -194126,13 +194126,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0268a_SWH02_RGVLS_Jabba the Hutt_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0268a_SWH02_RGVLS_Jabba_the_Hutt_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0268a_SWH02_RGVLS_Jabba the Hutt_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0268a_SWH02_RGVLS_Jabba_the_Hutt_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0268a_SWH02_RGVLS_Jabba the Hutt_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0268a_SWH02_RGVLS_Jabba_the_Hutt_FR-xxsmall.webp"
                 }
               }
             }
@@ -194640,13 +194640,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0270a_SWH02_CGHLS_Boba Fett_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0270a_SWH02_CGHLS_Boba_Fett_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0270a_SWH02_CGHLS_Boba Fett_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0270a_SWH02_CGHLS_Boba_Fett_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0270a_SWH02_CGHLS_Boba Fett_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0270a_SWH02_CGHLS_Boba_Fett_FR-xxsmall.webp"
                 }
               }
             }
@@ -195131,13 +195131,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0271a_SWH02_RGHLS_Hunter_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0271a_SWH02_RGHLS_Hunter_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0271a_SWH02_RGHLS_Hunter_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0271a_SWH02_RGHLS_Hunter_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0271a_SWH02_RGHLS_Hunter_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0271a_SWH02_RGHLS_Hunter_FR-xxsmall.webp"
                 }
               }
             }
@@ -195645,13 +195645,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0272a_SWH02_CRVLS_Bossk_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0272a_SWH02_CRVLS_Bossk_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0272a_SWH02_CRVLS_Bossk_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0272a_SWH02_CRVLS_Bossk_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0272a_SWH02_CRVLS_Bossk_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0272a_SWH02_CRVLS_Bossk_FR-xxsmall.webp"
                 }
               }
             }
@@ -196159,13 +196159,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0273a_SWH02_RRVLS_Kylo Ren_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0273a_SWH02_RRVLS_Kylo_Ren_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0273a_SWH02_RRVLS_Kylo Ren_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0273a_SWH02_RRVLS_Kylo_Ren_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0273a_SWH02_RRVLS_Kylo Ren_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0273a_SWH02_RRVLS_Kylo_Ren_FR-xxsmall.webp"
                 }
               }
             }
@@ -196661,13 +196661,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0274a_SWH02_RRHLS_Bo Katan Kryze_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0274a_SWH02_RRHLS_Bo_Katan_Kryze_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0274a_SWH02_RRHLS_Bo Katan Kryze_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0274a_SWH02_RRHLS_Bo_Katan_Kryze_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0274a_SWH02_RRHLS_Bo Katan Kryze_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0274a_SWH02_RRHLS_Bo_Katan_Kryze_FR-xxsmall.webp"
                 }
               }
             }
@@ -197152,13 +197152,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0275a_SWH02_CRHLS_Han Solo_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0275a_SWH02_CRHLS_Han_Solo_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0275a_SWH02_CRHLS_Han Solo_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0275a_SWH02_CRHLS_Han_Solo_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0275a_SWH02_CRHLS_Han Solo_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0275a_SWH02_CRHLS_Han_Solo_FR-xxsmall.webp"
                 }
               }
             }
@@ -197643,13 +197643,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0276a_SWH02_CYVLS_Cad Bane_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0276a_SWH02_CYVLS_Cad_Bane_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0276a_SWH02_CYVLS_Cad Bane_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0276a_SWH02_CYVLS_Cad_Bane_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0276a_SWH02_CYVLS_Cad Bane_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0276a_SWH02_CYVLS_Cad_Bane_FR-xxsmall.webp"
                 }
               }
             }
@@ -198157,13 +198157,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0277a_SWH02_RYVLS_Doctor Aphra_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0277a_SWH02_RYVLS_Doctor_Aphra_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0277a_SWH02_RYVLS_Doctor Aphra_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0277a_SWH02_RYVLS_Doctor_Aphra_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0277a_SWH02_RYVLS_Doctor Aphra_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0277a_SWH02_RYVLS_Doctor_Aphra_FR-xxsmall.webp"
                 }
               }
             }
@@ -198648,13 +198648,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0278a_SWH02_CYHLS_Fennec Shand_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0278a_SWH02_CYHLS_Fennec_Shand_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0278a_SWH02_CYHLS_Fennec Shand_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0278a_SWH02_CYHLS_Fennec_Shand_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0278a_SWH02_CYHLS_Fennec Shand_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0278a_SWH02_CYHLS_Fennec_Shand_FR-xxsmall.webp"
                 }
               }
             }
@@ -199162,13 +199162,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0279a_SWH02_RYHLS_Lando Calrissian_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0279a_SWH02_RYHLS_Lando_Calrissian_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0279a_SWH02_RYHLS_Lando Calrissian_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0279a_SWH02_RYHLS_Lando_Calrissian_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0279a_SWH02_RYHLS_Lando Calrissian_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0279a_SWH02_RYHLS_Lando_Calrissian_FR-xxsmall.webp"
                 }
               }
             }
@@ -199665,13 +199665,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0281a_SWH02_CBVLH_Gar Saxon_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0281a_SWH02_CBVLH_Gar_Saxon_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0281a_SWH02_CBVLH_Gar Saxon_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0281a_SWH02_CBVLH_Gar_Saxon_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0281a_SWH02_CBVLH_Gar Saxon_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0281a_SWH02_CBVLH_Gar_Saxon_FR-xxsmall.webp"
                 }
               }
             }
@@ -200178,13 +200178,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0282a_SWH02_RBVLH_Qira_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0282a_SWH02_RBVLH_Qira_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0282a_SWH02_RBVLH_Qira_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0282a_SWH02_RBVLH_Qira_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0282a_SWH02_RBVLH_Qira_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0282a_SWH02_RBVLH_Qira_FR-xxsmall.webp"
                 }
               }
             }
@@ -200681,13 +200681,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0283a_SWH02_RBHLH_Finn_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0283a_SWH02_RBHLH_Finn_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0283a_SWH02_RBHLH_Finn_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0283a_SWH02_RBHLH_Finn_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0283a_SWH02_RBHLH_Finn_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0283a_SWH02_RBHLH_Finn_FR-xxsmall.webp"
                 }
               }
             }
@@ -201183,13 +201183,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0284a_SWH02_CBHLH_Rey_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0284a_SWH02_CBHLH_Rey_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0284a_SWH02_CBHLH_Rey_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0284a_SWH02_CBHLH_Rey_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0284a_SWH02_CBHLH_Rey_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0284a_SWH02_CBHLH_Rey_FR-xxsmall.webp"
                 }
               }
             }
@@ -201697,13 +201697,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0285a_SWH02_CGVLH_Hondo Ohnaka_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0285a_SWH02_CGVLH_Hondo_Ohnaka_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0285a_SWH02_CGVLH_Hondo Ohnaka_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0285a_SWH02_CGVLH_Hondo_Ohnaka_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0285a_SWH02_CGVLH_Hondo Ohnaka_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0285a_SWH02_CGVLH_Hondo_Ohnaka_FR-xxsmall.webp"
                 }
               }
             }
@@ -202211,13 +202211,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0286a_SWH02_RGVLH_Jabba the Hutt_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0286a_SWH02_RGVLH_Jabba_the_Hutt_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0286a_SWH02_RGVLH_Jabba the Hutt_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0286a_SWH02_RGVLH_Jabba_the_Hutt_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0286a_SWH02_RGVLH_Jabba the Hutt_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0286a_SWH02_RGVLH_Jabba_the_Hutt_FR-xxsmall.webp"
                 }
               }
             }
@@ -202725,13 +202725,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0287a_SWH02_CGHLH_Boba Fett_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0287a_SWH02_CGHLH_Boba_Fett_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0287a_SWH02_CGHLH_Boba Fett_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0287a_SWH02_CGHLH_Boba_Fett_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0287a_SWH02_CGHLH_Boba Fett_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0287a_SWH02_CGHLH_Boba_Fett_FR-xxsmall.webp"
                 }
               }
             }
@@ -203216,13 +203216,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0288a_SWH02_RGHLH_Hunter_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0288a_SWH02_RGHLH_Hunter_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0288a_SWH02_RGHLH_Hunter_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0288a_SWH02_RGHLH_Hunter_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0288a_SWH02_RGHLH_Hunter_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0288a_SWH02_RGHLH_Hunter_FR-xxsmall.webp"
                 }
               }
             }
@@ -203730,13 +203730,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0289a_SWH02_CRVLH_Bossk_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0289a_SWH02_CRVLH_Bossk_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0289a_SWH02_CRVLH_Bossk_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0289a_SWH02_CRVLH_Bossk_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0289a_SWH02_CRVLH_Bossk_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0289a_SWH02_CRVLH_Bossk_FR-xxsmall.webp"
                 }
               }
             }
@@ -204244,13 +204244,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0290a_SWH02_RRVLH_Kylo Ren_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0290a_SWH02_RRVLH_Kylo_Ren_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0290a_SWH02_RRVLH_Kylo Ren_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0290a_SWH02_RRVLH_Kylo_Ren_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0290a_SWH02_RRVLH_Kylo Ren_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0290a_SWH02_RRVLH_Kylo_Ren_FR-xxsmall.webp"
                 }
               }
             }
@@ -204746,13 +204746,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0291a_SWH02_RRHLH_Bo Katan Kryze_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0291a_SWH02_RRHLH_Bo_Katan_Kryze_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0291a_SWH02_RRHLH_Bo Katan Kryze_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0291a_SWH02_RRHLH_Bo_Katan_Kryze_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0291a_SWH02_RRHLH_Bo Katan Kryze_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0291a_SWH02_RRHLH_Bo_Katan_Kryze_FR-xxsmall.webp"
                 }
               }
             }
@@ -205237,13 +205237,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0292a_SWH02_CRHLH_Han Solo_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0292a_SWH02_CRHLH_Han_Solo_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0292a_SWH02_CRHLH_Han Solo_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0292a_SWH02_CRHLH_Han_Solo_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0292a_SWH02_CRHLH_Han Solo_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0292a_SWH02_CRHLH_Han_Solo_FR-xxsmall.webp"
                 }
               }
             }
@@ -205728,13 +205728,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0293a_SWH02_CYVLH_Cad Bane_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0293a_SWH02_CYVLH_Cad_Bane_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0293a_SWH02_CYVLH_Cad Bane_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0293a_SWH02_CYVLH_Cad_Bane_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0293a_SWH02_CYVLH_Cad Bane_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0293a_SWH02_CYVLH_Cad_Bane_FR-xxsmall.webp"
                 }
               }
             }
@@ -206242,13 +206242,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0294a_SWH02_RYVLH_Doctor Aphra_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0294a_SWH02_RYVLH_Doctor_Aphra_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0294a_SWH02_RYVLH_Doctor Aphra_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0294a_SWH02_RYVLH_Doctor_Aphra_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0294a_SWH02_RYVLH_Doctor Aphra_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0294a_SWH02_RYVLH_Doctor_Aphra_FR-xxsmall.webp"
                 }
               }
             }
@@ -206733,13 +206733,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0295a_SWH02_CYHLH_Fennec Shand_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0295a_SWH02_CYHLH_Fennec_Shand_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0295a_SWH02_CYHLH_Fennec Shand_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0295a_SWH02_CYHLH_Fennec_Shand_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0295a_SWH02_CYHLH_Fennec Shand_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0295a_SWH02_CYHLH_Fennec_Shand_FR-xxsmall.webp"
                 }
               }
             }
@@ -207247,13 +207247,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0296a_SWH02_RYHLH_Lando Calrissian_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0296a_SWH02_RYHLH_Lando_Calrissian_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0296a_SWH02_RYHLH_Lando Calrissian_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0296a_SWH02_RYHLH_Lando_Calrissian_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0296a_SWH02_RYHLH_Lando Calrissian_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0296a_SWH02_RYHLH_Lando_Calrissian_FR-xxsmall.webp"
                 }
               }
             }
@@ -238746,13 +238746,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001a_SWH02_SGVLH_Moff Gideon_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0001a_SWH02_SGVLH_Moff_Gideon_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001a_SWH02_SGVLH_Moff Gideon_FR-400x557.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0001a_SWH02_SGVLH_Moff_Gideon_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001a_SWH02_SGVLH_Moff Gideon_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0001a_SWH02_SGVLH_Moff_Gideon_FR-xxsmall.webp"
                 }
               }
             }
@@ -253864,13 +253864,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002a_SWH02_SYHLH_The Mandalorian_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0002a_SWH02_SYHLH_The_Mandalorian_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002a_SWH02_SYHLH_The Mandalorian_FR-400x557.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0002a_SWH02_SYHLH_The_Mandalorian_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002a_SWH02_SYHLH_The Mandalorian_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0002a_SWH02_SYHLH_The_Mandalorian_FR-xxsmall.webp"
                 }
               }
             }
@@ -254366,13 +254366,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0269a_SWH02_SGVLS_Moff Gideon_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0269a_SWH02_SGVLS_Moff_Gideon_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0269a_SWH02_SGVLS_Moff Gideon_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0269a_SWH02_SGVLS_Moff_Gideon_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0269a_SWH02_SGVLS_Moff Gideon_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0269a_SWH02_SGVLS_Moff_Gideon_FR-xxsmall.webp"
                 }
               }
             }
@@ -254880,13 +254880,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0280a_SWH02_SYHLS_The Mandalorian_FR.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0280a_SWH02_SYHLS_The_Mandalorian_FR.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0280a_SWH02_SYHLS_The Mandalorian_FR-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0280a_SWH02_SYHLS_The_Mandalorian_FR-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0280a_SWH02_SYHLS_The Mandalorian_FR-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0280a_SWH02_SYHLS_The_Mandalorian_FR-xxsmall.webp"
                 }
               }
             }
@@ -463523,13 +463523,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001a_SWH02_SGVLJ_Moff Gideon_EN.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0001a_SWH02_SGVLJ_Moff_Gideon_EN.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001a_SWH02_SGVLJ_Moff Gideon_EN-400x557.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0001a_SWH02_SGVLJ_Moff_Gideon_EN-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001a_SWH02_SGVLJ_Moff Gideon_EN-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0001a_SWH02_SGVLJ_Moff_Gideon_EN-xxsmall.webp"
                 }
               }
             }
@@ -464037,13 +464037,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002a_SWH02_SYHLJ_The Mandalorian_EN.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0002a_SWH02_SYHLJ_The_Mandalorian_EN.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002a_SWH02_SYHLJ_The Mandalorian_EN-400x557.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0002a_SWH02_SYHLJ_The_Mandalorian_EN-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002a_SWH02_SYHLJ_The Mandalorian_EN-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/shd/0002a_SWH02_SYHLJ_The_Mandalorian_EN-xxsmall.webp"
                 }
               }
             }

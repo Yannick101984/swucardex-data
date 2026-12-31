@@ -38,13 +38,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001a_SWHG001_CBXBY_Dagobah Swamp_EN-1.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/gg/0001a_SWHG001_CBXBY_Dagobah_Swamp_EN-1.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001a_SWHG001_CBXBY_Dagobah Swamp_EN-1-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/gg/0001a_SWHG001_CBXBY_Dagobah_Swamp_EN-1-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001a_SWHG001_CBXBY_Dagobah Swamp_EN-1-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/gg/0001a_SWHG001_CBXBY_Dagobah_Swamp_EN-1-xxsmall.webp"
                 }
               }
             }
@@ -467,13 +467,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002a_SWHG001_CGXBY_Echo Base_EN-1.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/gg/0002a_SWHG001_CGXBY_Echo_Base_EN-1.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002a_SWHG001_CGXBY_Echo Base_EN-1-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/gg/0002a_SWHG001_CGXBY_Echo_Base_EN-1-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002a_SWHG001_CGXBY_Echo Base_EN-1-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/gg/0002a_SWHG001_CGXBY_Echo_Base_EN-1-xxsmall.webp"
                 }
               }
             }
@@ -896,13 +896,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003a_SWHG001_CRXBY_Catacombs of Cadera_EN-1.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/gg/0003a_SWHG001_CRXBY_Catacombs_of_Cadera_EN-1.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003a_SWHG001_CRXBY_Catacombs of Cadera_EN-1-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/gg/0003a_SWHG001_CRXBY_Catacombs_of_Cadera_EN-1-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003a_SWHG001_CRXBY_Catacombs of Cadera_EN-1-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/gg/0003a_SWHG001_CRXBY_Catacombs_of_Cadera_EN-1-xxsmall.webp"
                 }
               }
             }
@@ -1325,13 +1325,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0004a_SWHG001_CYXBY_Jabbas Palace_EN-1.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/gg/0004a_SWHG001_CYXBY_Jabbas_Palace_EN-1.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0004a_SWHG001_CYXBY_Jabbas Palace_EN-1-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/gg/0004a_SWHG001_CYXBY_Jabbas_Palace_EN-1-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0004a_SWHG001_CYXBY_Jabbas Palace_EN-1-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/gg/0004a_SWHG001_CYXBY_Jabbas_Palace_EN-1-xxsmall.webp"
                 }
               }
             }

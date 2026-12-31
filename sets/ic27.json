@@ -911,13 +911,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002a_SWHA_CBHLX_Rey_FR-1 1.png",
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/ic27/0002a_SWHA_CBHLX_Rey_FR-1_1.webp",
               "formats": {
                 "card": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002a_SWHA_CBHLX_Rey_FR-1 1-400x559.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/ic27/0002a_SWHA_CBHLX_Rey_FR-1_1-card.webp"
                 },
                 "xxsmall": {
-                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002a_SWHA_CBHLX_Rey_FR-1 1-200x279.webp"
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/ic27/0002a_SWHA_CBHLX_Rey_FR-1_1-xxsmall.webp"
                 }
               }
             }
