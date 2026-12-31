@@ -1001,6 +1001,14 @@
   },
   {
     "set_code": "SHD",
+    "en_name": "Spark of Hope",
+    "card_number": 374,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
     "en_name": "Enforced Loyalty",
     "card_number": 377,
     "variant_type": "Hyperspace",
@@ -1139,14 +1147,6 @@
     "set_code": "SHD",
     "en_name": "Ketsu Onyo, Old Friend",
     "card_number": 416,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SHD",
-    "en_name": "Cassian Andor, Rebellions Are Built On Hope",
-    "card_number": 417,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1331,14 +1331,6 @@
     "set_code": "SHD",
     "en_name": "Ma Klounkee",
     "card_number": 496,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SHD",
-    "en_name": "Swoop Down",
-    "card_number": 497,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -1633,6 +1625,22 @@
   },
   {
     "set_code": "SOR",
+    "en_name": "Yoda, Old Master",
+    "card_number": 311,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "The Force Is With Me",
+    "card_number": 320,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
     "en_name": "Distant Patroller",
     "card_number": 325,
     "variant_type": "Hyperspace",
@@ -1795,14 +1803,6 @@
     "set_code": "SOR",
     "en_name": "Bail Organa, Rebel Councilor",
     "card_number": 358,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SOR",
-    "en_name": "Battlefield Marine",
-    "card_number": 359,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -2067,6 +2067,14 @@
     "set_code": "SOR",
     "en_name": "Viper Probe Droid",
     "card_number": 489,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SOR",
+    "en_name": "You're My Only Hope",
+    "card_number": 504,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -2473,14 +2481,6 @@
   },
   {
     "set_code": "TWI",
-    "en_name": "Clone Cohort",
-    "card_number": 436,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "TWI",
     "en_name": "Ahsoka Tano, Always Ready For Trouble",
     "card_number": 459,
     "variant_type": "Hyperspace",
@@ -2491,6 +2491,14 @@
     "set_code": "TWI",
     "en_name": "Plo Koon, Koh-to-yah!",
     "card_number": 461,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
+    "en_name": "Creative Thinking",
+    "card_number": 465,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
