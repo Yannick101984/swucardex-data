@@ -24,7 +24,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 3
+      "langPackVersion": 4
     },
     {
       "id": "shd",
@@ -47,7 +47,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 3
+      "langPackVersion": 4
     },
     {
       "id": "twi",
@@ -70,7 +70,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 3
+      "langPackVersion": 4
     },
     {
       "id": "jtl",
@@ -93,7 +93,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "lof",
@@ -116,7 +116,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 4
+      "langPackVersion": 5
     },
     {
       "id": "sec",
@@ -139,7 +139,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 2
+      "langPackVersion": 3
     },
     {
       "id": "law",
@@ -162,7 +162,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 2
+      "langPackVersion": 3
     },
     {
       "id": "gg",
@@ -185,7 +185,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "ibh",
@@ -208,7 +208,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 2
+      "langPackVersion": 3
     },
     {
       "id": "c24",
@@ -231,7 +231,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "c25",
@@ -254,7 +254,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 2
+      "langPackVersion": 3
     },
     {
       "id": "j24",
@@ -277,7 +277,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "j25",
@@ -300,7 +300,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "lofp",
@@ -323,7 +323,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 2
+      "langPackVersion": 3
     },
     {
       "id": "jtlp",
@@ -346,7 +346,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "g25",
@@ -369,7 +369,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "p25",
@@ -392,7 +392,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 3
+      "langPackVersion": 4
     },
     {
       "id": "p26",
@@ -415,7 +415,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 3
+      "langPackVersion": 4
     },
     {
       "id": "secp",
@@ -438,7 +438,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "lawp",
@@ -461,7 +461,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 2
+      "langPackVersion": 3
     },
     {
       "id": "ts26",
@@ -484,7 +484,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "ash",
@@ -507,7 +507,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 2
+      "langPackVersion": 3
     },
     {
       "id": "mv26",
@@ -530,7 +530,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "c26",
@@ -553,7 +553,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "ashp",
@@ -576,7 +576,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "cst",
@@ -599,7 +599,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "hmw",
@@ -622,7 +622,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 2
+      "langPackVersion": 3
     },
     {
       "id": "hmwp",
@@ -645,7 +645,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 1
+      "langPackVersion": 2
     },
     {
       "id": "ic27",
@@ -668,7 +668,7 @@
         "es",
         "it"
       ],
-      "langPackVersion": 4
+      "langPackVersion": 5
     },
     {
       "id": "g26",
