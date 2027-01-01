@@ -37,80 +37,16 @@
         "upgradePower": null,
         "artFront": {
           "data": {
-            "id": 28991,
             "attributes": {
-              "name": "GG320001EN_Dagobah_Swamp.png",
-              "alternativeText": null,
-              "caption": null,
-              "width": 419,
-              "height": 300,
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001a_SWHG001_CBXBY_Dagobah Swamp_EN-1.png",
               "formats": {
                 "card": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//card_GG_320001_EN_Dagobah_Swamp_5710302ded.png",
-                  "hash": "card_GG_320001_EN_Dagobah_Swamp_5710302ded",
-                  "mime": "image/png",
-                  "name": "card_GG320001EN_Dagobah_Swamp.png",
-                  "path": null,
-                  "size": 326.96,
-                  "width": 400,
-                  "height": 286
-                },
-                "xsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xsmall_GG_320001_EN_Dagobah_Swamp_5710302ded.png",
-                  "hash": "xsmall_GG_320001_EN_Dagobah_Swamp_5710302ded",
-                  "mime": "image/png",
-                  "name": "xsmall_GG320001EN_Dagobah_Swamp.png",
-                  "path": null,
-                  "size": 190.6,
-                  "width": 300,
-                  "height": 215
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001a_SWHG001_CBXBY_Dagobah Swamp_EN-1-400x559.webp"
                 },
                 "xxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxsmall_GG_320001_EN_Dagobah_Swamp_5710302ded.png",
-                  "hash": "xxsmall_GG_320001_EN_Dagobah_Swamp_5710302ded",
-                  "mime": "image/png",
-                  "name": "xxsmall_GG320001EN_Dagobah_Swamp.png",
-                  "path": null,
-                  "size": 87.55,
-                  "width": 200,
-                  "height": 143
-                },
-                "xxxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxxsmall_GG_320001_EN_Dagobah_Swamp_5710302ded.png",
-                  "hash": "xxxsmall_GG_320001_EN_Dagobah_Swamp_5710302ded",
-                  "mime": "image/png",
-                  "name": "xxxsmall_GG320001EN_Dagobah_Swamp.png",
-                  "path": null,
-                  "size": 50.37,
-                  "width": 150,
-                  "height": 107
-                },
-                "thumbnail": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//thumbnail_GG_320001_EN_Dagobah_Swamp_5710302ded.png",
-                  "hash": "thumbnail_GG_320001_EN_Dagobah_Swamp_5710302ded",
-                  "mime": "image/png",
-                  "name": "thumbnail_GG320001EN_Dagobah_Swamp.png",
-                  "path": null,
-                  "size": 134.77,
-                  "width": 250,
-                  "height": 179
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001a_SWHG001_CBXBY_Dagobah Swamp_EN-1-200x279.webp"
                 }
-              },
-              "hash": "GG_320001_EN_Dagobah_Swamp_5710302ded",
-              "ext": ".png",
-              "mime": "image/png",
-              "size": 94.11,
-              "url": "https://cdn.starwarsunlimited.com//GG_320001_EN_Dagobah_Swamp_5710302ded.png",
-              "previewUrl": null,
-              "provider": "aws-s3",
-              "provider_metadata": null,
-              "createdAt": "2025-02-28T21:51:52.617Z",
-              "updatedAt": "2025-02-28T21:51:52.617Z"
+              }
             }
           }
         },
@@ -530,80 +466,16 @@
         "upgradePower": null,
         "artFront": {
           "data": {
-            "id": 28989,
             "attributes": {
-              "name": "GG320002EN_Echo_Base.png",
-              "alternativeText": null,
-              "caption": null,
-              "width": 419,
-              "height": 300,
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002a_SWHG001_CGXBY_Echo Base_EN-1.png",
               "formats": {
                 "card": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//card_GG_320002_EN_Echo_Base_e68bf90d04.png",
-                  "hash": "card_GG_320002_EN_Echo_Base_e68bf90d04",
-                  "mime": "image/png",
-                  "name": "card_GG320002EN_Echo_Base.png",
-                  "path": null,
-                  "size": 279.72,
-                  "width": 400,
-                  "height": 286
-                },
-                "xsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xsmall_GG_320002_EN_Echo_Base_e68bf90d04.png",
-                  "hash": "xsmall_GG_320002_EN_Echo_Base_e68bf90d04",
-                  "mime": "image/png",
-                  "name": "xsmall_GG320002EN_Echo_Base.png",
-                  "path": null,
-                  "size": 163.81,
-                  "width": 300,
-                  "height": 215
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002a_SWHG001_CGXBY_Echo Base_EN-1-400x559.webp"
                 },
                 "xxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxsmall_GG_320002_EN_Echo_Base_e68bf90d04.png",
-                  "hash": "xxsmall_GG_320002_EN_Echo_Base_e68bf90d04",
-                  "mime": "image/png",
-                  "name": "xxsmall_GG320002EN_Echo_Base.png",
-                  "path": null,
-                  "size": 77.07,
-                  "width": 200,
-                  "height": 143
-                },
-                "xxxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxxsmall_GG_320002_EN_Echo_Base_e68bf90d04.png",
-                  "hash": "xxxsmall_GG_320002_EN_Echo_Base_e68bf90d04",
-                  "mime": "image/png",
-                  "name": "xxxsmall_GG320002EN_Echo_Base.png",
-                  "path": null,
-                  "size": 45.45,
-                  "width": 150,
-                  "height": 107
-                },
-                "thumbnail": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//thumbnail_GG_320002_EN_Echo_Base_e68bf90d04.png",
-                  "hash": "thumbnail_GG_320002_EN_Echo_Base_e68bf90d04",
-                  "mime": "image/png",
-                  "name": "thumbnail_GG320002EN_Echo_Base.png",
-                  "path": null,
-                  "size": 117.5,
-                  "width": 250,
-                  "height": 179
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0002a_SWHG001_CGXBY_Echo Base_EN-1-200x279.webp"
                 }
-              },
-              "hash": "GG_320002_EN_Echo_Base_e68bf90d04",
-              "ext": ".png",
-              "mime": "image/png",
-              "size": 84.89,
-              "url": "https://cdn.starwarsunlimited.com//GG_320002_EN_Echo_Base_e68bf90d04.png",
-              "previewUrl": null,
-              "provider": "aws-s3",
-              "provider_metadata": null,
-              "createdAt": "2025-02-28T21:51:52.080Z",
-              "updatedAt": "2025-02-28T21:51:52.080Z"
+              }
             }
           }
         },
@@ -1023,80 +895,16 @@
         "upgradePower": null,
         "artFront": {
           "data": {
-            "id": 28990,
             "attributes": {
-              "name": "GG320003EN_Catacombs_of_Cadera.png",
-              "alternativeText": null,
-              "caption": null,
-              "width": 419,
-              "height": 300,
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003a_SWHG001_CRXBY_Catacombs of Cadera_EN-1.png",
               "formats": {
                 "card": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//card_GG_320003_EN_Catacombs_of_Cadera_70a0eaa2f7.png",
-                  "hash": "card_GG_320003_EN_Catacombs_of_Cadera_70a0eaa2f7",
-                  "mime": "image/png",
-                  "name": "card_GG320003EN_Catacombs_of_Cadera.png",
-                  "path": null,
-                  "size": 336.87,
-                  "width": 400,
-                  "height": 286
-                },
-                "xsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xsmall_GG_320003_EN_Catacombs_of_Cadera_70a0eaa2f7.png",
-                  "hash": "xsmall_GG_320003_EN_Catacombs_of_Cadera_70a0eaa2f7",
-                  "mime": "image/png",
-                  "name": "xsmall_GG320003EN_Catacombs_of_Cadera.png",
-                  "path": null,
-                  "size": 195.93,
-                  "width": 300,
-                  "height": 215
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003a_SWHG001_CRXBY_Catacombs of Cadera_EN-1-400x559.webp"
                 },
                 "xxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxsmall_GG_320003_EN_Catacombs_of_Cadera_70a0eaa2f7.png",
-                  "hash": "xxsmall_GG_320003_EN_Catacombs_of_Cadera_70a0eaa2f7",
-                  "mime": "image/png",
-                  "name": "xxsmall_GG320003EN_Catacombs_of_Cadera.png",
-                  "path": null,
-                  "size": 90.04,
-                  "width": 200,
-                  "height": 143
-                },
-                "xxxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxxsmall_GG_320003_EN_Catacombs_of_Cadera_70a0eaa2f7.png",
-                  "hash": "xxxsmall_GG_320003_EN_Catacombs_of_Cadera_70a0eaa2f7",
-                  "mime": "image/png",
-                  "name": "xxxsmall_GG320003EN_Catacombs_of_Cadera.png",
-                  "path": null,
-                  "size": 51.57,
-                  "width": 150,
-                  "height": 107
-                },
-                "thumbnail": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//thumbnail_GG_320003_EN_Catacombs_of_Cadera_70a0eaa2f7.png",
-                  "hash": "thumbnail_GG_320003_EN_Catacombs_of_Cadera_70a0eaa2f7",
-                  "mime": "image/png",
-                  "name": "thumbnail_GG320003EN_Catacombs_of_Cadera.png",
-                  "path": null,
-                  "size": 138.26,
-                  "width": 250,
-                  "height": 179
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0003a_SWHG001_CRXBY_Catacombs of Cadera_EN-1-200x279.webp"
                 }
-              },
-              "hash": "GG_320003_EN_Catacombs_of_Cadera_70a0eaa2f7",
-              "ext": ".png",
-              "mime": "image/png",
-              "size": 96.41,
-              "url": "https://cdn.starwarsunlimited.com//GG_320003_EN_Catacombs_of_Cadera_70a0eaa2f7.png",
-              "previewUrl": null,
-              "provider": "aws-s3",
-              "provider_metadata": null,
-              "createdAt": "2025-02-28T21:51:52.406Z",
-              "updatedAt": "2025-02-28T21:51:52.406Z"
+              }
             }
           }
         },
@@ -1516,80 +1324,16 @@
         "upgradePower": null,
         "artFront": {
           "data": {
-            "id": 28988,
             "attributes": {
-              "name": "GG320004EN_Jabbas_Palace.png",
-              "alternativeText": null,
-              "caption": null,
-              "width": 419,
-              "height": 300,
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0004a_SWHG001_CYXBY_Jabbas Palace_EN-1.png",
               "formats": {
                 "card": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//card_GG_320004_EN_Jabbas_Palace_e7f5003362.png",
-                  "hash": "card_GG_320004_EN_Jabbas_Palace_e7f5003362",
-                  "mime": "image/png",
-                  "name": "card_GG320004EN_Jabbas_Palace.png",
-                  "path": null,
-                  "size": 292.33,
-                  "width": 400,
-                  "height": 286
-                },
-                "xsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xsmall_GG_320004_EN_Jabbas_Palace_e7f5003362.png",
-                  "hash": "xsmall_GG_320004_EN_Jabbas_Palace_e7f5003362",
-                  "mime": "image/png",
-                  "name": "xsmall_GG320004EN_Jabbas_Palace.png",
-                  "path": null,
-                  "size": 173.88,
-                  "width": 300,
-                  "height": 215
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0004a_SWHG001_CYXBY_Jabbas Palace_EN-1-400x559.webp"
                 },
                 "xxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxsmall_GG_320004_EN_Jabbas_Palace_e7f5003362.png",
-                  "hash": "xxsmall_GG_320004_EN_Jabbas_Palace_e7f5003362",
-                  "mime": "image/png",
-                  "name": "xxsmall_GG320004EN_Jabbas_Palace.png",
-                  "path": null,
-                  "size": 82.38,
-                  "width": 200,
-                  "height": 143
-                },
-                "xxxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxxsmall_GG_320004_EN_Jabbas_Palace_e7f5003362.png",
-                  "hash": "xxxsmall_GG_320004_EN_Jabbas_Palace_e7f5003362",
-                  "mime": "image/png",
-                  "name": "xxxsmall_GG320004EN_Jabbas_Palace.png",
-                  "path": null,
-                  "size": 48.43,
-                  "width": 150,
-                  "height": 107
-                },
-                "thumbnail": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//thumbnail_GG_320004_EN_Jabbas_Palace_e7f5003362.png",
-                  "hash": "thumbnail_GG_320004_EN_Jabbas_Palace_e7f5003362",
-                  "mime": "image/png",
-                  "name": "thumbnail_GG320004EN_Jabbas_Palace.png",
-                  "path": null,
-                  "size": 124.8,
-                  "width": 250,
-                  "height": 179
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0004a_SWHG001_CYXBY_Jabbas Palace_EN-1-200x279.webp"
                 }
-              },
-              "hash": "GG_320004_EN_Jabbas_Palace_e7f5003362",
-              "ext": ".png",
-              "mime": "image/png",
-              "size": 73.7,
-              "url": "https://cdn.starwarsunlimited.com//GG_320004_EN_Jabbas_Palace_e7f5003362.png",
-              "previewUrl": null,
-              "provider": "aws-s3",
-              "provider_metadata": null,
-              "createdAt": "2025-02-28T20:16:07.387Z",
-              "updatedAt": "2025-02-28T20:16:07.387Z"
+              }
             }
           }
         },
@@ -2009,80 +1753,16 @@
         "upgradePower": 1,
         "artFront": {
           "data": {
-            "id": 28488,
             "attributes": {
-              "name": "GG320005FR_ExperiFRce.png",
-              "alternativeText": null,
-              "caption": null,
-              "width": 300,
-              "height": 419,
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/gg/GG_320005_DE_Experi_D_Ece_24f9ba6313.webp",
               "formats": {
                 "card": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//card_GG_320005_FR_Experi_F_Rce_09fec48ade.png",
-                  "hash": "card_GG_320005_FR_Experi_F_Rce_09fec48ade",
-                  "mime": "image/png",
-                  "name": "card_GG320005FR_ExperiFRce.png",
-                  "path": null,
-                  "size": 304.31,
-                  "width": 286,
-                  "height": 400
-                },
-                "xsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xsmall_GG_320005_FR_Experi_F_Rce_09fec48ade.png",
-                  "hash": "xsmall_GG_320005_FR_Experi_F_Rce_09fec48ade",
-                  "mime": "image/png",
-                  "name": "xsmall_GG320005FR_ExperiFRce.png",
-                  "path": null,
-                  "size": 182.55,
-                  "width": 215,
-                  "height": 300
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/gg/GG_320005_DE_Experi_D_Ece_24f9ba6313.webp"
                 },
                 "xxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxsmall_GG_320005_FR_Experi_F_Rce_09fec48ade.png",
-                  "hash": "xxsmall_GG_320005_FR_Experi_F_Rce_09fec48ade",
-                  "mime": "image/png",
-                  "name": "xxsmall_GG320005FR_ExperiFRce.png",
-                  "path": null,
-                  "size": 85.18,
-                  "width": 143,
-                  "height": 200
-                },
-                "xxxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxxsmall_GG_320005_FR_Experi_F_Rce_09fec48ade.png",
-                  "hash": "xxxsmall_GG_320005_FR_Experi_F_Rce_09fec48ade",
-                  "mime": "image/png",
-                  "name": "xxxsmall_GG320005FR_ExperiFRce.png",
-                  "path": null,
-                  "size": 49.21,
-                  "width": 107,
-                  "height": 150
-                },
-                "thumbnail": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//thumbnail_GG_320005_FR_Experi_F_Rce_09fec48ade.png",
-                  "hash": "thumbnail_GG_320005_FR_Experi_F_Rce_09fec48ade",
-                  "mime": "image/png",
-                  "name": "thumbnail_GG320005FR_ExperiFRce.png",
-                  "path": null,
-                  "size": 129.7,
-                  "width": 179,
-                  "height": 250
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/gg/GG_320005_DE_Experi_D_Ece_24f9ba6313-xxsmall.webp"
                 }
-              },
-              "hash": "GG_320005_FR_Experi_F_Rce_09fec48ade",
-              "ext": ".png",
-              "mime": "image/png",
-              "size": 71.83,
-              "url": "https://cdn.starwarsunlimited.com//GG_320005_FR_Experi_F_Rce_09fec48ade.png",
-              "previewUrl": null,
-              "provider": "aws-s3",
-              "provider_metadata": null,
-              "createdAt": "2025-02-27T21:48:28.084Z",
-              "updatedAt": "2025-02-27T21:48:28.084Z"
+              }
             }
           }
         },
@@ -2499,80 +2179,16 @@
         "upgradePower": null,
         "artFront": {
           "data": {
-            "id": 28334,
             "attributes": {
-              "name": "GG320006FR_Shield.png",
-              "alternativeText": null,
-              "caption": null,
-              "width": 300,
-              "height": 419,
+              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/gg/GG_320006_DE_Shield_c63a1bc0e3.webp",
               "formats": {
                 "card": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//card_GG_320006_FR_Shield_e749b12b5b.png",
-                  "hash": "card_GG_320006_FR_Shield_e749b12b5b",
-                  "mime": "image/png",
-                  "name": "card_GG320006FR_Shield.png",
-                  "path": null,
-                  "size": 264.62,
-                  "width": 286,
-                  "height": 400
-                },
-                "xsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xsmall_GG_320006_FR_Shield_e749b12b5b.png",
-                  "hash": "xsmall_GG_320006_FR_Shield_e749b12b5b",
-                  "mime": "image/png",
-                  "name": "xsmall_GG320006FR_Shield.png",
-                  "path": null,
-                  "size": 157.63,
-                  "width": 215,
-                  "height": 300
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/gg/GG_320006_DE_Shield_c63a1bc0e3.webp"
                 },
                 "xxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxsmall_GG_320006_FR_Shield_e749b12b5b.png",
-                  "hash": "xxsmall_GG_320006_FR_Shield_e749b12b5b",
-                  "mime": "image/png",
-                  "name": "xxsmall_GG320006FR_Shield.png",
-                  "path": null,
-                  "size": 73.81,
-                  "width": 143,
-                  "height": 200
-                },
-                "xxxsmall": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//xxxsmall_GG_320006_FR_Shield_e749b12b5b.png",
-                  "hash": "xxxsmall_GG_320006_FR_Shield_e749b12b5b",
-                  "mime": "image/png",
-                  "name": "xxxsmall_GG320006FR_Shield.png",
-                  "path": null,
-                  "size": 42.79,
-                  "width": 107,
-                  "height": 150
-                },
-                "thumbnail": {
-                  "ext": ".png",
-                  "url": "https://cdn.starwarsunlimited.com//thumbnail_GG_320006_FR_Shield_e749b12b5b.png",
-                  "hash": "thumbnail_GG_320006_FR_Shield_e749b12b5b",
-                  "mime": "image/png",
-                  "name": "thumbnail_GG320006FR_Shield.png",
-                  "path": null,
-                  "size": 112.34,
-                  "width": 179,
-                  "height": 250
+                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/gg/GG_320006_DE_Shield_c63a1bc0e3-xxsmall.webp"
                 }
-              },
-              "hash": "GG_320006_FR_Shield_e749b12b5b",
-              "ext": ".png",
-              "mime": "image/png",
-              "size": 77.7,
-              "url": "https://cdn.starwarsunlimited.com//GG_320006_FR_Shield_e749b12b5b.png",
-              "previewUrl": null,
-              "provider": "aws-s3",
-              "provider_metadata": null,
-              "createdAt": "2025-02-27T21:45:51.251Z",
-              "updatedAt": "2025-02-27T21:45:51.251Z"
+              }
             }
           }
         },
