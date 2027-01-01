@@ -38,7 +38,7 @@ Un changement sur `staging` ne se teste donc que dans l'app iOS Debug.
 | `cardmarket/manual_mappings.json` | Variantes sans prix, à relier à un produit Cardmarket | liste tenue par `generate_prices.py`, `idProduct` à la main | scripts |
 | `prices/cardmarket_prices.json` | Prix actuels par carte et variante | `generate_prices.py` | iOS, Android |
 | `prices/cardmarket_prices_history.json` | Historique des prix | `generate_prices.py` | iOS, Android |
-| `images/{set}/` | Leaders et bases remis en paysage (provisoire : SWUCardex#894, SWUCardexAndroid#421) et images absentes du nouveau CDN (#48) | `landscape_images.py`, appelé par `sync_sets.py` ; à la main pour #48 | iOS, Android, par les URLs des cartes (toujours sur `staging`) |
+| `images/` | Images absentes du nouveau CDN (#48) : jetons, versos, traductions, logos et illustrations de sets | à la main, liste dans `scripts/hosted_images.json` | iOS, Android, par les URLs des cartes (toujours sur `staging`) |
 
 Autres scripts : `payload_api.py` (accès à l'API officielle), `migrate_cdn.py` et `check_cdn.py` (images des
 cartes), `compact_format.py` et `check_compact.py`

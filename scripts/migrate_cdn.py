@@ -32,10 +32,11 @@ from compact_format import (
     write_v3,
 )
 from payload_api import BASE_LOCALE, LocalIndex, _image, card_uid, fetch_printings, manifest_code
-from landscape_images import RAW_BASE
 from sync_lang_packs import build_entries, read_pack
 from sync_sets import SETS_DIR, load_manifest, save_manifest, set_file_path
 
+# Images hébergées toujours lues sur staging, pour les deux branches (voir README)
+RAW_BASE = "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/"
 ART_KEYS = ('FrontArt', 'cardArt', 'thumbnailArt', 'BackArt')
 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hosted_images.json'), encoding='utf-8') as _f:
     HOSTED = json.load(_f)

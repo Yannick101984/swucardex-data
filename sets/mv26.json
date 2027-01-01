@@ -38,13 +38,13 @@
         "artFront": {
           "data": {
             "attributes": {
-              "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/mv26/0001a_SWHPROMO002_RYHLX_Grogu_EN-1.webp",
+              "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001a_SWHPROMO002_RYHLX_Grogu_EN-1.png",
               "formats": {
                 "card": {
-                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/mv26/0001a_SWHPROMO002_RYHLX_Grogu_EN-1-card.webp"
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001a_SWHPROMO002_RYHLX_Grogu_EN-1-400x559.webp"
                 },
                 "xxsmall": {
-                  "url": "https://raw.githubusercontent.com/Yannick101984/swucardex-data/staging/images/mv26/0001a_SWHPROMO002_RYHLX_Grogu_EN-1-xxsmall.webp"
+                  "url": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0001a_SWHPROMO002_RYHLX_Grogu_EN-1-200x279.webp"
                 }
               }
             }
