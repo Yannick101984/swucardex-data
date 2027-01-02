@@ -865,6 +865,14 @@
   },
   {
     "set_code": "SHD",
+    "en_name": "Kylo Ren, Rash and Deadly",
+    "card_number": 290,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "SHD",
     "en_name": "Pyke Sentinel",
     "card_number": 307,
     "variant_type": "Hyperspace",
@@ -1171,14 +1179,6 @@
     "set_code": "SHD",
     "en_name": "Bo-Katan Kryze, Fighting For Mandalore",
     "card_number": 426,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "SHD",
-    "en_name": "Wild Rancor",
-    "card_number": 427,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
@@ -2088,6 +2088,14 @@
     "note": ""
   },
   {
+    "set_code": "SOR",
+    "en_name": "Confiscate",
+    "card_number": 509,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
     "set_code": "TS26",
     "en_name": "Shield",
     "card_number": 4,
@@ -2353,14 +2361,6 @@
   },
   {
     "set_code": "TWI",
-    "en_name": "Outspoken Representative",
-    "card_number": 316,
-    "variant_type": "Hyperspace",
-    "idProduct": null,
-    "note": ""
-  },
-  {
-    "set_code": "TWI",
     "en_name": "Foresight",
     "card_number": 341,
     "variant_type": "Hyperspace",
@@ -2515,6 +2515,14 @@
     "set_code": "TWI",
     "en_name": "Clone Dive Trooper",
     "card_number": 470,
+    "variant_type": "Hyperspace",
+    "idProduct": null,
+    "note": ""
+  },
+  {
+    "set_code": "TWI",
+    "en_name": "Fives, In Search of Truth",
+    "card_number": 481,
     "variant_type": "Hyperspace",
     "idProduct": null,
     "note": ""
